@@ -1,0 +1,19 @@
+{
+  "telegram": {
+    "chat_id": null,
+    "last_update_id": 0
+  },
+  "pausa": false,
+  "propostas": [],
+  "publicacoes": [],
+  "metricool_mes": {
+    "2026-12": 5
+  },
+  "ultimo_link_instagram": "2026-12-02",
+  "log": [
+    {
+      "data": "2026-12-02",
+      "nota": "Post 001 (apresentação do Bit) publicado em IG, TikTok, FB, Threads, Pinterest via Metricool e X à mão."
+    }
+  ]
+}

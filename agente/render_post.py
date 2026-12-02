@@ -105,11 +105,14 @@ def main(spec_path):
     out = os.path.dirname(os.path.abspath(spec_path))
     slides = spec["slides"]
     for i, s in enumerate(slides, 1):
-        slide(s, i, len(slides)).save(os.path.join(out, f"slide_{i}.png"))
+        im = slide(s, i, len(slides)).convert("RGB")
+        im.save(os.path.join(out, f"slide_{i}.png"))
+        im.save(os.path.join(out, f"slide_{i}.jpg"), quality=92)  # Instagram API só aceita JPEG
     first = Image.open(os.path.join(out, "slide_1.png"))
     v = Image.new("RGB", (1080, 1920), "white")
     v.paste(first, (0, 285))
     v.save(os.path.join(out, "cover_9x16.png"))
+    v.save(os.path.join(out, "cover_9x16.jpg"), quality=92)
     print(f"ok: {len(slides)} slides em {out}")
 
 
