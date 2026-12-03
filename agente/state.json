@@ -27,8 +27,16 @@
       "estado": "aprovada",
       "aprovada_por": "David: «Está bem.» no Telegram + 👏 no chat (03/12 00:48)",
       "publicar_em": {
-        "instagram": "2026-12-03T15:00 Lisboa (publica a execução das 16h41 se ainda não estiver publicado; usar legendas.json)"
-      }
+        "instagram_reel": "2026-12-03T15:00 Lisboa (execução 16h41)",
+        "instagram_carrossel": "2026-12-04T15:00 Lisboa (execução 16h41)"
+      },
+      "carrossel": [
+        "posts/2026-12-03-2-paid-to-free-swaps/slide_1.jpg",
+        "posts/2026-12-03-2-paid-to-free-swaps/slide_2.jpg",
+        "posts/2026-12-03-2-paid-to-free-swaps/slide_3.jpg",
+        "posts/2026-12-03-2-paid-to-free-swaps/slide_4.jpg",
+        "posts/2026-12-03-2-paid-to-free-swaps/slide_5.jpg"
+      ]
     }
   ],
   "publicacoes": [
@@ -79,6 +87,16 @@
     {
       "data": "2026-12-03",
       "feito": "Remotion: composição SwapList (cartões animados, contador, Bit no canto com anel que reage à voz, legendas)"
+    }
+  ],
+  "testes_canto": [
+    {
+      "post": "2026-12-03-2",
+      "cantos": [
+        "br",
+        "bl"
+      ],
+      "nota": "alterna por cena"
     }
   ]
 }

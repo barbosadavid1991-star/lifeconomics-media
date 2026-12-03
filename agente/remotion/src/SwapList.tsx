@@ -35,6 +35,7 @@ export type SwapListProps = {
   audio: string;
   totalFrames: number;
   outroLine?: string;
+  bitCorners?: ("bl" | "br")[];
 };
 
 const NAVY = "#0b1b4d";
@@ -135,7 +136,7 @@ const Hook: React.FC<{ p: SwapListProps; dur: number }> = ({ p }) => {
       <div
         style={{
           position: "absolute",
-          top: 520,
+          top: 430,
           left: 150,
           right: 150,
           background: "#f8fafc",
@@ -309,7 +310,7 @@ const Ticker: React.FC<{ p: SwapListProps }> = ({ p }) => {
     <div
       style={{
         position: "absolute",
-        left: 70,
+        [cornerAt(p, frame) === "br" ? "left" : "right"]: 70,
         top: 1560,
         padding: "20px 30px",
         borderRadius: 26,
@@ -324,41 +325,43 @@ const Ticker: React.FC<{ p: SwapListProps }> = ({ p }) => {
   );
 };
 
-const BitPip: React.FC<{ p: SwapListProps }> = ({ p }) => {
+export type Corner = "bl" | "br";
+const cornerAt = (p: SwapListProps, frame: number): Corner => {
+  const i = Math.max(0, p.scenes.findIndex((s) => frame >= s.start && frame < s.start + s.dur));
+  const seq = p.bitCorners && p.bitCorners.length ? p.bitCorners : (["br", "bl"] as Corner[]);
+  return seq[i % seq.length];
+};
+
+/* Bit de corpo inteiro num canto (sem bola a cortar). Alterna de canto por cena (bitCorners). */
+const BitCorner: React.FC<{ p: SwapListProps }> = ({ p }) => {
   const frame = useCurrentFrame();
-  const scene = p.scenes.find((s) => frame >= s.start && frame < s.start + s.dur) ?? p.scenes[p.scenes.length - 1];
+  const { fps } = useVideoConfig();
+  const idx = Math.max(0, p.scenes.findIndex((s) => frame >= s.start && frame < s.start + s.dur));
+  const scene = p.scenes[idx] ?? p.scenes[p.scenes.length - 1];
+  const corner = cornerAt(p, frame);
+  const local = frame - (scene?.start ?? 0);
   const a = p.amp[Math.min(frame, p.amp.length - 1)] ?? 0;
-  const size = 330;
+  const enter = spring({ frame: local, fps, config: { damping: 13 } });
+  const right = corner === "br";
+  const h = 500;
   return (
-    <div style={{ position: "absolute", right: 60, top: 1440, width: size, height: size }}>
-      <div
-        style={{
-          position: "absolute",
-          inset: -14 - a * 22,
-          borderRadius: "50%",
-          background: `rgba(34,197,94,${0.25 + a * 0.5})`,
-        }}
+    <div
+      style={{
+        position: "absolute",
+        bottom: 80,
+        [right ? "right" : "left"]: 20,
+        height: h,
+        display: "flex",
+        alignItems: "flex-end",
+        translate: `${(right ? 1 : -1) * interpolate(enter, [0, 1], [380, 0])}px ${Math.sin(frame / 6) * 5 - a * 14}px`,
+        rotate: `${Math.sin(frame / 9) * 1.5}deg`,
+      }}
+    >
+      <div style={{ position: "absolute", bottom: -10, left: "10%", right: "10%", height: 30, borderRadius: "50%", background: "rgba(0,0,0,0.35)", filter: "blur(6px)" }} />
+      <Img
+        src={staticFile(`bit/bit_${scene?.pose ?? "feliz"}.png`)}
+        style={{ height: h, imageRendering: "pixelated", scale: right ? "-1 1" : "1 1", position: "relative" }}
       />
-      <div
-        style={{
-          position: "absolute",
-          inset: 0,
-          borderRadius: "50%",
-          overflow: "hidden",
-          background: "linear-gradient(180deg,#e0f2fe,#f8fafc)",
-          border: "8px solid white",
-        }}
-      >
-        <Img
-          src={staticFile(`bit/bit_${scene.pose ?? "feliz"}.png`)}
-          style={{
-            position: "absolute",
-            width: size * 1.75,
-            left: -size * 0.37,
-            top: -size * 0.02 + Math.sin(frame / 7) * 4 - a * 6,
-          }}
-        />
-      </div>
     </div>
   );
 };
@@ -369,7 +372,7 @@ const Captions: React.FC<{ p: SwapListProps }> = ({ p }) => {
   if (!c) return null;
   const k = frame - c.start;
   return (
-    <div style={{ position: "absolute", top: 1330, left: 60, right: 60, display: "flex", justifyContent: "center" }}>
+    <div style={{ position: "absolute", top: 1250, left: 60, right: 60, display: "flex", justifyContent: "center" }}>
       <div
         style={{
           fontSize: 60,
@@ -408,7 +411,7 @@ export const SwapList: React.FC<SwapListProps> = (p) => {
       })}
       <Ticker p={p} />
       <Captions p={p} />
-      <BitPip p={p} />
+      <BitCorner p={p} />
       <div style={{ position: "absolute", bottom: 40, width: "100%", textAlign: "center", fontSize: 30, color: "rgba(255,255,255,0.55)", fontWeight: 700 }}>
         @lifeconomicshq
       </div>

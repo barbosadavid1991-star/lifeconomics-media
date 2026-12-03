@@ -1,5 +1,6 @@
-import { Composition, CalculateMetadataFunction } from "remotion";
+import { Composition, CalculateMetadataFunction, Still } from "remotion";
 import { SwapList, SwapListProps } from "./SwapList";
+import { SwapCarousel, SwapCarouselProps } from "./SwapCarousel";
 
 const fromProps: CalculateMetadataFunction<SwapListProps> = ({ props }) => ({
   durationInFrames: Math.max(30, props.totalFrames || 30),
@@ -22,5 +23,8 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={empty}
       calculateMetadata={fromProps}
     />
+    {/* Versão imagem (carrossel IG/Threads/FB/Pinterest) da mesma mensagem: npx remotion still SwapCarousel out.png --props=... (slide=0..N) */}
+    <Still id="SwapCarousel" component={SwapCarousel} width={1080} height={1350}
+      defaultProps={{ title: "Demo", swaps: [], slide: 0 } as SwapCarouselProps} />
   </>
 );
