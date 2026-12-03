@@ -1,7 +1,7 @@
 {
   "telegram": {
     "chat_id": 1588121253,
-    "last_update_id": 104064366
+    "last_update_id": 104064367
   },
   "pausa": false,
   "propostas": [
@@ -188,6 +188,10 @@
     {
       "data": "2026-12-03",
       "nota": "09:55: teste da voz Kokoro enviado no Telegram (msg 22); aguarda «voz sim/não»."
+    },
+    {
+      "data": "2026-12-03",
+      "nota": "12:43: David «Voz sim» → Kokoro fica padrão (confirmado no Telegram, msg 24). Escolha do dia já feita (Opção 2, criada e aprovada); nada novo a criar. IG reel do 2026-12-03-3 fica para a execução das 16h41."
     }
   ],
   "melhorias": [
@@ -202,6 +206,10 @@
     {
       "data": "2026-12-03",
       "feito": "Voz Kokoro TTS (am_michael, Apache-2.0, int8 CPU) é agora a voz por defeito em render_video.py/video_prep.py; Piper fica como reserva (LC_TTS=piper ou se o Kokoro falhar). Teste: posts/teste-kokoro (ChatLesson do post 3, 66 s). Enviado ao David para aprovar."
+    },
+    {
+      "data": "2026-12-03",
+      "feito": "David respondeu «Voz sim» no Telegram: Kokoro aprovado como voz por defeito."
     }
   ],
   "testes_canto": [
@@ -364,5 +372,6 @@
       2
     ],
     "prazo": "12:41"
-  }
+  },
+  "voz": "kokoro"
 }
