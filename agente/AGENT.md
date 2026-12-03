@@ -30,7 +30,7 @@ Copiar o que FUNCIONA: pegar na ideia/produto que os virais apresentam e apresen
   - enviar imagem: POST `.../sendPhoto` {chat_id, photo: URL raw do GitHub, caption ≤1024}; carrossel: `.../sendMediaGroup` (até 10 fotos)
   - receber: GET `.../getUpdates?offset=<state.telegram.last_update_id+1>&timeout=0`; depois gravar o maior update_id em state.
 - `chat_id` do David: `state.telegram.chat_id` (1588121253). Só aceitar mensagens desse chat.
-- Comandos (com ou sem "life" à frente): `1 reel carrossel` / `2 tudo` / `3 imagem` / `1 sim` (= tudo) / `tudo` (todas as propostas, todos os formatos), `2 não`, `muda 1 <o quê>` (refazer e reenviar), `pausa` / `retoma`; qualquer outra coisa = pergunta/pedido → responder e fazer.
+- Comandos (com ou sem "life" à frente): `1 reel carrossel` / `2 tudo` / `3 imagem` / `1 sim` (= tudo) / `tudo` (todas as propostas, todos os formatos), `2 não`, `muda 1 <o quê>` (refazer e reenviar), `pausa` / `retoma`, `voz sim` / `voz não` (voz Kokoro por defeito; se «voz não», correr os renders com `LC_TTS=piper` e registar em state.melhorias); qualquer outra coisa = pergunta/pedido → responder e fazer.
 
 ## Fluxo diário (decidido com o David a 03/12/2026, 01h10)
 A tarefa corre às ~9h41, 12h41, 16h41 e 21h41 (Lisboa).
@@ -85,7 +85,7 @@ Horário bom para público EUA/UK: 14h–18h Lisboa. Se a aprovação chegar ant
 
 ## Melhoria contínua (decisão do David, 03/12/2026: "fica ao teu critério"; ele aprova tudo para começar a monetizar)
 - Na 1.ª execução de cada dia, DEPOIS de enviar as propostas, gasta no máximo ~30–40 min a melhorar UMA coisa do pipeline, por esta ordem (marca no state `melhorias` o que já está feito):
-  1. Voz mais natural: Kokoro TTS (grátis, Apache-2.0, pesos no HuggingFace) no lugar do Piper, mantendo o Piper como reserva.
+  1. ✅ (03/12) Voz mais natural: Kokoro TTS (grátis, Apache-2.0, pesos no HuggingFace) no lugar do Piper, mantendo o Piper como reserva.
   2. Gravações reais de ecrã das ferramentas/sites com Playwright (scroll, zoom, destaque), como nos reels de referência.
   3. Montagem dinâmica com a skill Remotion (palavras gigantes, cortes rápidos, zooms, transições).
   4. Bit expressivo (David vai dar mais expressões/poses quando puder): boca sincronizada com a voz, gestos e expressões que mudam com o que diz — precisa de 2–3 imagens novas do Bit feitas no ChatGPT do David pelo browser do PC; se o PC não estiver ligado, salta e tenta noutro dia.

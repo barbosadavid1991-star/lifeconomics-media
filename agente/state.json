@@ -184,6 +184,10 @@
     {
       "data": "2026-12-03",
       "nota": "09:41: sem mensagens novas no Telegram. Top 5 e criação já feitos hoje; publicação IG fica para as 16h41. Melhoria do dia: Kokoro TTS (teste enviado ao David)."
+    },
+    {
+      "data": "2026-12-03",
+      "nota": "09:55: teste da voz Kokoro enviado no Telegram (msg 22); aguarda «voz sim/não»."
     }
   ],
   "melhorias": [
