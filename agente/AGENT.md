@@ -10,6 +10,11 @@ Mascote **Bit**: pixel-art, homem de topete escuro, barba aparada, óculos clubm
 ## Princípio (David, 03/12/2026)
 Copiar o que FUNCIONA: pegar na ideia/produto que os virais apresentam e apresentar o mesmo, mas MELHOR (informação verificada, mais clara, no nosso nicho), com uma animação igual ou melhorada — sempre. Nunca reutilizar áudio, texto ou imagens deles.
 
+## Ajuste diário (David, 03/12/2026: «não vamos inventar, vamos fazer o que funciona»)
+- Todos os dias (execução das 9h41): ver o mercado (o que está a viralizar no nicho nos últimos dias: temas, ganchos, formatos, durações) + as nossas métricas (retenção, guardados, partilhas, alcance por pilar/formato/gancho/canto do Bit) e AJUSTAR: mais do que rende, menos do que não rende. Registar em `state.desempenho` a decisão do dia numa linha (o que mudou e porquê).
+- Só formatos/ideias já provados por posts virais; nada de inventar formatos sem prova.
+- Regularidade: 1 post novo por dia por rede, a hora fixa (~15h Lisboa), em vez de rajadas. Ganchos fortes nos primeiros 2 s (número/choque na 1.ª imagem). Responder aos comentários nas primeiras horas.
+
 ## Regras de formato (David, 03/12/2026)
 - Ver os melhores posts das redes, copiar a MENSAGEM deles mas com um guião/prompt melhor e uma animação igual ou melhor.
 - O Bit aparece SEMPRE de corpo inteiro num canto (nunca dentro de uma bola que o corte). Alternar cantos (`bitCorners` nas props, ex. ["br","bl"] ou só ["bl"]) e registar em `state.testes_canto` o canto usado em cada post para depois comparar métricas (alcance, retenção) e ficar com o melhor.
