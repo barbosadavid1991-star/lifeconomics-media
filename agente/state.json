@@ -115,6 +115,10 @@
     {
       "data": "2026-12-03",
       "nota": "07:35 Lisboa: token do @lifeconomicshq_bot em falta no workbench do Composio (/mnt/files vazio, nem o ficheiro principal nem a reserva). Sem Telegram: não enviei o Top 5 nem fiz a pesquisa (regra do AGENT.md). Guardei só as métricas do IG. O David tem de voltar a dar o token numa conversa."
+    },
+    {
+      "data": "2026-12-03",
+      "nota": "07:45: David deu de novo o token do bot (validado: @lifeconomicshq_bot) e guardei-o nos 2 caminhos do workbench. Top 5 enviado no Telegram (recomendados 1 e 2: 📈 e 🧠 a zero). Melhoria diária (Kokoro TTS) adiada para a próxima execução."
     }
   ],
   "melhorias": [
@@ -194,5 +198,70 @@
     ],
     "resumo": "Conta nova, números ainda irrelevantes; o reel SwapList (poupar) rende mais que o das ferramentas."
   },
-  "top5": []
+  "top5": [
+    {
+      "data": "2026-12-03",
+      "n": 1,
+      "pilar": "📈 investir (inflação)",
+      "link": "https://www.instagram.com/reel/Deru4c2ujg-/",
+      "conta": "@marktilbury",
+      "numeros": "16,7M views, 939k gostos, 2,9k coment.",
+      "formato": "reel comparação de preços",
+      "porque": "nostalgia + choque com números",
+      "como_melhorar": "preços verificados (CPI BLS) + 'quanto valem $10 de 1990 hoje', etiquetas animadas"
+    },
+    {
+      "data": "2026-12-03",
+      "n": 2,
+      "pilar": "🧠 mentalidade",
+      "link": "https://www.instagram.com/reel/DfXQut_u1Ow/",
+      "conta": "@marktilbury",
+      "numeros": "1,2M views, 39,6k gostos",
+      "formato": "sketch com lição",
+      "porque": "história curta com lição no fim",
+      "como_melhorar": "Bit vs filho animados, gratificação adiada + juros compostos"
+    },
+    {
+      "data": "2026-12-03",
+      "n": 3,
+      "pilar": "📈 investir",
+      "link": "https://www.instagram.com/reel/DfnXbEfykOm/",
+      "conta": "@humphreytalks",
+      "numeros": "248k views, 3,4k gostos",
+      "formato": "explicador",
+      "porque": "dinheiro 'grátis' ignorado",
+      "como_melhorar": "conta animada 15% desconto ≈ 17,6% retorno + riscos"
+    },
+    {
+      "data": "2026-12-03",
+      "n": 4,
+      "pilar": "💰 poupar",
+      "link": "https://www.instagram.com/reel/Df5Na8EBlhG/",
+      "conta": "@humphreytalks",
+      "numeros": "270k views, 3,3k gostos, 129 coment.",
+      "formato": "'vale a pena?'",
+      "porque": "pergunta gera comentários",
+      "como_melhorar": "ponto de equilíbrio $3.250/ano (2%) e regra para subscrições"
+    },
+    {
+      "data": "2026-12-03",
+      "n": 5,
+      "pilar": "🤖 IA",
+      "link": "https://www.instagram.com/reel/DgP1_cKMV9w/",
+      "conta": "@princegupta.ai",
+      "numeros": "239k views, 7,5k gostos, 2,1k coment.",
+      "formato": "Comment X + lista",
+      "porque": "poupar $20/mês, CTA de comentário",
+      "como_melhorar": "tabela honesta de RAM (Ollama/LM Studio) e limitações"
+    }
+  ],
+  "top5_enviado": {
+    "data": "2026-12-03",
+    "telegram_msg_id": 10,
+    "recomendados": [
+      1,
+      2
+    ],
+    "prazo": "12:41"
+  }
 }
