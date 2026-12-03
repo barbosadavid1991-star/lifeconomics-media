@@ -1,7 +1,7 @@
 {
   "telegram": {
     "chat_id": 1588121253,
-    "last_update_id": 104064364
+    "last_update_id": 104064366
   },
   "pausa": false,
   "propostas": [
@@ -44,11 +44,13 @@
       "titulo": "My son tried to get me to buy him a $300 console",
       "pilar": "mentalidade",
       "inspiracao": "reel marktilbury DfXQut_u1Ow (Son Tries To Trick Millionaire Dad, 1,2M views)",
-      "estado": "pre-visualizacao enviada (aguarda 16h41)",
-      "aprovada_por": "David no chat (03/12 ~07h48: «Opção 2»)",
+      "estado": "aprovada; agendada (Metricool) / IG reel pendente",
+      "aprovada_por": "David no chat (03/12 ~07h48: «Opção 2»); Telegram «Opção 2 tudo» + «Gosto siga.»",
       "formatos": [
         "reel",
-        "carrossel"
+        "carrossel",
+        "imagem",
+        "x"
       ],
       "carrossel": [
         "posts/2026-12-03-3-kid-console-deal/slide_1.jpg",
@@ -121,10 +123,37 @@
       "rede": "x (texto)",
       "via": "browser",
       "quando": "2026-12-03T01:06"
+    },
+    {
+      "proposta": "2026-12-03-3",
+      "rede": "tiktok+youtube_short+facebook reel",
+      "via": "metricool",
+      "id": 452137868,
+      "quando": "2026-12-03T15:00 (agendado)"
+    },
+    {
+      "proposta": "2026-12-03-3",
+      "rede": "threads (carrossel)",
+      "via": "metricool",
+      "id": 452137895,
+      "quando": "2026-12-03T15:05 (agendado)"
+    },
+    {
+      "proposta": "2026-12-03-3",
+      "rede": "pinterest (slide 1)",
+      "via": "metricool",
+      "id": 452137912,
+      "quando": "2026-12-03T15:10 (agendado)"
+    },
+    {
+      "proposta": "2026-12-03-3",
+      "rede": "x (texto)",
+      "via": "telegram ao David",
+      "quando": "2026-12-03T07:54"
     }
   ],
   "metricool_mes": {
-    "2026-12": 12
+    "2026-12": 15
   },
   "ultimo_link_instagram": "2026-12-02",
   "log": [
@@ -147,6 +176,10 @@
     {
       "data": "2026-12-03",
       "nota": "07:50: David escolheu «Opção 2» no chat. Criado reel ChatLesson (57 s) + carrossel 5 slides; pré-visualização enviada no Telegram. Publicar na execução das 16h41."
+    },
+    {
+      "data": "2026-12-03",
+      "nota": "07:54: aprovado no Telegram («Opção 2 tudo», «Gosto siga.»). Agendado Metricool 15:00–15:10 (3 posts, 15/20 no mês). Texto X enviado. IG reel na execução das 16h41; IG carrossel a 5/12."
     }
   ],
   "melhorias": [
@@ -190,16 +223,6 @@
     },
     {
       "proposta": "2026-12-03-3",
-      "rede": "tiktok+youtube_short",
-      "quando": "2026-12-03 a partir das 15h (Metricool)"
-    },
-    {
-      "proposta": "2026-12-03-3",
-      "rede": "threads/facebook/pinterest (carrossel/slide 1)",
-      "quando": "2026-12-03 a partir das 15h (Metricool)"
-    },
-    {
-      "proposta": "2026-12-03-3",
       "rede": "instagram carrossel",
       "quando": "2026-12-05 depois das 15h (Composio; slide_1..5.jpg)"
     }
@@ -222,6 +245,12 @@
       "pilar": "poupar",
       "formato": "reel+carrossel",
       "proposta": "2026-12-03-2"
+    },
+    {
+      "data": "2026-12-03",
+      "pilar": "mentalidade",
+      "formato": "reel+carrossel+pin",
+      "proposta": "2026-12-03-3"
     }
   ],
   "desempenho": {
