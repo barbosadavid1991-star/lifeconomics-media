@@ -282,6 +282,10 @@
     {
       "data": "2026-12-03",
       "nota": "21:22: David pediu alternativas ao limite do Metricool. Facebook: a ligação Composio gere a Página Lifeconomics → passa a publicar por lá. Links Composio gerados para YouTube e Pinterest (alias lifeconomics, expiram em 10 min). Threads e TikTok exigem app de programador → Metricool fica para TikTok."
+    },
+    {
+      "data": "2026-12-03",
+      "nota": "21:25: David prefere ligar YouTube/Pinterest amanhã. Lição: antes de usar orçamento pago/limitado, verificar SEMPRE primeiro as ligações grátis já existentes (ex.: FB pelo Composio já gerla a Página)."
     }
   ],
   "melhorias": [
@@ -347,6 +351,10 @@
       "proposta": "2026-12-03-4",
       "rede": "instagram carrossel",
       "quando": "2026-12-06 depois das 15h (Composio; slide_1..5.jpg; legenda instagram)"
+    },
+    {
+      "tarefa": "ligar YouTube e Pinterest (alias lifeconomics) no Composio",
+      "quando": "2026-12-04 na 1.ª execução: gerar links novos (COMPOSIO_MANAGE_CONNECTIONS add) e mandá-los ao David no Telegram; ele combinou tratar disto amanhã"
     }
   ],
   "temas_publicados": [
