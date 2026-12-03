@@ -1,7 +1,7 @@
 {
   "telegram": {
     "chat_id": 1588121253,
-    "last_update_id": 104064363
+    "last_update_id": 104064364
   },
   "pausa": false,
   "propostas": [
@@ -24,7 +24,11 @@
       "tipo": "video",
       "titulo": "I replaced 9 paid apps with free ones",
       "inspiracao": "reel augustoiago.js DfV7-w3xJKw",
-      "estado": "enviada"
+      "estado": "aprovada",
+      "aprovada_por": "David: «Está bem.» no Telegram + 👏 no chat (03/12 00:48)",
+      "publicar_em": {
+        "instagram": "2026-12-03T15:00 Lisboa (publica a execução das 16h41 se ainda não estiver publicado; usar legendas.json)"
+      }
     }
   ],
   "publicacoes": [
@@ -48,10 +52,17 @@
       "via": "metricool",
       "id": 451835216,
       "quando": "2026-12-03T00:40"
+    },
+    {
+      "proposta": "2026-12-03-2",
+      "rede": "tiktok+youtube_short",
+      "via": "metricool",
+      "id": 451848930,
+      "quando": "2026-12-03T15:10 (agendado)"
     }
   ],
   "metricool_mes": {
-    "2026-12": 7
+    "2026-12": 9
   },
   "ultimo_link_instagram": "2026-12-02",
   "log": [
