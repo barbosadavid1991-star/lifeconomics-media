@@ -15,6 +15,16 @@
       "inspiracao": "reel nick_saraev DgP6f32vdxA (25 Claude Code plugins, 12k likes, 17k comentários)",
       "estado": "publicada",
       "aprovada_por": "David no chat (03/12 00:28: «posta com o que conseguires»)"
+    },
+    {
+      "id": "2026-12-03-2",
+      "data": "2026-12-03",
+      "n": 2,
+      "pasta": "posts/2026-12-03-2-paid-to-free-swaps",
+      "tipo": "video",
+      "titulo": "I replaced 9 paid apps with free ones",
+      "inspiracao": "reel augustoiago.js DfV7-w3xJKw",
+      "estado": "enviada"
     }
   ],
   "publicacoes": [
@@ -54,5 +64,10 @@
       "nota": "David: vídeo fraco mas publicar o que der e melhorar com o tempo. Próxima melhoria: gravações de ecrã reais (Playwright), Remotion, Bit a falar, voz Kokoro."
     }
   ],
-  "melhorias": []
+  "melhorias": [
+    {
+      "data": "2026-12-03",
+      "feito": "Remotion: composição SwapList (cartões animados, contador, Bit no canto com anel que reage à voz, legendas)"
+    }
+  ]
 }
