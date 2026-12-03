@@ -23,7 +23,7 @@ export type Swap = {
   note: string;
   color?: string;
 };
-export type Scene = { key: string; say: string; pose?: string; start: number; dur: number };
+export type Scene = { key: string; say: string; pose?: string; expr?: string; start: number; dur: number };
 export type SwapListProps = {
   id: string;
   title: string;
@@ -36,7 +36,9 @@ export type SwapListProps = {
   totalFrames: number;
   outroLine?: string;
   bitCorners?: ("bl" | "br")[];
+  bitMode?: "talk" | "body";
 };
+export type SceneExtra = { expr?: string };
 
 const NAVY = "#0b1b4d";
 const NAVY2 = "#13296b";
@@ -366,6 +368,43 @@ const BitCorner: React.FC<{ p: SwapListProps }> = ({ p }) => {
   );
 };
 
+
+/* Bit a falar (meio corpo): boca sincronizada com a voz (amp por frame) e expressão da cena nas pausas. */
+const MOUTHS = ["meio", "A", "E", "O", "U", "MBP", "FV", "A", "meio", "E"];
+const BitTalker: React.FC<{ p: SwapListProps }> = ({ p }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const idx = Math.max(0, p.scenes.findIndex((s) => frame >= s.start && frame < s.start + s.dur));
+  const scene = p.scenes[idx] ?? p.scenes[p.scenes.length - 1];
+  const corner = cornerAt(p, frame);
+  const right = corner === "br";
+  const a = p.amp[Math.min(frame, p.amp.length - 1)] ?? 0;
+  const quiet = [0, 1, 2].every((d) => (p.amp[Math.max(0, frame - d)] ?? 0) < 0.06);
+  // muda de boca a cada 3 frames enquanto fala (parece sílabas); boca fechada em silêncio curto, expressão em pausa longa
+  const slot = Math.floor(frame / 3);
+  const mouth = a < 0.06 ? "fechada" : a > 0.45 ? (slot % 2 ? "A" : "O") : MOUTHS[(slot * 7 + idx) % MOUTHS.length];
+  const longPause = quiet && [3, 4, 5, 6, 7, 8].every((d) => (p.amp[Math.max(0, frame - d)] ?? 0) < 0.06);
+  const src = longPause ? `bit/expr/${scene?.expr ?? "sorriso"}.png` : `bit/boca/${mouth}.png`;
+  const local = frame - (scene?.start ?? 0);
+  const enter = spring({ frame: local, fps, config: { damping: 14 } });
+  const h = 430;
+  return (
+    <div
+      style={{
+        position: "absolute",
+        bottom: 78,
+        [right ? "right" : "left"]: 10,
+        height: h,
+        translate: `${(right ? 1 : -1) * interpolate(enter, [0, 1], [260, 0])}px ${Math.sin(frame / 7) * 4 - a * 10}px`,
+        rotate: `${Math.sin(frame / 11) * 2 + (a > 0.3 ? Math.sin(frame / 3) * 1.2 : 0)}deg`,
+        transformOrigin: "bottom center",
+      }}
+    >
+      <Img src={staticFile(src)} style={{ height: h, imageRendering: "pixelated", scale: right ? "-1 1" : "1 1" }} />
+    </div>
+  );
+};
+
 const Captions: React.FC<{ p: SwapListProps }> = ({ p }) => {
   const frame = useCurrentFrame();
   const c = p.captions.find((x) => frame >= x.start && frame < x.end);
@@ -411,7 +450,7 @@ export const SwapList: React.FC<SwapListProps> = (p) => {
       })}
       <Ticker p={p} />
       <Captions p={p} />
-      <BitCorner p={p} />
+      {p.bitMode === "body" ? <BitCorner p={p} /> : <BitTalker p={p} />}
       <div style={{ position: "absolute", bottom: 40, width: "100%", textAlign: "center", fontSize: 30, color: "rgba(255,255,255,0.55)", fontWeight: 700 }}>
         @lifeconomicshq
       </div>
