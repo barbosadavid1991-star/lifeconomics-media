@@ -1,0 +1,26 @@
+{"id": "2026-12-03-4-inflation-1990", "composition": "PriceThen", "music_seed": 11,
+ "title": "$10 in 1990 vs $10 today",
+ "hookTag": "SAME $10", "pill": "THEN vs NOW",
+ "bitCorners": ["bl", "br"],
+ "yearThen": 1990, "yearNow": 2026,
+ "items": [
+  {"name": "Gas", "unit": "1 gallon, regular", "tag": "GAS", "color": "#f97316", "then": 1.38, "now": 4.45},
+  {"name": "Eggs", "unit": "1 dozen, grade A large", "tag": "EGGS", "color": "#eab308", "then": 1.01, "now": 2.32},
+  {"name": "White bread", "unit": "per lb", "tag": "BREAD", "color": "#a16207", "then": 0.71, "now": 1.86},
+  {"name": "Ground beef", "unit": "per lb, 100% beef", "tag": "BEEF", "color": "#dc2626", "then": 1.58, "now": 6.76}
+ ],
+ "cpi": {"amount": 10, "factor": 2.528, "avgRate": 0.026},
+ "source": "Source: BLS average prices, Oct 1990 vs Oct 2026",
+ "outroBig": "Your money is growing… or shrinking.",
+ "outroSmall": "There's no standing still.",
+ "scenes": [
+  {"key": "hook", "say": "In 1990, ten dollars bought these four groceries, and you got change back. Today, the same four cost over fifteen dollars. Let's go item by item.", "expr": "choque"},
+  {"key": "item1", "say": "A gallon of gas. One thirty eight in October 1990. Four forty five today. More than three times the price.", "expr": "espanto"},
+  {"key": "item2", "say": "A dozen eggs. About one dollar back then. Two thirty two now.", "expr": "desconfiado"},
+  {"key": "item3", "say": "A pound of white bread. Seventy one cents. Now one eighty six.", "gesto": "contar_um"},
+  {"key": "item4", "say": "And ground beef. One fifty eight a pound in 1990. Six seventy six today. Over four times more.", "expr": "panico"},
+  {"key": "total", "say": "Same four items. Four sixty eight in 1990. Fifteen thirty nine today. About three point three times the price.", "gesto": "explicar"},
+  {"key": "drawer", "say": "Official inflation data says ten dollars in 1990 is worth about twenty five today. Flip it around: a ten dollar bill left in a drawer since 1990 now buys what three ninety six bought back then.", "expr": "triste_lagrima"},
+  {"key": "lesson", "say": "That's inflation, about two point six percent a year on average. Cash that earns nothing quietly loses value every single year. That's why people learn about high yield savings, bonds and index funds. Education, not advice.", "gesto": "grafico_subir"},
+  {"key": "outro", "say": "Your money is either growing, or shrinking. Save this, and follow for more.", "expr": "sorriso", "pause": 0.8}
+ ]}

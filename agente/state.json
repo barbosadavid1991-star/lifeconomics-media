@@ -59,6 +59,32 @@
         "posts/2026-12-03-3-kid-console-deal/slide_4.jpg",
         "posts/2026-12-03-3-kid-console-deal/slide_5.jpg"
       ]
+    },
+    {
+      "id": "2026-12-03-4",
+      "data": "2026-12-03",
+      "n": 1,
+      "top5_n": 1,
+      "pasta": "posts/2026-12-03-4-inflation-1990",
+      "tipo": "video+carrossel",
+      "titulo": "$10 in 1990 vs $10 today",
+      "pilar": "investir",
+      "inspiracao": "reel marktilbury Deru4c2ujg- (16,7M views)",
+      "estado": "criada; aguarda aprovação do David",
+      "pedido": "David no chat (03/12 ~21h): fazer post novo agora, escolheu Inflação; manter carrosséis repetidos 4/12 e 5/12",
+      "formatos": [
+        "reel",
+        "carrossel",
+        "imagem",
+        "x"
+      ],
+      "carrossel": [
+        "posts/2026-12-03-4-inflation-1990/slide_1.jpg",
+        "posts/2026-12-03-4-inflation-1990/slide_2.jpg",
+        "posts/2026-12-03-4-inflation-1990/slide_3.jpg",
+        "posts/2026-12-03-4-inflation-1990/slide_4.jpg",
+        "posts/2026-12-03-4-inflation-1990/slide_5.jpg"
+      ]
     }
   ],
   "publicacoes": [
@@ -204,6 +230,10 @@
     {
       "data": "2026-12-03",
       "nota": "16:42: sem mensagens novas no Telegram. Publicado o reel do post 3 no IG (Composio, lifeconomicshq): https://www.instagram.com/reel/DgflauvxpZm/. David avisado."
+    },
+    {
+      "data": "2026-12-03",
+      "nota": "21:15: token do @lifeconomicshq_bot desapareceu outra vez do workbench (sandbox nova só tem o token do outro robô). Sem Telegram. David pediu no chat post novo: criado 2026-12-03-4 (inflação 1990 vs hoje, 84 s + carrossel 5). Pré-visualização enviada no chat; publica depois da aprovação."
     }
   ],
   "melhorias": [
@@ -222,6 +252,10 @@
     {
       "data": "2026-12-03",
       "feito": "David respondeu «Voz sim» no Telegram: Kokoro aprovado como voz por defeito."
+    },
+    {
+      "data": "2026-12-03",
+      "feito": "Remotion: composição PriceThen (preços então vs agora, barras, recibo, nota de $10 a encolher, curva de inflação) e PriceCarousel (5 slides)"
     }
   ],
   "testes_canto": [
@@ -240,6 +274,14 @@
         "bl"
       ],
       "nota": "alterna por cena; Bit a falar (catálogo novo)"
+    },
+    {
+      "post": "2026-12-03-4",
+      "cantos": [
+        "bl",
+        "br"
+      ],
+      "nota": "alterna por cena; começa à esquerda"
     }
   ],
   "pendente": [
