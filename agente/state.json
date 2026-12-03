@@ -70,7 +70,7 @@
       "titulo": "$10 in 1990 vs $10 today",
       "pilar": "investir",
       "inspiracao": "reel marktilbury Deru4c2ujg- (16,7M views)",
-      "estado": "criada; pré-visualização no Telegram; aguarda «4 sim»",
+      "estado": "publicada (IG reel 21:19; Metricool 21:40–21:50); IG carrossel pendente 6/12",
       "pedido": "David no chat (03/12 ~21h): fazer post novo agora, escolheu Inflação; manter carrosséis repetidos 4/12 e 5/12",
       "formatos": [
         "reel",
@@ -84,7 +84,8 @@
         "posts/2026-12-03-4-inflation-1990/slide_3.jpg",
         "posts/2026-12-03-4-inflation-1990/slide_4.jpg",
         "posts/2026-12-03-4-inflation-1990/slide_5.jpg"
-      ]
+      ],
+      "aprovada_por": "David no chat (03/12 ~21h20: «sim a tudo, manda para todas as redes»)"
     }
   ],
   "publicacoes": [
@@ -184,10 +185,45 @@
       "id": "17995722450119683",
       "link": "https://www.instagram.com/reel/DgflauvxpZm/",
       "quando": "2026-12-03T16:43"
+    },
+    {
+      "proposta": "2026-12-03-4",
+      "rede": "instagram reel",
+      "via": "composio",
+      "id": "18475861966139910",
+      "link": "https://www.instagram.com/reel/DggE-gLtxcY/",
+      "quando": "2026-12-03T21:19"
+    },
+    {
+      "proposta": "2026-12-03-4",
+      "rede": "tiktok+youtube_short+facebook reel",
+      "via": "metricool",
+      "id": 453226744,
+      "quando": "2026-12-03T21:40 (agendado)"
+    },
+    {
+      "proposta": "2026-12-03-4",
+      "rede": "threads (carrossel)",
+      "via": "metricool",
+      "id": 453226563,
+      "quando": "2026-12-03T21:45 (agendado)"
+    },
+    {
+      "proposta": "2026-12-03-4",
+      "rede": "pinterest (slide 1)",
+      "via": "metricool",
+      "id": 453226585,
+      "quando": "2026-12-03T21:50 (agendado)"
+    },
+    {
+      "proposta": "2026-12-03-4",
+      "rede": "x (texto)",
+      "via": "telegram ao David",
+      "quando": "2026-12-03T21:20"
     }
   ],
   "metricool_mes": {
-    "2026-12": 15
+    "2026-12": 18
   },
   "ultimo_link_instagram": "2026-12-02",
   "log": [
@@ -238,6 +274,10 @@
     {
       "data": "2026-12-03",
       "nota": "21:25: David deu de novo o token (validado @lifeconomicshq_bot), guardado nos 2 caminhos do workbench (sandbox c1d8; atenção: o workbench às vezes abre outra sandbox sem estes ficheiros). Pré-visualização do post 4 enviada no Telegram; aguarda «4 sim»."
+    },
+    {
+      "data": "2026-12-03",
+      "nota": "21:20: David aprovou no chat o post 4 para todas as redes. IG reel publicado; Metricool agendado (18/20, ficam 2 de reserva → resto do mês só IG pelo Composio salvo emergência). Texto X enviado no Telegram."
     }
   ],
   "melhorias": [
@@ -298,6 +338,11 @@
       "proposta": "2026-12-03-3",
       "rede": "instagram carrossel",
       "quando": "2026-12-05 depois das 15h (Composio; slide_1..5.jpg)"
+    },
+    {
+      "proposta": "2026-12-03-4",
+      "rede": "instagram carrossel",
+      "quando": "2026-12-06 depois das 15h (Composio; slide_1..5.jpg; legenda instagram)"
     }
   ],
   "temas_publicados": [
@@ -324,6 +369,12 @@
       "pilar": "mentalidade",
       "formato": "reel+carrossel+pin",
       "proposta": "2026-12-03-3"
+    },
+    {
+      "data": "2026-12-03",
+      "pilar": "investir",
+      "formato": "reel+carrossel+pin",
+      "proposta": "2026-12-03-4"
     }
   ],
   "desempenho": {
