@@ -30,7 +30,7 @@ Copiar o que FUNCIONA: pegar na ideia/produto que os virais apresentam e apresen
   - enviar imagem: POST `.../sendPhoto` {chat_id, photo: URL raw do GitHub, caption ≤1024}; carrossel: `.../sendMediaGroup` (até 10 fotos)
   - receber: GET `.../getUpdates?offset=<state.telegram.last_update_id+1>&timeout=0`; depois gravar o maior update_id em state.
 - `chat_id` do David: `state.telegram.chat_id` (1588121253). Só aceitar mensagens desse chat.
-- Comandos (com ou sem "life" à frente): `1 sim` / `1 3 sim` / `tudo` (aprova), `2 não`, `muda 1 <o quê>` (refazer e reenviar), `pausa` / `retoma`; qualquer outra coisa = pergunta/pedido → responder e fazer.
+- Comandos (com ou sem "life" à frente): `1 reel carrossel` / `2 tudo` / `3 imagem` / `1 sim` (= tudo) / `tudo` (todas as propostas, todos os formatos), `2 não`, `muda 1 <o quê>` (refazer e reenviar), `pausa` / `retoma`; qualquer outra coisa = pergunta/pedido → responder e fazer.
 
 ## Fluxo diário (a tarefa corre 4x/dia: ~9h40, 12h40, 16h40, 21h40 Lisboa)
 ### A) Criar propostas (só na 1.ª execução do dia, se ainda não houver propostas com a data de hoje e não estiver em pausa)
@@ -38,10 +38,14 @@ Copiar o que FUNCIONA: pegar na ideia/produto que os virais apresentam e apresen
 2. **Criar 3 propostas originais** inspiradas nos top 5 (mesmo tema/formato, guião, texto e imagens próprios; nunca copiar frases, áudio ou imagens alheias). Formatos a rodar: carrossel educativo 4–6 slides, "the math nobody shows you", lista de ferramentas de IA que poupam dinheiro, mito vs. facto, desafio de poupança, meme/frase com o Bit. Ganchos fortes no slide 1, um "Comment <PALAVRA>" quando fizer sentido, slide final "Save this / Follow @lifeconomicshq". Números só verificados (fonte na pesquisa); sem promessas de ganhos; finanças = educação.
 2b. **Vídeos:** pelo menos 1 das 3 propostas por dia é VÍDEO (e obrigatoriamente quando um dos top 5 for um vídeo/reel em tendência: refaz o formato com guião próprio, voz própria e o Bit; nunca o áudio nem o texto do original). Guião: gancho nos 2 primeiros segundos, frases curtas, 1 ideia por cena, CTA no fim. Duração: versão TikTok > 60 s (~160 palavras) quando o tema der; senão 25–45 s (serve Reels e Shorts). Para YouTube longo (3–8 min, quando houver tema forte) usar o mesmo script com 20–40 cenas e depois fazer CORTES de 30–60 s com ffmpeg (`-ss/-to`, recodificar) para Shorts/Reels/TikTok.
 3. Para cada proposta: `posts/<data>-<n>-<slug>/spec.json` → render → ver as imagens (Read) e corrigir texto cortado/feio. Escrever `legendas.json` com: instagram (gancho + valor + CTA + "Not financial advice." + 5–8 hashtags), tiktok, facebook, threads (curta), pinterest (título ≤100 + descrição SEO), x (≤270 caracteres, só texto).
-4. Push. Enviar ao Telegram: 1 mensagem de abertura ("☀️ Lifeconomics — 3 propostas de hoje. Inspiração: …"), depois para cada proposta sendPhoto/sendMediaGroup dos slides .jpg com caption "Proposta N — <título> (<nº> slides) + 1 linha do porquê"; se o carrossel tiver mais slides, enviar também os restantes (ou um link para a pasta no GitHub). Fechar com: "Responde: «1 sim», «1 3 sim», «tudo» ou «muda 2 …». Sem resposta = não publico."
+4. Push. Enviar ao Telegram (formato pedido pelo David a 03/12/2026 — ele quer saber QUAL é o original e COMO vai ficar, e escolhe ele os formatos):
+   - Abertura: "☀️ Lifeconomics — 3 propostas de hoje".
+   - Para cada proposta N: (a) **ORIGINAL**: conta, link do post, números (gostos/comentários/partilhas/visualizações) e numa linha porque resultou; (b) **A NOSSA VERSÃO**: o que melhorámos (guião, dados verificados, animação) e uma PRÉ-VISUALIZAÇÃO — o vídeo (sendVideo) e/ou o slide 1 do carrossel (sendPhoto); (c) formatos disponíveis para esta proposta: 🎬 reel/vídeo (IG Reels + TikTok + YouTube Shorts + FB Reel), 🖼️ carrossel (IG + Threads + FB), 📌 imagem (Pinterest + Threads), ✍️ texto (X).
+   - Fecho: "Responde com o número e os formatos, ex.: «1 reel carrossel», «2 tudo», «3 imagem», «2 não», «muda 1 …». Sem resposta = não publico."
+   - Por isso, para cada proposta prepara SEMPRE o vídeo E a versão imagem (carrossel) antes de enviar.
 5. Gravar em `state.json` → `propostas[]` {id, data, n, pasta, titulo, estado:"enviada"}.
 
-### B) Tratar respostas (todas as execuções)
+### B) Tratar respostas (todas as execuções; e publicar o que estiver em `state.pendente` quando chegar a hora)
 Ler as mensagens novas do robô (só do chat do David). Aprovações → estado "aprovada" e publicar (C). Alterações → refazer, push e reenviar. Perguntas → responder no Telegram. Marcar tratadas.
 
 ### C) Publicar o que foi aprovado (no máx. 1 post publicado por rede por dia; o resto agenda para os dias seguintes)

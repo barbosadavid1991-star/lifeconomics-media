@@ -24,12 +24,8 @@
       "tipo": "video",
       "titulo": "I replaced 9 paid apps with free ones",
       "inspiracao": "reel augustoiago.js DfV7-w3xJKw",
-      "estado": "aprovada",
+      "estado": "publicada",
       "aprovada_por": "David: «Está bem.» no Telegram + 👏 no chat (03/12 00:48)",
-      "publicar_em": {
-        "instagram_reel": "2026-12-03T15:00 Lisboa (execução 16h41)",
-        "instagram_carrossel": "2026-12-04T15:00 Lisboa (execução 16h41)"
-      },
       "carrossel": [
         "posts/2026-12-03-2-paid-to-free-swaps/slide_1.jpg",
         "posts/2026-12-03-2-paid-to-free-swaps/slide_2.jpg",
@@ -63,29 +59,48 @@
     },
     {
       "proposta": "2026-12-03-2",
+      "rede": "instagram reel",
+      "via": "composio",
+      "link": "https://www.instagram.com/reel/Dgd54iChQGq/",
+      "quando": "2026-12-03T01:05"
+    },
+    {
+      "proposta": "2026-12-03-2",
       "rede": "tiktok+youtube_short",
       "via": "metricool",
-      "id": 451855751,
-      "quando": "2026-12-03T15:10 (agendado)",
-      "nota": "vídeo atualizado (Bit nos cantos)"
+      "id": 451860054,
+      "quando": "2026-12-03T01:08"
     },
     {
       "proposta": "2026-12-03-2",
       "rede": "threads (carrossel)",
       "via": "metricool",
-      "id": 451855907,
-      "quando": "2026-12-04T15:30 (agendado)"
+      "id": 451860068,
+      "quando": "2026-12-03T01:08"
     },
     {
       "proposta": "2026-12-03-2",
       "rede": "pinterest (slide 1)",
       "via": "metricool",
-      "id": 451855917,
-      "quando": "2026-12-04T15:40 (agendado)"
+      "id": 451860073,
+      "quando": "2026-12-03T01:09"
+    },
+    {
+      "proposta": "2026-12-03-2",
+      "rede": "facebook reel",
+      "via": "metricool",
+      "id": 451860087,
+      "quando": "2026-12-03T01:09"
+    },
+    {
+      "proposta": "2026-12-03-2",
+      "rede": "x (texto)",
+      "via": "browser",
+      "quando": "2026-12-03T01:06"
     }
   ],
   "metricool_mes": {
-    "2026-12": 11
+    "2026-12": 12
   },
   "ultimo_link_instagram": "2026-12-02",
   "log": [
@@ -112,6 +127,13 @@
         "bl"
       ],
       "nota": "alterna por cena"
+    }
+  ],
+  "pendente": [
+    {
+      "proposta": "2026-12-03-2",
+      "rede": "instagram carrossel",
+      "quando": "2026-12-04 depois das 15h (Composio, conta lifeconomics; slides slide_1..5.jpg; legenda instagram)"
     }
   ]
 }
