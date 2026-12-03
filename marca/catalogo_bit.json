@@ -1,0 +1,259 @@
+{
+ "expressoes": {
+  "sorriso_leve": "bit/expr2/sorriso_leve.png",
+  "sorriso": "bit/expr2/sorriso.png",
+  "riso": "bit/expr2/riso.png",
+  "a_rir_lagrimas": "bit/expr2/a_rir_lagrimas.png",
+  "sorriso_suave": "bit/expr2/sorriso_suave.png",
+  "confiante_leve": "bit/expr2/confiante_leve.png",
+  "brilho": "bit/expr2/brilho.png",
+  "espanto": "bit/expr2/espanto.png",
+  "choque": "bit/expr2/choque.png",
+  "maravilhado": "bit/expr2/maravilhado.png",
+  "apaixonado": "bit/expr2/apaixonado.png",
+  "coracoes": "bit/expr2/coracoes.png",
+  "beijo": "bit/expr2/beijo.png",
+  "estrela_confiante": "bit/expr2/estrela_confiante.png",
+  "neutro": "bit/expr2/neutro.png",
+  "constrangido": "bit/expr2/constrangido.png",
+  "nervoso_suor": "bit/expr2/nervoso_suor.png",
+  "roer_unhas": "bit/expr2/roer_unhas.png",
+  "panico": "bit/expr2/panico.png",
+  "aflito": "bit/expr2/aflito.png",
+  "alivio": "bit/expr2/alivio.png",
+  "irritado": "bit/expr2/irritado.png",
+  "furioso": "bit/expr2/furioso.png",
+  "zangado": "bit/expr2/zangado.png",
+  "fumo_raiva": "bit/expr2/fumo_raiva.png",
+  "frustrado": "bit/expr2/frustrado.png",
+  "serio": "bit/expr2/serio.png",
+  "assobio": "bit/expr2/assobio.png",
+  "a_pensar": "bit/expr2/a_pensar.png",
+  "a_pensar_balao": "bit/expr2/a_pensar_balao.png",
+  "ideia": "bit/expr2/ideia.png",
+  "contente": "bit/expr2/contente.png",
+  "calmo": "bit/expr2/calmo.png",
+  "desconfiado": "bit/expr2/desconfiado.png",
+  "lupa": "bit/expr2/lupa.png",
+  "bocejo": "bit/expr2/bocejo.png",
+  "sono": "bit/expr2/sono.png",
+  "aborrecido": "bit/expr2/aborrecido.png",
+  "triste_lagrima": "bit/expr2/triste_lagrima.png",
+  "entediado": "bit/expr2/entediado.png",
+  "desapontado": "bit/expr2/desapontado.png",
+  "dor_de_cabeca": "bit/expr2/dor_de_cabeca.png",
+  "vitoria": "bit/expr2/vitoria.png",
+  "festejar": "bit/expr2/festejar.png",
+  "ok": "bit/expr2/ok.png",
+  "polegar_cima": "bit/expr2/polegar_cima.png",
+  "polegar_baixo": "bit/expr2/polegar_baixo.png",
+  "confuso": "bit/expr2/confuso.png",
+  "facepalm": "bit/expr2/facepalm.png"
+ },
+ "gestos": {
+  "apresentar": "bit/gestos/apresentar.png",
+  "polegar_cima": "bit/gestos/polegar_cima.png",
+  "ok": "bit/gestos/ok.png",
+  "acenar": "bit/gestos/acenar.png",
+  "parar": "bit/gestos/parar.png",
+  "mostrar_lado": "bit/gestos/mostrar_lado.png",
+  "dois_polegares": "bit/gestos/dois_polegares.png",
+  "coracao_maos": "bit/gestos/coracao_maos.png",
+  "punho_vitoria": "bit/gestos/punho_vitoria.png",
+  "apontar_para_ti": "bit/gestos/apontar_para_ti.png",
+  "celebrar": "bit/gestos/celebrar.png",
+  "a_pensar": "bit/gestos/a_pensar.png",
+  "ideia": "bit/gestos/ideia.png",
+  "ver_relogio": "bit/gestos/ver_relogio.png",
+  "tablet": "bit/gestos/tablet.png",
+  "telemovel": "bit/gestos/telemovel.png",
+  "portatil": "bit/gestos/portatil.png",
+  "livro": "bit/gestos/livro.png",
+  "lupa": "bit/gestos/lupa.png",
+  "binoculos": "bit/gestos/binoculos.png",
+  "aperto_mao": "bit/gestos/aperto_mao.png",
+  "saco_dinheiro": "bit/gestos/saco_dinheiro.png",
+  "grafico_subir": "bit/gestos/grafico_subir.png",
+  "relogio": "bit/gestos/relogio.png",
+  "calendario": "bit/gestos/calendario.png",
+  "explicar": "bit/gestos/explicar.png",
+  "contar_um": "bit/gestos/contar_um.png",
+  "contar_dois": "bit/gestos/contar_dois.png",
+  "ideia_dedo": "bit/gestos/ideia_dedo.png",
+  "apontar_esq": "bit/gestos/apontar_esq.png",
+  "apontar_dir": "bit/gestos/apontar_dir.png",
+  "encolher_ombros": "bit/gestos/encolher_ombros.png",
+  "bracos_cruzados": "bit/gestos/bracos_cruzados.png",
+  "facepalm": "bit/gestos/facepalm.png"
+ },
+ "labios": {
+  "labio_01": {
+   "src": "bit/labios/labio_01.png",
+   "abertura": 0
+  },
+  "labio_02": {
+   "src": "bit/labios/labio_02.png",
+   "abertura": 0
+  },
+  "labio_03": {
+   "src": "bit/labios/labio_03.png",
+   "abertura": 0
+  },
+  "labio_04": {
+   "src": "bit/labios/labio_04.png",
+   "abertura": 1
+  },
+  "labio_05": {
+   "src": "bit/labios/labio_05.png",
+   "abertura": 2
+  },
+  "labio_06": {
+   "src": "bit/labios/labio_06.png",
+   "abertura": 3
+  },
+  "labio_07": {
+   "src": "bit/labios/labio_07.png",
+   "abertura": 3
+  },
+  "labio_08": {
+   "src": "bit/labios/labio_08.png",
+   "abertura": 3
+  },
+  "labio_09": {
+   "src": "bit/labios/labio_09.png",
+   "abertura": 3
+  },
+  "labio_10": {
+   "src": "bit/labios/labio_10.png",
+   "abertura": 3
+  },
+  "labio_11": {
+   "src": "bit/labios/labio_11.png",
+   "abertura": 3
+  },
+  "labio_12": {
+   "src": "bit/labios/labio_12.png",
+   "abertura": 3
+  },
+  "labio_13": {
+   "src": "bit/labios/labio_13.png",
+   "abertura": 2
+  },
+  "labio_14": {
+   "src": "bit/labios/labio_14.png",
+   "abertura": 1
+  },
+  "labio_15": {
+   "src": "bit/labios/labio_15.png",
+   "abertura": 0
+  },
+  "labio_16": {
+   "src": "bit/labios/labio_16.png",
+   "abertura": 0
+  },
+  "labio_17": {
+   "src": "bit/labios/labio_17.png",
+   "abertura": 1
+  },
+  "labio_18": {
+   "src": "bit/labios/labio_18.png",
+   "abertura": 1
+  },
+  "labio_19": {
+   "src": "bit/labios/labio_19.png",
+   "abertura": 2
+  },
+  "labio_20": {
+   "src": "bit/labios/labio_20.png",
+   "abertura": 3
+  },
+  "labio_21": {
+   "src": "bit/labios/labio_21.png",
+   "abertura": 2
+  },
+  "labio_22": {
+   "src": "bit/labios/labio_22.png",
+   "abertura": 2
+  },
+  "labio_23": {
+   "src": "bit/labios/labio_23.png",
+   "abertura": 2
+  },
+  "labio_24": {
+   "src": "bit/labios/labio_24.png",
+   "abertura": 0
+  },
+  "labio_25": {
+   "src": "bit/labios/labio_25.png",
+   "abertura": 0
+  },
+  "labio_26": {
+   "src": "bit/labios/labio_26.png",
+   "abertura": 3
+  },
+  "labio_27": {
+   "src": "bit/labios/labio_27.png",
+   "abertura": 2
+  },
+  "labio_28": {
+   "src": "bit/labios/labio_28.png",
+   "abertura": 3
+  },
+  "labio_29": {
+   "src": "bit/labios/labio_29.png",
+   "abertura": 1
+  },
+  "labio_30": {
+   "src": "bit/labios/labio_30.png",
+   "abertura": 1
+  },
+  "labio_31": {
+   "src": "bit/labios/labio_31.png",
+   "abertura": 1
+  },
+  "labio_32": {
+   "src": "bit/labios/labio_32.png",
+   "abertura": 2
+  },
+  "labio_33": {
+   "src": "bit/labios/labio_33.png",
+   "abertura": 1
+  },
+  "labio_34": {
+   "src": "bit/labios/labio_34.png",
+   "abertura": 1
+  },
+  "labio_35": {
+   "src": "bit/labios/labio_35.png",
+   "abertura": 2
+  },
+  "labio_36": {
+   "src": "bit/labios/labio_36.png",
+   "abertura": 2
+  },
+  "labio_37": {
+   "src": "bit/labios/labio_37.png",
+   "abertura": 0
+  },
+  "labio_38": {
+   "src": "bit/labios/labio_38.png",
+   "abertura": 0
+  },
+  "labio_39": {
+   "src": "bit/labios/labio_39.png",
+   "abertura": 0
+  },
+  "labio_40": {
+   "src": "bit/labios/labio_40.png",
+   "abertura": 0
+  },
+  "labio_41": {
+   "src": "bit/labios/labio_41.png",
+   "abertura": 1
+  },
+  "labio_42": {
+   "src": "bit/labios/labio_42.png",
+   "abertura": 1
+  }
+ }
+}

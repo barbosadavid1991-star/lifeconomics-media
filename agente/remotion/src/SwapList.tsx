@@ -12,6 +12,7 @@ import {
 } from "remotion";
 import { Audio } from "@remotion/media";
 import { loadFont } from "@remotion/fonts";
+import CAT from "./catalogo_bit.json";
 
 loadFont({ family: "Inter", url: staticFile("fonts/Inter.ttf"), weight: "100 900" });
 
@@ -23,7 +24,7 @@ export type Swap = {
   note: string;
   color?: string;
 };
-export type Scene = { key: string; say: string; pose?: string; expr?: string; start: number; dur: number };
+export type Scene = { key: string; say: string; pose?: string; expr?: string; gesto?: string; start: number; dur: number };
 export type SwapListProps = {
   id: string;
   title: string;
@@ -369,25 +370,35 @@ const BitCorner: React.FC<{ p: SwapListProps }> = ({ p }) => {
 };
 
 
-/* Bit a falar (meio corpo): boca sincronizada com a voz (amp por frame) e expressão da cena nas pausas. */
-const MOUTHS = ["meio", "A", "E", "O", "U", "MBP", "FV", "A", "meio", "E"];
+/* Bit a falar (meio corpo): boca sincronizada com a voz (42 bocas do catálogo, por abertura) e expressão da cena nas pausas.
+   Se a cena tiver "gesto", mostra o Bit de corpo inteiro nesse gesto (catálogo de 34 gestos). */
+const LAB: Record<number, string[]> = { 0: [], 1: [], 2: [], 3: [] };
+Object.values((CAT as any).labios).forEach((v: any) => LAB[v.abertura].push(v.src));
+const exprSrc = (name?: string) =>
+  name && (CAT as any).expressoes[name] ? (CAT as any).expressoes[name] : `bit/expr/${name ?? "sorriso"}.png`;
 const BitTalker: React.FC<{ p: SwapListProps }> = ({ p }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const idx = Math.max(0, p.scenes.findIndex((s) => frame >= s.start && frame < s.start + s.dur));
   const scene = p.scenes[idx] ?? p.scenes[p.scenes.length - 1];
-  const corner = cornerAt(p, frame);
-  const right = corner === "br";
-  const a = p.amp[Math.min(frame, p.amp.length - 1)] ?? 0;
-  const quiet = [0, 1, 2].every((d) => (p.amp[Math.max(0, frame - d)] ?? 0) < 0.06);
-  // muda de boca a cada 3 frames enquanto fala (parece sílabas); boca fechada em silêncio curto, expressão em pausa longa
-  const slot = Math.floor(frame / 3);
-  const mouth = a < 0.06 ? "fechada" : a > 0.45 ? (slot % 2 ? "A" : "O") : MOUTHS[(slot * 7 + idx) % MOUTHS.length];
-  const longPause = quiet && [3, 4, 5, 6, 7, 8].every((d) => (p.amp[Math.max(0, frame - d)] ?? 0) < 0.06);
-  const src = longPause ? `bit/expr/${scene?.expr ?? "sorriso"}.png` : `bit/boca/${mouth}.png`;
+  const right = cornerAt(p, frame) === "br";
+  const amp = (f: number) => p.amp[Math.max(0, Math.min(f, p.amp.length - 1))] ?? 0;
+  const a = amp(frame);
   const local = frame - (scene?.start ?? 0);
   const enter = spring({ frame: local, fps, config: { damping: 14 } });
-  const h = 430;
+  const gesto = scene?.gesto && (CAT as any).gestos[scene.gesto];
+  let src: string;
+  let h = 400;
+  if (gesto) {
+    src = gesto;
+    h = 520;
+  } else {
+    const longPause = [0, 1, 2, 3, 4, 5, 6, 7, 8].every((d) => amp(frame - d) < 0.06);
+    const lvl = a < 0.06 ? 0 : a < 0.2 ? 1 : a < 0.4 ? 2 : 3;
+    const slot = Math.floor(frame / 3);
+    const pool = lvl === 0 ? [LAB[0][0]] : LAB[lvl];
+    src = longPause ? exprSrc(scene?.expr) : pool[(slot * 7 + idx * 3) % pool.length];
+  }
   return (
     <div
       style={{
@@ -395,7 +406,7 @@ const BitTalker: React.FC<{ p: SwapListProps }> = ({ p }) => {
         bottom: 78,
         [right ? "right" : "left"]: 10,
         height: h,
-        translate: `${(right ? 1 : -1) * interpolate(enter, [0, 1], [260, 0])}px ${Math.sin(frame / 7) * 4 - a * 10}px`,
+        translate: `${(right ? 1 : -1) * interpolate(enter, [0, 1], [300, 0])}px ${Math.sin(frame / 7) * 4 - a * 10}px`,
         rotate: `${Math.sin(frame / 11) * 2 + (a > 0.3 ? Math.sin(frame / 3) * 1.2 : 0)}deg`,
         transformOrigin: "bottom center",
       }}
