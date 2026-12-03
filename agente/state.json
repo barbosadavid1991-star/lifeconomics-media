@@ -33,6 +33,30 @@
         "posts/2026-12-03-2-paid-to-free-swaps/slide_4.jpg",
         "posts/2026-12-03-2-paid-to-free-swaps/slide_5.jpg"
       ]
+    },
+    {
+      "id": "2026-12-03-3",
+      "data": "2026-12-03",
+      "n": 2,
+      "top5_n": 2,
+      "pasta": "posts/2026-12-03-3-kid-console-deal",
+      "tipo": "video+carrossel",
+      "titulo": "My son tried to get me to buy him a $300 console",
+      "pilar": "mentalidade",
+      "inspiracao": "reel marktilbury DfXQut_u1Ow (Son Tries To Trick Millionaire Dad, 1,2M views)",
+      "estado": "criada",
+      "aprovada_por": "David no chat (03/12 ~07h48: «Opção 2»)",
+      "formatos": [
+        "reel",
+        "carrossel"
+      ],
+      "carrossel": [
+        "posts/2026-12-03-3-kid-console-deal/slide_1.jpg",
+        "posts/2026-12-03-3-kid-console-deal/slide_2.jpg",
+        "posts/2026-12-03-3-kid-console-deal/slide_3.jpg",
+        "posts/2026-12-03-3-kid-console-deal/slide_4.jpg",
+        "posts/2026-12-03-3-kid-console-deal/slide_5.jpg"
+      ]
     }
   ],
   "publicacoes": [
@@ -125,6 +149,10 @@
     {
       "data": "2026-12-03",
       "feito": "Remotion: composição SwapList (cartões animados, contador, Bit no canto com anel que reage à voz, legendas)"
+    },
+    {
+      "data": "2026-12-03",
+      "feito": "Remotion: composição ChatLesson (conversa de telemóvel + conta + juros compostos) e ChatCarousel (5 slides)"
     }
   ],
   "testes_canto": [
@@ -135,6 +163,14 @@
         "bl"
       ],
       "nota": "alterna por cena"
+    },
+    {
+      "post": "2026-12-03-3",
+      "cantos": [
+        "br",
+        "bl"
+      ],
+      "nota": "alterna por cena; Bit a falar (catálogo novo)"
     }
   ],
   "pendente": [

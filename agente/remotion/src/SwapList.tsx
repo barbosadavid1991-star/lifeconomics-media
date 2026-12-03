@@ -70,7 +70,7 @@ const Tile: React.FC<{ name: string; color?: string; size?: number }> = ({ name,
   </div>
 );
 
-const Background: React.FC = () => {
+export const Background: React.FC = () => {
   const frame = useCurrentFrame();
   return (
     <AbsoluteFill
@@ -90,7 +90,7 @@ const Background: React.FC = () => {
   );
 };
 
-const TopPill: React.FC<{ text: React.ReactNode }> = ({ text }) => (
+export const TopPill: React.FC<{ text: React.ReactNode }> = ({ text }) => (
   <div style={{ position: "absolute", top: 90, width: "100%", display: "flex", justifyContent: "center" }}>
     <div
       style={{
@@ -329,14 +329,14 @@ const Ticker: React.FC<{ p: SwapListProps }> = ({ p }) => {
 };
 
 export type Corner = "bl" | "br";
-const cornerAt = (p: SwapListProps, frame: number): Corner => {
+export const cornerAt = (p: SwapListProps, frame: number): Corner => {
   const i = Math.max(0, p.scenes.findIndex((s) => frame >= s.start && frame < s.start + s.dur));
   const seq = p.bitCorners && p.bitCorners.length ? p.bitCorners : (["br", "bl"] as Corner[]);
   return seq[i % seq.length];
 };
 
 /* Bit de corpo inteiro num canto (sem bola a cortar). Alterna de canto por cena (bitCorners). */
-const BitCorner: React.FC<{ p: SwapListProps }> = ({ p }) => {
+export const BitCorner: React.FC<{ p: SwapListProps }> = ({ p }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const idx = Math.max(0, p.scenes.findIndex((s) => frame >= s.start && frame < s.start + s.dur));
@@ -376,7 +376,7 @@ const LAB: Record<number, string[]> = { 0: [], 1: [], 2: [], 3: [] };
 Object.values((CAT as any).labios).forEach((v: any) => LAB[v.abertura].push(v.src));
 const exprSrc = (name?: string) =>
   name && (CAT as any).expressoes[name] ? (CAT as any).expressoes[name] : `bit/expr/${name ?? "sorriso"}.png`;
-const BitTalker: React.FC<{ p: SwapListProps }> = ({ p }) => {
+export const BitTalker: React.FC<{ p: SwapListProps }> = ({ p }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const idx = Math.max(0, p.scenes.findIndex((s) => frame >= s.start && frame < s.start + s.dur));
@@ -416,7 +416,7 @@ const BitTalker: React.FC<{ p: SwapListProps }> = ({ p }) => {
   );
 };
 
-const Captions: React.FC<{ p: SwapListProps }> = ({ p }) => {
+export const Captions: React.FC<{ p: SwapListProps }> = ({ p }) => {
   const frame = useCurrentFrame();
   const c = p.captions.find((x) => frame >= x.start && frame < x.end);
   if (!c) return null;
