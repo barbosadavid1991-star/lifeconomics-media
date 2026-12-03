@@ -43,6 +43,7 @@ Uma coisa é o que o David gosta, outra é o que a conta PRECISA de publicar. O 
 - ALERTA: se as escolhas do David desequilibrarem a conta (ex.: 3 dias seguidos só IA, ou um pilar acima de ~50% na semana, ou um pilar sem nada há 5+ dias), avisa-o no Telegram de forma curta e diz qual tema deve sair agora e porquê (com base nos pilares e no desempenho). Ele decide.
 
 ### A) 9h41 — TOP 5 ORIGINAIS (só links, ainda sem criar nada)
+Regra: a etapa A faz-se UMA vez por dia, na primeira execução do dia (pode ser antes das 9h41 se a tarefa for disparada à mão). Se `state.top5` já tiver entradas com a data de hoje, salta A e passa a B/C. Do mesmo modo, B (criar) faz-se na primeira execução a partir das 12h00, ou logo que o David responda com a escolha; C publica a partir das 15h00.
 1. Ler mensagens novas e métricas (ver acima).
 2. Pesquisa (Firecrawl e browser se preciso; 4–6 pesquisas + alguns scrapes): os posts com mais desempenho nos últimos dias no nicho (IG Reels/carrosséis, TikTok, YouTube Shorts, X; contas de referência: Mark Tilbury, Humphrey Yang, Paper Billions, The Infographics Show, @genai.works, @contentlab.cc, @notsure.ai, @princegupta.ai, nick_saraev, augustoiago.js e outras que surgirem). Escolher os TOP 5, cobrindo pelo menos 3 pilares diferentes.
 3. Gravar em `pesquisa/pesquisa_<data>.md` e em `state.top5` (data, n, link, conta, números, pilar, formato original, porquê resultou, como melhoramos).
