@@ -111,6 +111,10 @@
     {
       "data": "2026-12-03",
       "nota": "David: vídeo fraco mas publicar o que der e melhorar com o tempo. Próxima melhoria: gravações de ecrã reais (Playwright), Remotion, Bit a falar, voz Kokoro."
+    },
+    {
+      "data": "2026-12-03",
+      "nota": "07:35 Lisboa: token do @lifeconomicshq_bot em falta no workbench do Composio (/mnt/files vazio, nem o ficheiro principal nem a reserva). Sem Telegram: não enviei o Top 5 nem fiz a pesquisa (regra do AGENT.md). Guardei só as métricas do IG. O David tem de voltar a dar o token numa conversa."
     }
   ],
   "melhorias": [
@@ -156,6 +160,39 @@
       "proposta": "2026-12-03-2"
     }
   ],
-  "desempenho": {},
+  "desempenho": {
+    "atualizado": "2026-12-03T07:36Z",
+    "instagram": [
+      {
+        "post": "001",
+        "link": "https://www.instagram.com/p/DgdyInRCPOi/",
+        "tipo": "imagem",
+        "views": 6,
+        "reach": 1,
+        "saved": 0,
+        "shares": 0
+      },
+      {
+        "post": "2026-12-03-1",
+        "link": "https://www.instagram.com/reel/Dgd1_RbBOHf/",
+        "tipo": "reel",
+        "views": 1,
+        "reach": 1,
+        "saved": 0,
+        "shares": 0
+      },
+      {
+        "post": "2026-12-03-2",
+        "link": "https://www.instagram.com/reel/Dgd54iChQGq/",
+        "tipo": "reel",
+        "views": 13,
+        "reach": 5,
+        "saved": 1,
+        "shares": 0,
+        "canto": "br/bl"
+      }
+    ],
+    "resumo": "Conta nova, números ainda irrelevantes; o reel SwapList (poupar) rende mais que o das ferramentas."
+  },
   "top5": []
 }
