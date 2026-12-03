@@ -14,6 +14,9 @@ video.json:
   ]
 }
 pose: feliz | chocado | a_pensar | a_celebrar | a_apontar | portatil | null
+Opcional por cena (formato "ecrã em cima, Bit em baixo", como os reels de ferramentas):
+  "image": "caminho/para/screenshot.png"   -> painel com a imagem (ex.: screenshot da ferramenta feito com Firecrawl)
+  "chat": [["you","pergunta"],["ai","resposta"]] -> painel com uma conversa genérica de IA desenhada por nós (sem logótipos)
 Cada cena dura o tempo da narração (+ pausa). Para o TikTok pagar, o vídeo deve passar 60 s
 (~150–170 palavras de narração no total). Para Reels/Shorts 20–45 s chegam.
 
@@ -154,6 +157,43 @@ def background():
     return bg
 
 
+def rounded_panel(im, w_max=960, h_max=640):
+    im = im.convert("RGB")
+    r = min(w_max / im.width, h_max / im.height)
+    im = im.resize((int(im.width * r), int(im.height * r)), Image.LANCZOS)
+    mask = Image.new("L", im.size, 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, im.width - 1, im.height - 1], radius=28, fill=255)
+    out = Image.new("RGBA", (im.width + 16, im.height + 16), (0, 0, 0, 0))
+    ImageDraw.Draw(out).rounded_rectangle([0, 0, out.width - 1, out.height - 1], radius=34, fill=NAVY)
+    out.paste(im, (8, 8), mask)
+    return out
+
+
+def chat_panel(msgs, w=960):
+    f = font(REG, 40)
+    fb = font(BOLD, 30)
+    tmp = ImageDraw.Draw(Image.new("RGB", (10, 10)))
+    blocks, hgt = [], 40
+    for who, txt in msgs:
+        lines = wrap(tmp, txt, f, w - 220)
+        bh = len(lines) * 52 + 70
+        blocks.append((who, lines, bh))
+        hgt += bh + 30
+    im = Image.new("RGB", (w, hgt), (248, 250, 252))
+    d = ImageDraw.Draw(im)
+    y = 30
+    for who, lines, bh in blocks:
+        me = who.lower().startswith("you")
+        bw = max(d.textlength(l, font=f) for l in lines) + 60
+        x0 = w - bw - 30 if me else 30
+        d.rounded_rectangle([x0, y, x0 + bw, y + bh], radius=26, fill=(219, 234, 254) if me else "white", outline=(203, 213, 225), width=2)
+        d.text((x0 + 30, y + 14), "You" if me else "AI assistant", font=fb, fill=NAVY if me else GREEN)
+        for k, l in enumerate(lines):
+            d.text((x0 + 30, y + 56 + k * 52), l, font=f, fill=INK)
+        y += bh + 30
+    return im
+
+
 def scene_static(sc):
     """Camada com título e corpo (sem animação)."""
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -163,6 +203,14 @@ def scene_static(sc):
     for ln in lines:
         d.text((70, y), ln, font=f, fill=NAVY)
         y += int(s * 1.18)
+    panel = None
+    if sc.get("image"):
+        panel = rounded_panel(Image.open(sc["image"]))
+    elif sc.get("chat"):
+        panel = rounded_panel(chat_panel(sc["chat"]))
+    if panel is not None:
+        layer.paste(panel, ((W - panel.width) // 2, max(y + 20, 330)), panel)
+        return layer
     body = sc.get("body") or ""
     if body:
         fb, bl, bs = fit(d, body, REG, 46, 32, W - 140, 170)
@@ -192,11 +240,11 @@ def caption_chunks(text, dur):
     return out
 
 
-def draw_caption(frame, text, k):
+def draw_caption(frame, text, k, y_center=830):
     d = ImageDraw.Draw(frame)
     f = font(BOLD, 64)
     lines = wrap(d, text, f, W - 160)
-    y0 = 830 - len(lines) * 40
+    y0 = y_center - len(lines) * 40
     for i, ln in enumerate(lines):
         tw = d.textlength(ln, font=f)
         x = (W - tw) / 2
@@ -247,7 +295,9 @@ def main(spec_path):
     cover_saved = False
     for i, sc in enumerate(scenes):
         n = int(round(durs[i] * FPS))
-        p = pose_img(sc.get("pose"))
+        has_panel = bool(sc.get("image") or sc.get("chat"))
+        p = pose_img(sc.get("pose"), 560 if has_panel else 760)
+        cap_y = 1080 if has_panel else 830
         for f in range(n):
             t = f / FPS
             g = (t_scene0 + t)
@@ -265,11 +315,11 @@ def main(spec_path):
             if p is not None:
                 bob = int(10 * math.sin(2 * math.pi * 1.2 * g))
                 pa = min(1.0, max(0.0, (t - 0.1) / 0.3))
-                px = (W - p.width) // 2 + int((1 - pa) * 400)
+                px = ((W - p.width - 40) if has_panel else (W - p.width) // 2) + int((1 - pa) * 400)
                 frame.paste(p, (px, H - 130 - p.height - 20 + bob), p)
             for (s0, s1, txt) in caps[i]:
                 if s0 <= t - 0.15 < s1:
-                    draw_caption(frame, txt, f)
+                    draw_caption(frame, txt, f, cap_y)
                     break
             if not cover_saved and i == 0 and t >= 0.6:
                 frame.convert("RGB").save(os.path.join(out_dir, "capa.jpg"), quality=92)

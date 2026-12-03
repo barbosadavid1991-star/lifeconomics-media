@@ -1,0 +1,65 @@
+{
+ "id": "2026-12-03-1-5-free-money-tools",
+ "music_seed": 11,
+ "scenes": [
+  {
+   "title": "5 free tools that quietly save you money",
+   "say": "Here are five free tools that quietly save you money every single month. Stay until number four, because it's the one almost nobody uses.",
+   "pose": "chocado"
+  },
+  {
+   "title": "1. Rocket Money (free plan)",
+   "image": "posts/2026-12-03-1-5-free-money-tools/rocket.png",
+   "say": "Number one: Rocket Money. Connect your accounts, and the free plan shows every subscription you're still paying for. Then you cancel the ones you forgot.",
+   "pose": "a_apontar"
+  },
+  {
+   "title": "2. camelcamelcamel",
+   "image": "posts/2026-12-03-1-5-free-money-tools/camel.png",
+   "say": "Number two: camelcamelcamel. Paste any Amazon link and see its price history, so you never buy at the peak. Set an alert, and it emails you when the price drops.",
+   "pose": "a_pensar"
+  },
+  {
+   "title": "3. Google Flights price tracking",
+   "image": "posts/2026-12-03-1-5-free-money-tools/flights.png",
+   "say": "Number three: Google Flights. Turn on price tracking for your route, and Google tells you when fares go up or down. Free, and built right in.",
+   "pose": "feliz"
+  },
+  {
+   "title": "4. AI bill negotiation script",
+   "chat": [
+    [
+     "you",
+     "Write a short script to ask my internet provider for a lower price. I pay $80. A competitor offers $55."
+    ],
+    [
+     "ai",
+     "Hi! I've been a loyal customer for 3 years. I found a $55 plan elsewhere. Can you match it before I switch?"
+    ]
+   ],
+   "say": "Number four, the one nobody uses: ask an AI to write your bill negotiation script. Give it your provider, your price, and a competitor's offer. Then call, and read it.",
+   "pose": "portatil"
+  },
+  {
+   "title": "5. AI spending check",
+   "chat": [
+    [
+     "you",
+     "Here is last month's spending (no account numbers). Where am I overspending?"
+    ],
+    [
+     "ai",
+     "Food delivery is your biggest leak. Cooking three more nights a week could cut it by a third."
+    ]
+   ],
+   "say": "Number five: paste last month's spending into an AI, without any account numbers, and ask where you're overspending. You get a plan in seconds.",
+   "pose": "a_pensar"
+  },
+  {
+   "title": "Save this. Follow for more.",
+   "body": "Not financial advice.",
+   "say": "Save this so you don't forget, send it to the friend who's always broke before payday, and follow for more ways to keep more of your money.",
+   "pose": "a_celebrar"
+  }
+ ]
+}

@@ -4,7 +4,18 @@
     "last_update_id": 104064363
   },
   "pausa": false,
-  "propostas": [],
+  "propostas": [
+    {
+      "id": "2026-12-03-1",
+      "data": "2026-12-03",
+      "n": 1,
+      "pasta": "posts/2026-12-03-1-5-free-money-tools",
+      "tipo": "video",
+      "titulo": "5 free tools that quietly save you money",
+      "inspiracao": "reel nick_saraev DgP6f32vdxA (25 Claude Code plugins, 12k likes, 17k comentários)",
+      "estado": "enviada"
+    }
+  ],
   "publicacoes": [],
   "metricool_mes": {
     "2026-12": 5
