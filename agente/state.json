@@ -13,18 +13,45 @@
       "tipo": "video",
       "titulo": "5 free tools that quietly save you money",
       "inspiracao": "reel nick_saraev DgP6f32vdxA (25 Claude Code plugins, 12k likes, 17k comentários)",
-      "estado": "enviada"
+      "estado": "publicada",
+      "aprovada_por": "David no chat (03/12 00:28: «posta com o que conseguires»)"
     }
   ],
-  "publicacoes": [],
+  "publicacoes": [
+    {
+      "proposta": "2026-12-03-1",
+      "rede": "instagram",
+      "via": "composio",
+      "link": "https://www.instagram.com/reel/Dgd1_RbBOHf/",
+      "quando": "2026-12-03T00:30"
+    },
+    {
+      "proposta": "2026-12-03-1",
+      "rede": "tiktok",
+      "via": "metricool",
+      "id": 451835216,
+      "quando": "2026-12-03T00:40"
+    },
+    {
+      "proposta": "2026-12-03-1",
+      "rede": "youtube_short",
+      "via": "metricool",
+      "id": 451835216,
+      "quando": "2026-12-03T00:40"
+    }
+  ],
   "metricool_mes": {
-    "2026-12": 5
+    "2026-12": 7
   },
   "ultimo_link_instagram": "2026-12-02",
   "log": [
     {
       "data": "2026-12-02",
       "nota": "Post 001 (apresentação do Bit) publicado em IG, TikTok, FB, Threads, Pinterest via Metricool e X à mão."
+    },
+    {
+      "data": "2026-12-03",
+      "nota": "David: vídeo fraco mas publicar o que der e melhorar com o tempo. Próxima melhoria: gravações de ecrã reais (Playwright), Remotion, Bit a falar, voz Kokoro."
     }
   ]
 }
