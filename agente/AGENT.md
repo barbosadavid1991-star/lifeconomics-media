@@ -69,7 +69,7 @@ Horário bom para público EUA/UK: 14h–18h Lisboa. Se a aprovação chegar ant
   1. Voz mais natural: Kokoro TTS (grátis, Apache-2.0, pesos no HuggingFace) no lugar do Piper, mantendo o Piper como reserva.
   2. Gravações reais de ecrã das ferramentas/sites com Playwright (scroll, zoom, destaque), como nos reels de referência.
   3. Montagem dinâmica com a skill Remotion (palavras gigantes, cortes rápidos, zooms, transições).
-  4. Bit a falar (boca sincronizada com a voz) — precisa de 2–3 imagens novas do Bit feitas no ChatGPT do David pelo browser do PC; se o PC não estiver ligado, salta e tenta noutro dia.
+  4. Bit expressivo (David vai dar mais expressões/poses quando puder): boca sincronizada com a voz, gestos e expressões que mudam com o que diz — precisa de 2–3 imagens novas do Bit feitas no ChatGPT do David pelo browser do PC; se o PC não estiver ligado, salta e tenta noutro dia.
   5. Respostas automáticas «Comenta X → envio por DM» no Instagram (Composio, conta lifeconomics), só a quem comentou a palavra.
 - Regras: testar sempre num post de teste antes de usar; se piorar ou falhar, manter o método antigo. Nunca pagar nada. Quando uma melhoria ficar pronta, manda ao David no Telegram 1 linha + um exemplo (vídeo/imagem) — ele aprova ou não.
 - Objetivo agora é MONETIZAR: dar prioridade a vídeos > 60 s no TikTok (Creator Rewards), Shorts/Reels diários para crescer, e quando houver tema forte um vídeo longo de YouTube (3–8 min) com cortes.
