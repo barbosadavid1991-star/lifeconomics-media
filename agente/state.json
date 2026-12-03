@@ -180,6 +180,10 @@
     {
       "data": "2026-12-03",
       "nota": "07:54: aprovado no Telegram («Opção 2 tudo», «Gosto siga.»). Agendado Metricool 15:00–15:10 (3 posts, 15/20 no mês). Texto X enviado. IG reel na execução das 16h41; IG carrossel a 5/12."
+    },
+    {
+      "data": "2026-12-03",
+      "nota": "09:41: sem mensagens novas no Telegram. Top 5 e criação já feitos hoje; publicação IG fica para as 16h41. Melhoria do dia: Kokoro TTS (teste enviado ao David)."
     }
   ],
   "melhorias": [
@@ -190,6 +194,10 @@
     {
       "data": "2026-12-03",
       "feito": "Remotion: composição ChatLesson (conversa de telemóvel + conta + juros compostos) e ChatCarousel (5 slides)"
+    },
+    {
+      "data": "2026-12-03",
+      "feito": "Voz Kokoro TTS (am_michael, Apache-2.0, int8 CPU) é agora a voz por defeito em render_video.py/video_prep.py; Piper fica como reserva (LC_TTS=piper ou se o Kokoro falhar). Teste: posts/teste-kokoro (ChatLesson do post 3, 66 s). Enviado ao David para aprovar."
     }
   ],
   "testes_canto": [

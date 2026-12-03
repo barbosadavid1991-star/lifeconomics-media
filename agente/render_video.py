@@ -21,7 +21,7 @@ Cada cena dura o tempo da narração (+ pausa). Para o TikTok pagar, o vídeo de
 (~150–170 palavras de narração no total). Para Reels/Shorts 20–45 s chegam.
 
 Saída na pasta do json: reel_9x16.mp4 (1080x1920, H.264 + AAC), capa.jpg (1.º frame útil) e voz/legendas em /tmp.
-Tudo grátis e local: voz Piper (en_US-ryan-high, licença aberta), música original gerada com numpy.
+Tudo grátis e local: voz Kokoro (am_michael, Apache-2.0; LC_TTS=piper força a reserva Piper en_US-ryan-high), música original gerada com numpy.
 """
 import json, os, sys, subprocess, wave, math, tempfile
 import numpy as np
@@ -76,7 +76,42 @@ def fit(d, text, path, start, min_size, max_w, max_h):
 
 
 # ---------- áudio ----------
+KOKORO_DIR = os.path.expanduser("~/voices/kokoro")
+KOKORO_VOICE = os.environ.get("LC_KOKORO_VOICE", "am_michael")
+_kokoro = None
+
+
+def tts_kokoro(text):
+    """Kokoro TTS (Apache-2.0, grátis, CPU). Devolve float32 a SR ou None se não houver."""
+    global _kokoro
+    if os.environ.get("LC_TTS", "kokoro") != "kokoro":
+        return None
+    m, v = os.path.join(KOKORO_DIR, "kokoro-v1.0.int8.onnx"), os.path.join(KOKORO_DIR, "voices-v1.0.bin")
+    if not (os.path.exists(m) and os.path.exists(v)):
+        return None
+    try:
+        if _kokoro is None:
+            from kokoro_onnx import Kokoro
+            _kokoro = Kokoro(m, v)
+        a, sr = _kokoro.create(text, voice=KOKORO_VOICE, speed=float(os.environ.get("LC_KOKORO_SPEED", "1.05")),
+                               lang="en-gb" if KOKORO_VOICE.startswith("b") else "en-us")
+        a = np.asarray(a, dtype=np.float32)
+        if sr != SR:
+            x = np.linspace(0, len(a) - 1, int(len(a) * SR / sr))
+            a = np.interp(x, np.arange(len(a)), a).astype(np.float32)
+        return a
+    except Exception as e:  # reserva: Piper
+        print("kokoro falhou, uso Piper:", e, file=sys.stderr)
+        return None
+
+
 def tts(text, out_wav):
+    a = tts_kokoro(text)
+    if a is not None:
+        with wave.open(out_wav, "w") as w:
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
+            w.writeframes((np.clip(a, -1, 1) * 32767).astype(np.int16).tobytes())
+        return a
     p = subprocess.run([sys.executable, "-m", "piper", "-m", VOICE, "-f", out_wav,
                         "--length-scale", "0.95", "--sentence-silence", "0.15"],
                        input=text.encode(), capture_output=True)
