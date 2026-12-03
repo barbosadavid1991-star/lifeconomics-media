@@ -14,11 +14,14 @@ Mascote **Bit**: pixel-art, homem de topete escuro, barba aparada, óculos clubm
 - URL público de qualquer ficheiro: `https://raw.githubusercontent.com/barbosadavid1991-star/lifeconomics-media/main/<caminho>` (só funciona depois do push).
 - Git: `git -c user.name=Lifeconomics -c user.email=lifeconomicshq@gmail.com commit ...` e `git -c push.negotiate=true push origin HEAD`.
 
-## Telegram — robô PRÓPRIO da Lifeconomics (conta Composio alias "lifeconomics")
-- Em TODAS as chamadas Telegram passar `account` = a conta Telegram com alias "lifeconomics" (ver com COMPOSIO_MANAGE_CONNECTIONS list). **Nunca** usar a conta "assistente-david" (@Assistente19bot é de outros projetos).
-- `chat_id` do David: `state.telegram.chat_id`. Se estiver vazio, descobri-lo com `TELEGRAM_GET_UPDATES` (a 1.ª mensagem privada recebida) e gravar.
-- **Enviar:** `TELEGRAM_SEND_PHOTO` (photo = URL raw do GitHub, caption ≤1024) e `TELEGRAM_SEND_MESSAGE` (texto simples, sem parse_mode).
-- **Receber:** `TELEGRAM_GET_UPDATES` com `offset` = `state.telegram.last_update_id` + 1; depois de tratar, gravar o maior update_id. Só aceitar mensagens do chat do David.
+## Telegram — robô PRÓPRIO @lifeconomicshq_bot (API direta, NÃO pelas ferramentas TELEGRAM_* do Composio)
+- O Composio só tem ligado o robô de outros projetos (@Assistente19bot, alias "assistente-david"): **nunca** o uses para a Lifeconomics.
+- Token: no workbench do Composio (COMPOSIO_REMOTE_WORKBENCH), ficheiro `/mnt/files/.secrets/lifeconomics_bot_token` (reserva: `/mnt/files/lifeconomics/chaves_reserva/lifeconomics_bot_token`; se um faltar, recria-o a partir do outro, chmod 600). Nunca imprimir, registar ou pôr no GitHub. Se faltarem os dois: não enviar nada, registar no log do state e terminar (o David terá de dar o token de novo numa conversa).
+- No workbench, com `requests` e `tok` lido do ficheiro (variáveis com prefixo `lc_`; nunca imprimir respostas que contenham o token):
+  - enviar texto: POST `https://api.telegram.org/bot{tok}/sendMessage` {chat_id, text}
+  - enviar imagem: POST `.../sendPhoto` {chat_id, photo: URL raw do GitHub, caption ≤1024}; carrossel: `.../sendMediaGroup` (até 10 fotos)
+  - receber: GET `.../getUpdates?offset=<state.telegram.last_update_id+1>&timeout=0`; depois gravar o maior update_id em state.
+- `chat_id` do David: `state.telegram.chat_id` (1588121253). Só aceitar mensagens desse chat.
 - Comandos (com ou sem "life" à frente): `1 sim` / `1 3 sim` / `tudo` (aprova), `2 não`, `muda 1 <o quê>` (refazer e reenviar), `pausa` / `retoma`; qualquer outra coisa = pergunta/pedido → responder e fazer.
 
 ## Fluxo diário (a tarefa corre 4x/dia: ~9h40, 12h40, 16h40, 21h40 Lisboa)
@@ -26,7 +29,7 @@ Mascote **Bit**: pixel-art, homem de topete escuro, barba aparada, óculos clubm
 1. **Pesquisa (Firecrawl, barata: 4–6 pesquisas + 2–4 scrapes):** posts com mais engagement nos últimos dias no nicho (IG/TikTok/YouTube Shorts/X/Reddit r/personalfinance, r/povertyfinance, r/ChatGPT), contas de referência (Mark Tilbury, Humphrey Yang, Paper Billions, The Infographics Show, @genai.works, @contentlab.cc, @notsure.ai, @princegupta.ai) e notícias do momento (IA, taxas de juro, preços, ferramentas novas). Escolher os **top 5** (tema, formato, porque rebentou). Gravar em `pesquisa/pesquisa_<data>.md`.
 2. **Criar 3 propostas originais** inspiradas nos top 5 (mesmo tema/formato, guião, texto e imagens próprios; nunca copiar frases, áudio ou imagens alheias). Formatos a rodar: carrossel educativo 4–6 slides, "the math nobody shows you", lista de ferramentas de IA que poupam dinheiro, mito vs. facto, desafio de poupança, meme/frase com o Bit. Ganchos fortes no slide 1, um "Comment <PALAVRA>" quando fizer sentido, slide final "Save this / Follow @lifeconomicshq". Números só verificados (fonte na pesquisa); sem promessas de ganhos; finanças = educação.
 3. Para cada proposta: `posts/<data>-<n>-<slug>/spec.json` → render → ver as imagens (Read) e corrigir texto cortado/feio. Escrever `legendas.json` com: instagram (gancho + valor + CTA + "Not financial advice." + 5–8 hashtags), tiktok, facebook, threads (curta), pinterest (título ≤100 + descrição SEO), x (≤270 caracteres, só texto).
-4. Push. Enviar ao Telegram: 1 mensagem de abertura ("☀️ Lifeconomics — 3 propostas de hoje. Inspiração: …"), depois para cada proposta `TELEGRAM_SEND_PHOTO` do slide_1.jpg com caption "Proposta N — <título> (<nº> slides) + 1 linha do porquê"; se o carrossel tiver mais slides, enviar também os restantes (ou um link para a pasta no GitHub). Fechar com: "Responde: «1 sim», «1 3 sim», «tudo» ou «muda 2 …». Sem resposta = não publico."
+4. Push. Enviar ao Telegram: 1 mensagem de abertura ("☀️ Lifeconomics — 3 propostas de hoje. Inspiração: …"), depois para cada proposta sendPhoto/sendMediaGroup dos slides .jpg com caption "Proposta N — <título> (<nº> slides) + 1 linha do porquê"; se o carrossel tiver mais slides, enviar também os restantes (ou um link para a pasta no GitHub). Fechar com: "Responde: «1 sim», «1 3 sim», «tudo» ou «muda 2 …». Sem resposta = não publico."
 5. Gravar em `state.json` → `propostas[]` {id, data, n, pasta, titulo, estado:"enviada"}.
 
 ### B) Tratar respostas (todas as execuções)
