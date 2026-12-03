@@ -70,7 +70,7 @@
       "titulo": "$10 in 1990 vs $10 today",
       "pilar": "investir",
       "inspiracao": "reel marktilbury Deru4c2ujg- (16,7M views)",
-      "estado": "criada; aguarda aprovação do David",
+      "estado": "criada; pré-visualização no Telegram; aguarda «4 sim»",
       "pedido": "David no chat (03/12 ~21h): fazer post novo agora, escolheu Inflação; manter carrosséis repetidos 4/12 e 5/12",
       "formatos": [
         "reel",
@@ -234,6 +234,10 @@
     {
       "data": "2026-12-03",
       "nota": "21:15: token do @lifeconomicshq_bot desapareceu outra vez do workbench (sandbox nova só tem o token do outro robô). Sem Telegram. David pediu no chat post novo: criado 2026-12-03-4 (inflação 1990 vs hoje, 84 s + carrossel 5). Pré-visualização enviada no chat; publica depois da aprovação."
+    },
+    {
+      "data": "2026-12-03",
+      "nota": "21:25: David deu de novo o token (validado @lifeconomicshq_bot), guardado nos 2 caminhos do workbench (sandbox c1d8; atenção: o workbench às vezes abre outra sandbox sem estes ficheiros). Pré-visualização do post 4 enviada no Telegram; aguarda «4 sim»."
     }
   ],
   "melhorias": [
