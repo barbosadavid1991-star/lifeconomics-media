@@ -32,23 +32,41 @@ Copiar o que FUNCIONA: pegar na ideia/produto que os virais apresentam e apresen
 - `chat_id` do David: `state.telegram.chat_id` (1588121253). Só aceitar mensagens desse chat.
 - Comandos (com ou sem "life" à frente): `1 reel carrossel` / `2 tudo` / `3 imagem` / `1 sim` (= tudo) / `tudo` (todas as propostas, todos os formatos), `2 não`, `muda 1 <o quê>` (refazer e reenviar), `pausa` / `retoma`; qualquer outra coisa = pergunta/pedido → responder e fazer.
 
-## Fluxo diário (a tarefa corre 4x/dia: ~9h40, 12h40, 16h40, 21h40 Lisboa)
-### A) Criar propostas (só na 1.ª execução do dia, se ainda não houver propostas com a data de hoje e não estiver em pausa)
-1. **Pesquisa (Firecrawl, barata: 4–6 pesquisas + 2–4 scrapes):** posts com mais engagement nos últimos dias no nicho (IG/TikTok/YouTube Shorts/X/Reddit r/personalfinance, r/povertyfinance, r/ChatGPT), contas de referência (Mark Tilbury, Humphrey Yang, Paper Billions, The Infographics Show, @genai.works, @contentlab.cc, @notsure.ai, @princegupta.ai) e notícias do momento (IA, taxas de juro, preços, ferramentas novas). Escolher os **top 5** (tema, formato, porque rebentou). Gravar em `pesquisa/pesquisa_<data>.md`.
-2. **Criar 3 propostas originais** inspiradas nos top 5 (mesmo tema/formato, guião, texto e imagens próprios; nunca copiar frases, áudio ou imagens alheias). Formatos a rodar: carrossel educativo 4–6 slides, "the math nobody shows you", lista de ferramentas de IA que poupam dinheiro, mito vs. facto, desafio de poupança, meme/frase com o Bit. Ganchos fortes no slide 1, um "Comment <PALAVRA>" quando fizer sentido, slide final "Save this / Follow @lifeconomicshq". Números só verificados (fonte na pesquisa); sem promessas de ganhos; finanças = educação.
-2b. **Vídeos:** pelo menos 1 das 3 propostas por dia é VÍDEO (e obrigatoriamente quando um dos top 5 for um vídeo/reel em tendência: refaz o formato com guião próprio, voz própria e o Bit; nunca o áudio nem o texto do original). Guião: gancho nos 2 primeiros segundos, frases curtas, 1 ideia por cena, CTA no fim. Duração: versão TikTok > 60 s (~160 palavras) quando o tema der; senão 25–45 s (serve Reels e Shorts). Para YouTube longo (3–8 min, quando houver tema forte) usar o mesmo script com 20–40 cenas e depois fazer CORTES de 30–60 s com ffmpeg (`-ss/-to`, recodificar) para Shorts/Reels/TikTok.
-3. Para cada proposta: `posts/<data>-<n>-<slug>/spec.json` → render → ver as imagens (Read) e corrigir texto cortado/feio. Escrever `legendas.json` com: instagram (gancho + valor + CTA + "Not financial advice." + 5–8 hashtags), tiktok, facebook, threads (curta), pinterest (título ≤100 + descrição SEO), x (≤270 caracteres, só texto).
-4. Push. Enviar ao Telegram (formato pedido pelo David a 03/12/2026 — ele quer saber QUAL é o original e COMO vai ficar, e escolhe ele os formatos):
-   - Abertura: "☀️ Lifeconomics — 3 propostas de hoje".
-   - Para cada proposta N: (a) **ORIGINAL**: conta, link do post, números (gostos/comentários/partilhas/visualizações) e numa linha porque resultou; (b) **A NOSSA VERSÃO**: o que melhorámos (guião, dados verificados, animação) e uma PRÉ-VISUALIZAÇÃO — o vídeo (sendVideo) e/ou o slide 1 do carrossel (sendPhoto); (c) formatos disponíveis para esta proposta: 🎬 reel/vídeo (IG Reels + TikTok + YouTube Shorts + FB Reel), 🖼️ carrossel (IG + Threads + FB), 📌 imagem (Pinterest + Threads), ✍️ texto (X).
-   - Fecho: "Responde com o número e os formatos, ex.: «1 reel carrossel», «2 tudo», «3 imagem», «2 não», «muda 1 …». Sem resposta = não publico."
-   - Por isso, para cada proposta prepara SEMPRE o vídeo E a versão imagem (carrossel) antes de enviar.
-5. Gravar em `state.json` → `propostas[]` {id, data, n, pasta, titulo, estado:"enviada"}.
+## Fluxo diário (decidido com o David a 03/12/2026, 01h10)
+A tarefa corre às ~9h41, 12h41, 16h41 e 21h41 (Lisboa).
 
-### B) Tratar respostas (todas as execuções; e publicar o que estiver em `state.pendente` quando chegar a hora)
-Ler as mensagens novas do robô (só do chat do David). Aprovações → estado "aprovada" e publicar (C). Alterações → refazer, push e reenviar. Perguntas → responder no Telegram. Marcar tratadas.
+### Pilares de conteúdo e equilíbrio (OBRIGATÓRIO)
+Uma coisa é o que o David gosta, outra é o que a conta PRECISA de publicar. O agente é o conselheiro.
+- Pilares e mistura-alvo (por semana): 💰 Poupar/cortar gastos 35% · 🤖 IA e apps no dia a dia que poupam dinheiro/tempo 25% · 📈 Investir/matemática do dinheiro (juros compostos, dívidas, inflação — educação, nunca conselho) 25% · 🧠 Mentalidade/hábitos e notícias de dinheiro 15%.
+- Cada post publicado fica em `state.temas_publicados` [{data, pilar, formato, proposta}].
+- Desempenho: 1x por dia (na execução das 9h41) ler as métricas dos nossos posts — Instagram pelo Composio (conta lifeconomics: INSTAGRAM_GET_IG_MEDIA / insights: alcance, guardados, partilhas, visualizações) e Metricool (getAnalyticsDataByMetrics para TikTok/YouTube/FB/Threads/Pinterest) — e guardar um resumo em `state.desempenho` (o que rende mais por pilar, formato e canto do Bit).
+- ALERTA: se as escolhas do David desequilibrarem a conta (ex.: 3 dias seguidos só IA, ou um pilar acima de ~50% na semana, ou um pilar sem nada há 5+ dias), avisa-o no Telegram de forma curta e diz qual tema deve sair agora e porquê (com base nos pilares e no desempenho). Ele decide.
 
-### C) Publicar o que foi aprovado (no máx. 1 post publicado por rede por dia; o resto agenda para os dias seguintes)
+### A) 9h41 — TOP 5 ORIGINAIS (só links, ainda sem criar nada)
+1. Ler mensagens novas e métricas (ver acima).
+2. Pesquisa (Firecrawl e browser se preciso; 4–6 pesquisas + alguns scrapes): os posts com mais desempenho nos últimos dias no nicho (IG Reels/carrosséis, TikTok, YouTube Shorts, X; contas de referência: Mark Tilbury, Humphrey Yang, Paper Billions, The Infographics Show, @genai.works, @contentlab.cc, @notsure.ai, @princegupta.ai, nick_saraev, augustoiago.js e outras que surgirem). Escolher os TOP 5, cobrindo pelo menos 3 pilares diferentes.
+3. Gravar em `pesquisa/pesquisa_<data>.md` e em `state.top5` (data, n, link, conta, números, pilar, formato original, porquê resultou, como melhoramos).
+4. Mensagem no Telegram (uma só, texto simples):
+   "☀️ Top 5 de hoje — escolhe o que entra nas nossas redes
+   1) [pilar emoji] <título curto> — @conta · <gostos/coment./partilhas/views>
+      🔗 <link>
+      Porque resultou: <1 linha> · Como fazemos melhor: <1 linha> · Formatos: 🎬🖼️📌✍️
+   … (até 5)
+   ⭐ Recomendo: <n e n> porque <equilíbrio de pilares/desempenho>.
+   ⚖️ <alerta de equilíbrio, se houver>
+   Responde ex.: «2 4 reel carrossel», «1 tudo», «3 imagem». Se não responderes até às 12h41 faço os 2 que recomendo."
+
+### B) 12h41 — CRIAR os escolhidos (ou os 2 recomendados se não houver resposta)
+- Antes de criar, se a escolha desequilibrar os pilares, enviar o ALERTA (ver acima) e fazer na mesma o que ele escolheu, a não ser que ele mude.
+- Para cada escolhido: guião próprio melhor, vídeo (Remotion) e/ou versão imagem (carrossel) conforme os formatos pedidos (se ele disse só "reel", não faças carrossel; "tudo" = vídeo + carrossel + imagem + texto X). Ver sempre frames/slides antes de enviar.
+- Enviar ao Telegram a pré-visualização de cada um (vídeo e slide 1) + "Sai hoje a partir das 15h. Se não quiseres algum responde «N não» ou «muda N …» até às 16h41."
+
+### C) 16h41 — PUBLICAR (e 21h41 apanha o que faltar)
+- Publica tudo o que foi criado e não foi recusado. Pedidos «muda N …» → refazer, reenviar, publicar na execução seguinte.
+- Máx. 1 post por rede por dia por proposta; se houver 2 propostas no mesmo dia, espaçar pelo menos 2–3 h (21h41 publica a segunda) ou passar para o dia seguinte.
+- Publicar o que estiver em `state.pendente` cuja hora já passou (ex.: carrosséis do dia anterior).
+
+### Como publicar em cada rede (usado em C) (no máx. 1 post publicado por rede por dia; o resto agenda para os dias seguintes)
 Horário bom para público EUA/UK: 14h–18h Lisboa. Se a aprovação chegar antes das 14h, agendar para ~15h; se depois, publicar/agendar para a hora seguinte (até 22h) ou o dia seguinte às 15h.
 - **Instagram:** se existir no Composio uma conta Instagram ACTIVE com alias "lifeconomics" E cujo user_info.username seja exatamente "lifeconomicshq" (COMPOSIO_MANAGE_CONNECTIONS list; se o username for outro, NÃO usar e avisar o David) → publicar já pelo Composio (`INSTAGRAM_CREATE_CAROUSEL_CONTAINER` com `child_image_urls` = URLs raw dos slide_N.jpg, ou `INSTAGRAM_POST_IG_USER_MEDIA` image_url para 1 slide; depois `INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH`; SEMPRE `account` = essa conta, nunca "instagram_vinod-asteer" nem "instagram_obese-filace"). Se não existir → Metricool (conta do orçamento). Se não existir, 1x por semana (registar em state) gerar link novo (COMPOSIO_MANAGE_CONNECTIONS add instagram alias lifeconomics) e mandá-lo ao David no Telegram: "Para o Instagram publicar sem limites liga aqui (1 toque, conta lifeconomicshq): <link>".
 - **Metricool** (MCP `createScheduledPost`, blogId 8296997, timezone Europe/Lisbon, autoPublish true; media = URLs raw): plano grátis = **20 publicações/mês no total**. Contar em `state.metricool_mes` {"AAAA-MM": n}. Prioridade por post aprovado: TikTok (photo carrossel, autoAddMusic), Threads, Facebook, Pinterest (board 258675641036627449, link https://www.instagram.com/lifeconomicshq/). Reservar 2 por mês para emergências. Quando o orçamento acabar, avisar o David uma vez e publicar só no Instagram (Composio). IG e Pinterest: marcar conteúdo gerado por IA (isAiGenerated true).

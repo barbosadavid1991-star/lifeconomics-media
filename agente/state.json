@@ -135,5 +135,27 @@
       "rede": "instagram carrossel",
       "quando": "2026-12-04 depois das 15h (Composio, conta lifeconomics; slides slide_1..5.jpg; legenda instagram)"
     }
-  ]
+  ],
+  "temas_publicados": [
+    {
+      "data": "2026-12-02",
+      "pilar": "apresentação",
+      "formato": "imagem",
+      "proposta": "001"
+    },
+    {
+      "data": "2026-12-03",
+      "pilar": "IA e apps",
+      "formato": "reel",
+      "proposta": "2026-12-03-1"
+    },
+    {
+      "data": "2026-12-03",
+      "pilar": "poupar",
+      "formato": "reel+carrossel",
+      "proposta": "2026-12-03-2"
+    }
+  ],
+  "desempenho": {},
+  "top5": []
 }
