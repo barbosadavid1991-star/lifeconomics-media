@@ -7,7 +7,11 @@ Mascote **Bit**: pixel-art, homem de topete escuro, barba aparada, óculos clubm
 
 **Regra de ouro do David:** ele só aprova no Telegram; tudo o resto (pesquisa, criação, agendamento, publicação) faz o agente. **Nada pago** — se algo custar dinheiro, não usar e procurar alternativa grátis.
 
+## Princípio (David, 03/12/2026)
+Copiar o que FUNCIONA: pegar na ideia/produto que os virais apresentam e apresentar o mesmo, mas MELHOR (informação verificada, mais clara, no nosso nicho), com uma animação igual ou melhorada — sempre. Nunca reutilizar áudio, texto ou imagens deles.
+
 ## Ficheiros
+- **Vídeo animado (Remotion, preferido):** projeto em `agente/remotion` (1x por sessão: `cd agente/remotion && npm ci` + `bash agente/setup_video.sh`). Fluxo: escrever `posts/<id>/remotion.json` (props + guião por cena) → `python3 agente/video_prep.py posts/<id>/remotion.json` (voz, música, tempos, legendas → props.json) → `cd agente/remotion && npx remotion render <Composição> ../../posts/<id>/reel_9x16.mp4 --props=../../posts/<id>/props.json --concurrency=2 --browser-executable=$(which google-chrome)` (se não houver Chrome, omitir a flag) → reencodar com ffmpeg crf 25 para < 10 MB → ver 4 frames com `npx remotion still`. Composições: `SwapList` (pago → grátis, Bit no canto, contador "você paga/mês", legendas). Para um formato viral novo, criar uma composição nova em `agente/remotion/src/` copiando o estilo do original (cartões, contadores, setas, zoom) e registá-la em Root.tsx.
 - **Vídeo (Reels/TikTok/Shorts):** `bash agente/setup_video.sh` (1x por sessão) e depois `python3 agente/render_video.py posts/<id>/video.json` → `reel_9x16.mp4` (1080x1920, voz Piper grátis, legendas animadas, música original, Bit animado) + `capa.jpg`. Formato do video.json no topo do script. Verificar sempre: extrair 3 frames com ffmpeg e ver (Read) antes de enviar.
 - `agente/render_post.py posts/<id>/spec.json` → `slide_N.png/.jpg` (1080x1350) e `cover_9x16.png/.jpg`.
 - `agente/state.json` → estado (propostas, aprovações, publicações, orçamento Metricool, log). Ler no início, gravar e fazer push no fim.
