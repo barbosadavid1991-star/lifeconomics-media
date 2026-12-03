@@ -65,12 +65,27 @@
       "proposta": "2026-12-03-2",
       "rede": "tiktok+youtube_short",
       "via": "metricool",
-      "id": 451848930,
-      "quando": "2026-12-03T15:10 (agendado)"
+      "id": 451855751,
+      "quando": "2026-12-03T15:10 (agendado)",
+      "nota": "vídeo atualizado (Bit nos cantos)"
+    },
+    {
+      "proposta": "2026-12-03-2",
+      "rede": "threads (carrossel)",
+      "via": "metricool",
+      "id": 451855907,
+      "quando": "2026-12-04T15:30 (agendado)"
+    },
+    {
+      "proposta": "2026-12-03-2",
+      "rede": "pinterest (slide 1)",
+      "via": "metricool",
+      "id": 451855917,
+      "quando": "2026-12-04T15:40 (agendado)"
     }
   ],
   "metricool_mes": {
-    "2026-12": 9
+    "2026-12": 11
   },
   "ultimo_link_instagram": "2026-12-02",
   "log": [
