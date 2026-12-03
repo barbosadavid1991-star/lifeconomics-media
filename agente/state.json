@@ -44,7 +44,7 @@
       "titulo": "My son tried to get me to buy him a $300 console",
       "pilar": "mentalidade",
       "inspiracao": "reel marktilbury DfXQut_u1Ow (Son Tries To Trick Millionaire Dad, 1,2M views)",
-      "estado": "criada",
+      "estado": "pre-visualizacao enviada (aguarda 16h41)",
       "aprovada_por": "David no chat (03/12 ~07h48: «Opção 2»)",
       "formatos": [
         "reel",
@@ -143,6 +143,10 @@
     {
       "data": "2026-12-03",
       "nota": "07:45: David deu de novo o token do bot (validado: @lifeconomicshq_bot) e guardei-o nos 2 caminhos do workbench. Top 5 enviado no Telegram (recomendados 1 e 2: 📈 e 🧠 a zero). Melhoria diária (Kokoro TTS) adiada para a próxima execução."
+    },
+    {
+      "data": "2026-12-03",
+      "nota": "07:50: David escolheu «Opção 2» no chat. Criado reel ChatLesson (57 s) + carrossel 5 slides; pré-visualização enviada no Telegram. Publicar na execução das 16h41."
     }
   ],
   "melhorias": [
@@ -178,6 +182,26 @@
       "proposta": "2026-12-03-2",
       "rede": "instagram carrossel",
       "quando": "2026-12-04 depois das 15h (Composio, conta lifeconomics; slides slide_1..5.jpg; legenda instagram)"
+    },
+    {
+      "proposta": "2026-12-03-3",
+      "rede": "instagram reel",
+      "quando": "2026-12-03 a partir das 15h (Composio, conta lifeconomics)"
+    },
+    {
+      "proposta": "2026-12-03-3",
+      "rede": "tiktok+youtube_short",
+      "quando": "2026-12-03 a partir das 15h (Metricool)"
+    },
+    {
+      "proposta": "2026-12-03-3",
+      "rede": "threads/facebook/pinterest (carrossel/slide 1)",
+      "quando": "2026-12-03 a partir das 15h (Metricool)"
+    },
+    {
+      "proposta": "2026-12-03-3",
+      "rede": "instagram carrossel",
+      "quando": "2026-12-05 depois das 15h (Composio; slide_1..5.jpg)"
     }
   ],
   "temas_publicados": [
