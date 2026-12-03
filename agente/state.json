@@ -44,7 +44,7 @@
       "titulo": "My son tried to get me to buy him a $300 console",
       "pilar": "mentalidade",
       "inspiracao": "reel marktilbury DfXQut_u1Ow (Son Tries To Trick Millionaire Dad, 1,2M views)",
-      "estado": "aprovada; agendada (Metricool) / IG reel pendente",
+      "estado": "publicada (IG reel 16:43; Metricool agendado 15:00); IG carrossel pendente 5/12",
       "aprovada_por": "David no chat (03/12 ~07h48: «Opção 2»); Telegram «Opção 2 tudo» + «Gosto siga.»",
       "formatos": [
         "reel",
@@ -150,6 +150,14 @@
       "rede": "x (texto)",
       "via": "telegram ao David",
       "quando": "2026-12-03T07:54"
+    },
+    {
+      "proposta": "2026-12-03-3",
+      "rede": "instagram reel",
+      "via": "composio",
+      "id": "17995722450119683",
+      "link": "https://www.instagram.com/reel/DgflauvxpZm/",
+      "quando": "2026-12-03T16:43"
     }
   ],
   "metricool_mes": {
@@ -192,6 +200,10 @@
     {
       "data": "2026-12-03",
       "nota": "12:43: David «Voz sim» → Kokoro fica padrão (confirmado no Telegram, msg 24). Escolha do dia já feita (Opção 2, criada e aprovada); nada novo a criar. IG reel do 2026-12-03-3 fica para a execução das 16h41."
+    },
+    {
+      "data": "2026-12-03",
+      "nota": "16:42: sem mensagens novas no Telegram. Publicado o reel do post 3 no IG (Composio, lifeconomicshq): https://www.instagram.com/reel/DgflauvxpZm/. David avisado."
     }
   ],
   "melhorias": [
@@ -235,11 +247,6 @@
       "proposta": "2026-12-03-2",
       "rede": "instagram carrossel",
       "quando": "2026-12-04 depois das 15h (Composio, conta lifeconomics; slides slide_1..5.jpg; legenda instagram)"
-    },
-    {
-      "proposta": "2026-12-03-3",
-      "rede": "instagram reel",
-      "quando": "2026-12-03 a partir das 15h (Composio, conta lifeconomics)"
     },
     {
       "proposta": "2026-12-03-3",
