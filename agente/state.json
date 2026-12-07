@@ -1,7 +1,7 @@
 {
   "telegram": {
     "chat_id": 1588121253,
-    "last_update_id": 104064369
+    "last_update_id": 104064370
   },
   "pausa": false,
   "propostas": [
@@ -97,7 +97,7 @@
       "titulo": "Netflix was $7.99. Now it's $19.99.",
       "pilar": "poupar",
       "inspiracao": "reel marktilbury Dgf5TMoBPax (A Warning to ALL NETFLIX USERS, 191k views)",
-      "estado": "criada; pré-visualização enviada (Telegram msg 34–35); publicar a partir das 15h (execução 16h41): IG reel + FB reel (Composio); IG carrossel noutro dia; texto X ao David",
+      "estado": "publicada: IG reel + FB reel (07/12 16:45); IG carrossel noutro dia; X enviado ao David",
       "aprovada_por": "David no Telegram 07/12 10:31 UTC: «1 tudo»",
       "formatos": [
         "reel",
@@ -247,6 +247,27 @@
       "rede": "x (texto)",
       "via": "telegram ao David",
       "quando": "2026-12-03T21:20"
+    },
+    {
+      "proposta": "2026-12-07-1",
+      "rede": "instagram reel",
+      "via": "composio",
+      "id": "18105066230071652",
+      "link": "https://www.instagram.com/reel/Dgp4myvKQWO/",
+      "quando": "2026-12-07T16:45"
+    },
+    {
+      "proposta": "2026-12-07-1",
+      "rede": "facebook reel (página Lifeconomics)",
+      "via": "composio",
+      "id": "1154828167524027",
+      "quando": "2026-12-07T16:46"
+    },
+    {
+      "proposta": "2026-12-07-1",
+      "rede": "x (texto)",
+      "via": "telegram ao David",
+      "quando": "2026-12-07T16:47"
     }
   ],
   "metricool_mes": {
@@ -329,6 +350,10 @@
     {
       "data": "2026-12-07",
       "nota": "12:43: David escolheu «1 tudo» (Netflix). Criado reel PriceThen 74 s + carrossel 5 (SubCarousel), dados verificados (Netflix Help Center, CableTV, BLS). Pré-visualização enviada no Telegram. Metricool 18/20 → TikTok/YT não; publica IG+FB pelo Composio na execução das 16h41 (+ carrossel IG atrasado 1/dia)."
+    },
+    {
+      "data": "2026-12-07",
+      "nota": "16:41: Telegram: David «Tudo» (13:51 UTC) = confirma Netflix. Publicado reel Netflix no IG (Dgp4myvKQWO) e FB (página Lifeconomics) pelo Composio; X enviado ao David (msg 42). TikTok/YT não (Metricool 18/20, reserva). 21h41: publicar carrossel IG atrasado 2026-12-03-2."
     }
   ],
   "melhorias": [
@@ -410,6 +435,11 @@
     {
       "tarefa": "ligar YouTube e Pinterest (alias lifeconomics) no Composio + ver com o David se dá para ligar Threads/TikTok grátis (app de programador)",
       "quando": "2026-12-04, com o David ao computador (ele combinou fazer pelo PC). Objetivo dele: tudo grátis e sem parar os posts, para monetizar e ter o algoritmo do lado."
+    },
+    {
+      "proposta": "2026-12-07-1",
+      "rede": "instagram carrossel",
+      "quando": "depois dos carrosséis atrasados (1 por dia, a partir das 15h; Composio; slide_1..5.jpg; legenda instagram)"
     }
   ],
   "temas_publicados": [
@@ -442,6 +472,12 @@
       "pilar": "investir",
       "formato": "reel+carrossel+pin",
       "proposta": "2026-12-03-4"
+    },
+    {
+      "data": "2026-12-07",
+      "pilar": "poupar",
+      "formato": "reel",
+      "proposta": "2026-12-07-1"
     }
   ],
   "desempenho": {
