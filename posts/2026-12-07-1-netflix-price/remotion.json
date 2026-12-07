@@ -1,0 +1,36 @@
+{"id": "2026-12-07-1-netflix-price", "composition": "PriceThen", "music_seed": 14,
+ "title": "Netflix was $7.99. Now it's $19.99.",
+ "hookTag": "+150%", "pill": "PRICE CHECK", "hookLimit": 12,
+ "bitCorners": ["br", "bl"],
+ "yearThen": 2011, "yearNow": 2026,
+ "items": [
+  {"name": "Netflix Standard", "unit": "no ads, 2 screens, US price", "tag": "PLAN", "color": "#dc2626", "then": 7.99, "now": 19.99}
+ ],
+ "cpi": {"amount": 7.99, "factor": 1.49, "avgRate": 0.027},
+ "source": "Netflix Help Center (US) · CableTV.com · BLS CPI",
+ "bars": [
+  {"title": "Is it just inflation?", "sub": "$7.99 from 2011 in today's money vs what you pay", "suffix": "/mo",
+   "rows": [{"label": "2011 price + inflation", "value": 11.91, "color": "#22c55e"},
+            {"label": "Actual price today", "value": 19.99, "color": "#ef4444"}],
+   "badge": "+$8.08/mo above inflation"},
+  {"title": "What you pay per year", "suffix": "/yr",
+   "rows": [{"label": "2011 (Standard)", "value": 95.88, "color": "#94a3b8"},
+            {"label": "2026 (Standard)", "value": 239.88, "color": "#ef4444"},
+            {"label": "2026 (with ads)", "value": 107.88, "color": "#22c55e"}],
+   "badge": "x2.5 in 15 years"}
+ ],
+ "tips": {"title": "3 ways to pay less", "items": [
+   {"head": "Switch to the ads plan", "sub": "$8.99/mo instead of $19.99", "save": "+$132/yr"},
+   {"head": "Rotate, don't hoard", "sub": "Billed monthly: 4 months a year ≈ $80", "save": "+$160/yr"},
+   {"head": "Audit every subscription", "sub": "Open your bank statement today", "save": ""}
+ ]},
+ "outroBig": "Make subscriptions work for you.",
+ "outroSmall": "Not the other way around.",
+ "scenes": [
+  {"key": "hook", "say": "Netflix used to cost seven ninety nine a month. Today, the same ad-free plan costs nineteen ninety nine. Here's what that really costs you, and three ways to pay less.", "expr": "choque"},
+  {"key": "item1", "say": "This is the Standard plan. No ads, two screens. Seven ninety nine in 2011. Nineteen ninety nine since the March 2026 price hike. That's two and a half times the price.", "expr": "espanto"},
+  {"key": "bars1", "say": "But isn't that just inflation? Not really. Seven ninety nine in 2011 is about twelve dollars in today's money. You're paying around eight dollars more than that, every single month.", "expr": "desconfiado"},
+  {"key": "bars2", "say": "Over a year, that's about two hundred and forty dollars. Back in 2011, it was about ninety six.", "expr": "panico"},
+  {"key": "tips", "say": "Here's how to pay less. One: the plan with ads is eight ninety nine. That's a hundred and thirty two dollars a year back. Two: rotate. Netflix bills monthly, so you can cancel, then come back for the shows you want. Four months a year costs about eighty dollars. Three: check your bank statement for every subscription. They all keep going up.", "gesto": "explicar"},
+  {"key": "outro", "say": "Make your subscriptions work for you, not the other way around. Save this, and follow for more.", "expr": "sorriso", "pause": 0.8}
+ ]}

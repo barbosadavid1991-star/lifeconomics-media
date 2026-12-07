@@ -19,7 +19,11 @@ export type PriceThenProps = Omit<SwapListProps, "swaps" | "scenes"> & {
   source: string;
   outroBig: string;
   outroSmall: string;
+  hookLimit?: number;
+  bars?: BarsBlock[];
+  tips?: { title: string; items: { head: string; sub: string; save?: string }[] };
 };
+export type BarsBlock = { title: string; sub?: string; rows: { label: string; value: number; color?: string; note?: string }[]; badge?: string; suffix?: string };
 
 const NAVY = "#0b1b4d";
 const GREEN = "#22c55e";
@@ -103,8 +107,8 @@ const Hook: React.FC<{ p: PriceThenProps }> = ({ p }) => {
         ))}
       </div>
       <div style={{ position: "absolute", top: 720, left: 90, right: 90, display: "flex", flexDirection: "column", gap: 26 }}>
-        {row(`${p.yearThen}`, thenTotal, thenTotal <= p.cpi.amount, 45)}
-        {row(`${p.yearNow}`, nowTotal, nowTotal <= p.cpi.amount, 70)}
+        {row(`${p.yearThen}`, thenTotal, thenTotal <= (p.hookLimit ?? p.cpi.amount), 45)}
+        {row(`${p.yearNow}`, nowTotal, nowTotal <= (p.hookLimit ?? p.cpi.amount), 70)}
       </div>
       {p.hookTag && (
         <div style={{ position: "absolute", top: 1010, width: "100%", display: "flex", justifyContent: "center" }}>
@@ -282,6 +286,73 @@ const LessonScene: React.FC<{ p: PriceThenProps; dur: number }> = ({ p, dur }) =
   );
 };
 
+/* ---------- barras horizontais (comparações: inflação, custo anual) ---------- */
+const BarsScene: React.FC<{ p: PriceThenProps; b: BarsBlock; dur: number }> = ({ p, b, dur }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const max = Math.max(...b.rows.map((r) => r.value));
+  const badge = spring({ frame: frame - Math.min(dur * 0.65, 20 + b.rows.length * 22 + 30), fps, config: { damping: 9 } });
+  return (
+    <AbsoluteFill>
+      <div style={{ position: "absolute", top: 190, left: 70, right: 70, textAlign: "center", color: "white", fontSize: 66, fontWeight: 900, lineHeight: 1.1 }}>{b.title}</div>
+      {b.sub && <div style={{ position: "absolute", top: 380, left: 70, right: 70, textAlign: "center", color: "#cbd5e1", fontSize: 38, fontWeight: 700 }}>{b.sub}</div>}
+      <div style={{ position: "absolute", top: 480, left: 70, right: 70, display: "flex", flexDirection: "column", gap: 40 }}>
+        {b.rows.map((r, i) => {
+          const t = interpolate(frame, [12 + i * 22, 40 + i * 22], [0, 1], { ...clamp, easing: ease });
+          return (
+            <div key={i} style={{ opacity: Math.min(1, t * 2) }}>
+              <div style={{ display: "flex", justifyContent: "space-between", color: "white", fontSize: 40, fontWeight: 800, marginBottom: 10 }}>
+                <span>{r.label}</span>
+                <span style={{ color: r.color ?? YELLOW, fontWeight: 900, fontSize: 50 }}>{usd(r.value * t)}{b.suffix ?? ""}</span>
+              </div>
+              <div style={{ height: 64, background: "rgba(255,255,255,0.1)", borderRadius: 20 }}>
+                <div style={{ width: `${(r.value / max) * 100 * t}%`, height: "100%", background: r.color ?? YELLOW, borderRadius: 20 }} />
+              </div>
+              {r.note && <div style={{ color: "#94a3b8", fontSize: 28, fontWeight: 700, marginTop: 8 }}>{r.note}</div>}
+            </div>
+          );
+        })}
+      </div>
+      {b.badge && (
+        <div style={{ position: "absolute", top: 1040, width: "100%", display: "flex", justifyContent: "center", scale: String(badge) }}>
+          <div style={{ background: YELLOW, color: NAVY, fontSize: 60, fontWeight: 900, padding: "14px 38px", borderRadius: 28, rotate: "-3deg" }}>{b.badge}</div>
+        </div>
+      )}
+      <Source p={p} />
+    </AbsoluteFill>
+  );
+};
+
+/* ---------- dicas (cartões numerados que entram um a um) ---------- */
+const TipsScene: React.FC<{ p: PriceThenProps; dur: number }> = ({ p, dur }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const tips = p.tips!;
+  const step = (dur * 0.8) / tips.items.length;
+  return (
+    <AbsoluteFill>
+      <div style={{ position: "absolute", top: 190, width: "100%", textAlign: "center", color: YELLOW, fontSize: 72, fontWeight: 900 }}>{tips.title}</div>
+      <div style={{ position: "absolute", top: 320, left: 70, right: 70, display: "flex", flexDirection: "column", gap: 30 }}>
+        {tips.items.map((it, i) => {
+          const t = spring({ frame: frame - i * step, fps, config: { damping: 14 } });
+          const active = frame >= i * step && frame < (i + 1) * step;
+          return (
+            <div key={i} style={{ display: "flex", gap: 26, alignItems: "center", background: "rgba(15,23,42,0.9)", border: `3px solid ${active ? YELLOW : "rgba(255,255,255,0.15)"}`, borderRadius: 34, padding: "26px 30px", opacity: t, translate: `${(1 - t) * 120}px 0px` }}>
+              <div style={{ width: 90, height: 90, borderRadius: 45, background: YELLOW, color: NAVY, fontSize: 56, fontWeight: 900, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>{i + 1}</div>
+              <div style={{ flex: 1 }}>
+                <div style={{ color: "white", fontSize: 44, fontWeight: 900, lineHeight: 1.1 }}>{it.head}</div>
+                <div style={{ color: "#cbd5e1", fontSize: 30, fontWeight: 700, marginTop: 6 }}>{it.sub}</div>
+              </div>
+              {it.save && <div style={{ color: GREEN, fontSize: 40, fontWeight: 900, textAlign: "right", width: 190 }}>{it.save}</div>}
+            </div>
+          );
+        })}
+      </div>
+      <Source p={p} />
+    </AbsoluteFill>
+  );
+};
+
 /* ---------- fecho ---------- */
 const Outro: React.FC<{ p: PriceThenProps }> = ({ p }) => {
   const frame = useCurrentFrame();
@@ -307,6 +378,7 @@ const Outro: React.FC<{ p: PriceThenProps }> = ({ p }) => {
 export const PriceThen: React.FC<PriceThenProps> = (p) => {
   const sp = p as unknown as SwapListProps;
   const itemScenes = p.scenes.filter((s) => s.key.startsWith("item"));
+  const barScenes = p.scenes.filter((s) => s.key.startsWith("bars"));
   return (
     <AbsoluteFill style={{ fontFamily: "Inter", backgroundColor: NAVY }}>
       <Background />
@@ -325,6 +397,10 @@ export const PriceThen: React.FC<PriceThenProps> = (p) => {
               <LessonScene p={p} dur={sc.dur} />
             ) : sc.key === "outro" ? (
               <Outro p={p} />
+            ) : sc.key.startsWith("bars") && p.bars ? (
+              <BarsScene p={p} b={p.bars[barScenes.indexOf(sc)]} dur={sc.dur} />
+            ) : sc.key === "tips" && p.tips ? (
+              <TipsScene p={p} dur={sc.dur} />
             ) : (
               <ItemScene p={p} it={p.items[i]} n={i + 1} dur={sc.dur} />
             )}

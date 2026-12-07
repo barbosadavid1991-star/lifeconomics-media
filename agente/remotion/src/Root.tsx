@@ -5,6 +5,7 @@ import { ChatLesson } from "./ChatLesson";
 import { ChatCarousel } from "./ChatCarousel";
 import { PriceThen } from "./PriceThen";
 import { PriceCarousel } from "./PriceCarousel";
+import { SubCarousel } from "./SubCarousel";
 
 const fromProps: CalculateMetadataFunction<SwapListProps> = ({ props }) => ({
   durationInFrames: Math.max(30, props.totalFrames || 30),
@@ -37,6 +38,8 @@ export const RemotionRoot: React.FC = () => (
     {/* Formato "preços então vs agora" (inflação, dados BLS). Props de agente/video_prep.py */}
     <Composition id="PriceThen" component={PriceThen as any} width={1080} height={1920} fps={30}
       durationInFrames={30} defaultProps={empty as any} calculateMetadata={fromProps as any} />
+    {/* Versão imagem do PriceThen com blocos "bars" + "tips" (ex.: subida de preço de subscrição) */}
+    <Still id="SubCarousel" component={SubCarousel as any} width={1080} height={1350} defaultProps={{ slide: 0 } as any} />
     <Still id="PriceCarousel" component={PriceCarousel as any} width={1080} height={1350} defaultProps={{ slide: 0 } as any} />
   </>
 );
