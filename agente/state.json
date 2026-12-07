@@ -354,6 +354,10 @@
     {
       "data": "2026-12-07",
       "nota": "16:41: Telegram: David «Tudo» (13:51 UTC) = confirma Netflix. Publicado reel Netflix no IG (Dgp4myvKQWO) e FB (página Lifeconomics) pelo Composio; X enviado ao David (msg 42). TikTok/YT não (Metricool 18/20, reserva). 21h41: publicar carrossel IG atrasado 2026-12-03-2."
+    },
+    {
+      "data": "2026-12-07",
+      "nota": "~16:50: David lembrou: quando estiver no PC, ligar todas as redes grátis e sem limite. Tarefa em 'pendente' atualizada como prioridade."
     }
   ],
   "melhorias": [
@@ -433,8 +437,8 @@
       "quando": "2026-12-06 depois das 15h (Composio; slide_1..5.jpg; legenda instagram)"
     },
     {
-      "tarefa": "ligar YouTube e Pinterest (alias lifeconomics) no Composio + ver com o David se dá para ligar Threads/TikTok grátis (app de programador)",
-      "quando": "2026-12-04, com o David ao computador (ele combinou fazer pelo PC). Objetivo dele: tudo grátis e sem parar os posts, para monetizar e ter o algoritmo do lado."
+      "tarefa": "PRIORIDADE (David, 07/12): quando ele estiver no PC, pôr TODAS as redes a publicar de graça e sem limite, para deixar de depender do Metricool (20/mês). Lista: YouTube e Pinterest no Composio (alias lifeconomics, canal/conta da Lifeconomics); Threads pela API grátis da Meta (app de programador); TikTok pela Content Posting API (app de programador; sem auditoria da TikTok os posts saem só privados → pedir auditoria ou usar rascunho/inbox). Na 1.ª conversa com ele ao PC, lembrar-lhe isto logo no início.",
+      "quando": "próxima vez que o David estiver ao PC"
     },
     {
       "proposta": "2026-12-07-1",
