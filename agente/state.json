@@ -1,7 +1,7 @@
 {
   "telegram": {
     "chat_id": 1588121253,
-    "last_update_id": 104064368
+    "last_update_id": 104064369
   },
   "pausa": false,
   "propostas": [
@@ -86,6 +86,33 @@
         "posts/2026-12-03-4-inflation-1990/slide_5.jpg"
       ],
       "aprovada_por": "David no chat (03/12 ~21h20: «sim a tudo, manda para todas as redes»)"
+    },
+    {
+      "id": "2026-12-07-1",
+      "data": "2026-12-07",
+      "n": 1,
+      "top5_n": 1,
+      "pasta": "posts/2026-12-07-1-netflix-price",
+      "tipo": "video+carrossel",
+      "titulo": "Netflix was $7.99. Now it's $19.99.",
+      "pilar": "poupar",
+      "inspiracao": "reel marktilbury Dgf5TMoBPax (A Warning to ALL NETFLIX USERS, 191k views)",
+      "estado": "criada; pré-visualização enviada (Telegram msg 34–35); publicar a partir das 15h (execução 16h41): IG reel + FB reel (Composio); IG carrossel noutro dia; texto X ao David",
+      "aprovada_por": "David no Telegram 07/12 10:31 UTC: «1 tudo»",
+      "formatos": [
+        "reel",
+        "carrossel",
+        "imagem",
+        "x"
+      ],
+      "carrossel": [
+        "posts/2026-12-07-1-netflix-price/slide_1.jpg",
+        "posts/2026-12-07-1-netflix-price/slide_2.jpg",
+        "posts/2026-12-07-1-netflix-price/slide_3.jpg",
+        "posts/2026-12-07-1-netflix-price/slide_4.jpg",
+        "posts/2026-12-07-1-netflix-price/slide_5.jpg"
+      ],
+      "fontes": "help.netflix.com/en/node/24926 ($19.99/$8.99 US), cabletv.com histórico ($7.99 em 2011), BLS CPI (fator ~1,49 2011→2026)"
     }
   ],
   "publicacoes": [
@@ -298,6 +325,10 @@
     {
       "data": "2026-12-07",
       "nota": "~09:50: David deu de novo o token na conversa (validado @lifeconomicshq_bot), guardado nos 2 caminhos do workbench (sandbox xym1). Pesquisa feita e Top 5 enviado no Telegram (msg 32; recomendados 4 e 2). Melhoria diária adiada. Carrosséis IG atrasados (4–6/12) publicam a partir das 15h, 1 por dia."
+    },
+    {
+      "data": "2026-12-07",
+      "nota": "12:43: David escolheu «1 tudo» (Netflix). Criado reel PriceThen 74 s + carrossel 5 (SubCarousel), dados verificados (Netflix Help Center, CableTV, BLS). Pré-visualização enviada no Telegram. Metricool 18/20 → TikTok/YT não; publica IG+FB pelo Composio na execução das 16h41 (+ carrossel IG atrasado 1/dia)."
     }
   ],
   "melhorias": [
@@ -320,6 +351,10 @@
     {
       "data": "2026-12-03",
       "feito": "Remotion: composição PriceThen (preços então vs agora, barras, recibo, nota de $10 a encolher, curva de inflação) e PriceCarousel (5 slides)"
+    },
+    {
+      "data": "2026-12-07",
+      "feito": "PriceThen: cenas novas 'bars*' (barras horizontais) e 'tips' (dicas numeradas) + hookLimit; Still SubCarousel (carrossel com barras/dicas)"
     }
   ],
   "testes_canto": [
@@ -346,6 +381,14 @@
         "br"
       ],
       "nota": "alterna por cena; começa à esquerda"
+    },
+    {
+      "post": "2026-12-07-1",
+      "cantos": [
+        "br",
+        "bl"
+      ],
+      "nota": "alterna por cena; PriceThen com barras+dicas"
     }
   ],
   "pendente": [
@@ -518,7 +561,8 @@
       4,
       2
     ],
-    "prazo": "12:41"
+    "prazo": "12:41",
+    "escolha": "1 tudo (10:31 UTC)"
   },
   "voz": "kokoro"
 }
