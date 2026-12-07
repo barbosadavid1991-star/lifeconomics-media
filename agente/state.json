@@ -290,6 +290,10 @@
     {
       "data": "2026-12-03",
       "nota": "21:41: token OK nos 2 caminhos; sem mensagens novas no Telegram. Tudo de hoje já publicado/agendado; pendentes são para 4–6/12. Nada a fazer."
+    },
+    {
+      "data": "2026-12-07",
+      "nota": "09:41: token do @lifeconomicshq_bot em falta nos 2 caminhos do workbench (sandbox nova só tem ficheiros de outros projetos). Sem Telegram: não fiz pesquisa nem Top 5 nem publiquei (regra do AGENT.md). Só guardei métricas do IG. Atenção: nada publicado desde 03/12; carrosséis IG de 4–6/12 continuam pendentes. O David tem de voltar a dar o token numa conversa (e convém guardá-lo num sítio que persista)."
     }
   ],
   "melhorias": [
@@ -394,23 +398,23 @@
     }
   ],
   "desempenho": {
-    "atualizado": "2026-12-03T07:36Z",
+    "atualizado": "2026-12-07T09:45Z",
     "instagram": [
       {
-        "post": "001",
-        "link": "https://www.instagram.com/p/DgdyInRCPOi/",
-        "tipo": "imagem",
-        "views": 6,
-        "reach": 1,
+        "post": "2026-12-03-4",
+        "link": "https://www.instagram.com/reel/DggE-gLtxcY/",
+        "tipo": "reel",
+        "views": 38,
+        "reach": 35,
         "saved": 0,
         "shares": 0
       },
       {
-        "post": "2026-12-03-1",
-        "link": "https://www.instagram.com/reel/Dgd1_RbBOHf/",
+        "post": "2026-12-03-3",
+        "link": "https://www.instagram.com/reel/DgflauvxpZm/",
         "tipo": "reel",
-        "views": 1,
-        "reach": 1,
+        "views": 11,
+        "reach": 9,
         "saved": 0,
         "shares": 0
       },
@@ -418,14 +422,32 @@
         "post": "2026-12-03-2",
         "link": "https://www.instagram.com/reel/Dgd54iChQGq/",
         "tipo": "reel",
-        "views": 13,
+        "views": 26,
+        "reach": 10,
+        "saved": 3,
+        "shares": 0
+      },
+      {
+        "post": "2026-12-03-1",
+        "link": "https://www.instagram.com/reel/Dgd1_RbBOHf/",
+        "tipo": "reel",
+        "views": 8,
         "reach": 5,
-        "saved": 1,
-        "shares": 0,
-        "canto": "br/bl"
+        "saved": 0,
+        "shares": 0
+      },
+      {
+        "post": "001",
+        "link": "https://www.instagram.com/p/DgdyInRCPOi/",
+        "tipo": "imagem",
+        "views": 10,
+        "reach": 3,
+        "saved": 0,
+        "shares": 0
       }
     ],
-    "resumo": "Conta nova, números ainda irrelevantes; o reel SwapList (poupar) rende mais que o das ferramentas."
+    "resumo": "07/12: conta parada desde 03/12 (2 seguidores). Inflação (PriceThen, 📈) é o reel com mais alcance (35); SwapList (💰) o único com guardados (3). Ajuste: mais comparações de preços/números chocantes e listas pago→grátis.",
+    "seguidores_ig": 2
   },
   "top5": [
     {
