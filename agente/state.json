@@ -374,6 +374,10 @@
     {
       "data": "2026-12-08",
       "nota": "09:41: token do @lifeconomicshq_bot outra vez em falta nos 2 caminhos do workbench (sandbox nova o8sg, /mnt/files/.secrets vazio). Sem Telegram: não fiz pesquisa nem Top 5 (regra do AGENT.md). Só guardei métricas do IG. O David tem de voltar a dar o token numa conversa — e é preciso um sítio que persista (o workbench do Composio é apagado entre sandboxes)."
+    },
+    {
+      "data": "2026-12-08",
+      "nota": "12:42: token do @lifeconomicshq_bot continua em falta no workbench (sandbox o8sg). Sem Telegram e sem Top 5 de hoje → nada a criar. Carrossel IG 2026-12-03-3 fica para a execução das 16h41 (já aprovado, Composio lifeconomicshq)."
     }
   ],
   "melhorias": [
