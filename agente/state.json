@@ -370,6 +370,10 @@
     {
       "data": "2026-12-07",
       "nota": "21:41: sem mensagens novas no Telegram. Publicado no IG (Composio, lifeconomicshq) o carrossel atrasado 2026-12-03-2: https://www.instagram.com/p/Dgqa6pinTID/. David avisado (msg 43). Próximos carrosséis: 03-3 a 8/12, 03-4 a 9/12, 07-1 depois."
+    },
+    {
+      "data": "2026-12-08",
+      "nota": "09:41: token do @lifeconomicshq_bot outra vez em falta nos 2 caminhos do workbench (sandbox nova o8sg, /mnt/files/.secrets vazio). Sem Telegram: não fiz pesquisa nem Top 5 (regra do AGENT.md). Só guardei métricas do IG. O David tem de voltar a dar o token numa conversa — e é preciso um sítio que persista (o workbench do Composio é apagado entre sandboxes)."
     }
   ],
   "melhorias": [
@@ -492,8 +496,26 @@
     }
   ],
   "desempenho": {
-    "atualizado": "2026-12-07T09:45Z",
+    "atualizado": "2026-12-08T09:42Z",
     "instagram": [
+      {
+        "post": "2026-12-03-2 (carrossel)",
+        "link": "https://www.instagram.com/p/Dgqa6pinTID/",
+        "tipo": "carrossel",
+        "views": 2,
+        "reach": 1,
+        "saved": 0,
+        "shares": 0
+      },
+      {
+        "post": "2026-12-07-1",
+        "link": "https://www.instagram.com/reel/Dgp4myvKQWO/",
+        "tipo": "reel",
+        "views": 27,
+        "reach": 23,
+        "saved": 0,
+        "shares": 0
+      },
       {
         "post": "2026-12-03-4",
         "link": "https://www.instagram.com/reel/DggE-gLtxcY/",
@@ -542,7 +564,8 @@
     ],
     "resumo": "07/12: conta parada desde 03/12 (2 seguidores). Inflação (PriceThen, 📈) é o reel com mais alcance (35); SwapList (💰) o único com guardados (3). Ajuste: mais comparações de preços/números chocantes e listas pago→grátis.",
     "seguidores_ig": 2,
-    "decisao_2026-12-07": "Mais comparação de preços (PriceThen, melhor alcance) e números chocantes no 1.º frame; 🤖 sem referência forte esta semana → não forçar."
+    "decisao_2026-12-07": "Mais comparação de preços (PriceThen, melhor alcance) e números chocantes no 1.º frame; 🤖 sem referência forte esta semana → não forçar.",
+    "decisao_2026-12-08": "Reel Netflix (PriceThen) 23 de alcance em 17h, 2.º melhor; carrossel quase sem alcance (1). Manter reels de comparação de preços; carrosséis só como complemento. Sem Top 5 hoje (sem token do Telegram)."
   },
   "top5": [
     {
