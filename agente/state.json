@@ -394,6 +394,10 @@
   {
    "data": "2026-12-09",
    "nota": "09:41: token do @lifeconomicshq_bot outra vez em falta nos 2 caminhos do workbench (sandbox nova ybo3). Sem Telegram: sem pesquisa nem Top 5 (regra do AGENT.md). Métricas IG lidas. Carrossel IG 2026-12-03-4 (já aprovado) fica para a execução das 16h41. O David tem de dar o token de novo numa conversa e guardá-lo num sítio que persista."
+  },
+  {
+   "data": "2026-12-09",
+   "nota": "12:42: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox ybo3). Sem Telegram e sem Top 5 de hoje → nada a criar. Carrossel IG 2026-12-03-4 (já aprovado) fica para a execução das 16h41."
   }
  ],
  "melhorias": [
