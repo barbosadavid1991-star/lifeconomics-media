@@ -390,6 +390,10 @@
   {
    "data": "2026-12-08",
    "nota": "16:41: token do @lifeconomicshq_bot continua em falta no workbench (sandbox o8sg) → sem Telegram (não deu para avisar o David). Publicado no IG (Composio, lifeconomicshq) o carrossel já aprovado 2026-12-03-3: https://www.instagram.com/p/DgsdYdQFGAY/. Próximo: carrossel 03-4 a 9/12."
+  },
+  {
+   "data": "2026-12-09",
+   "nota": "09:41: token do @lifeconomicshq_bot outra vez em falta nos 2 caminhos do workbench (sandbox nova ybo3). Sem Telegram: sem pesquisa nem Top 5 (regra do AGENT.md). Métricas IG lidas. Carrossel IG 2026-12-03-4 (já aprovado) fica para a execução das 16h41. O David tem de dar o token de novo numa conversa e guardá-lo num sítio que persista."
   }
  ],
  "melhorias": [
@@ -576,7 +580,8 @@
   "resumo": "07/12: conta parada desde 03/12 (2 seguidores). Inflação (PriceThen, 📈) é o reel com mais alcance (35); SwapList (💰) o único com guardados (3). Ajuste: mais comparações de preços/números chocantes e listas pago→grátis.",
   "seguidores_ig": 2,
   "decisao_2026-12-07": "Mais comparação de preços (PriceThen, melhor alcance) e números chocantes no 1.º frame; 🤖 sem referência forte esta semana → não forçar.",
-  "decisao_2026-12-08": "Reel Netflix (PriceThen) 23 de alcance em 17h, 2.º melhor; carrossel quase sem alcance (1). Manter reels de comparação de preços; carrosséis só como complemento. Sem Top 5 hoje (sem token do Telegram)."
+  "decisao_2026-12-08": "Reel Netflix (PriceThen) 23 de alcance em 17h, 2.º melhor; carrossel quase sem alcance (1). Manter reels de comparação de preços; carrosséis só como complemento. Sem Top 5 hoje (sem token do Telegram).",
+  "decisao_2026-12-09": "IG: 0 gostos/coment. em todos os posts (8); carrosséis 07/12 e 08/12 sem interação. Manter reels de comparação de preços. Sem Top 5 hoje (sem token do Telegram)."
  },
  "top5": [
   {
