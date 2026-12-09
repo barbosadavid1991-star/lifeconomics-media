@@ -284,6 +284,14 @@
    "id": "17873384868662887",
    "link": "https://www.instagram.com/p/DgsdYdQFGAY/",
    "quando": "2026-12-08T16:42"
+  },
+  {
+   "proposta": "2026-12-03-4",
+   "rede": "instagram carrossel",
+   "via": "composio",
+   "id": "18133389046875200",
+   "link": "https://www.instagram.com/p/DgvCKqUoa9c/",
+   "quando": "2026-12-09T16:42"
   }
  ],
  "metricool_mes": {
@@ -398,6 +406,10 @@
   {
    "data": "2026-12-09",
    "nota": "12:42: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox ybo3). Sem Telegram e sem Top 5 de hoje → nada a criar. Carrossel IG 2026-12-03-4 (já aprovado) fica para a execução das 16h41."
+  },
+  {
+   "data": "2026-12-09",
+   "nota": "16:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox ybo3) → sem Telegram (não deu para avisar o David). Publicado no IG (Composio, lifeconomicshq) o carrossel já aprovado 2026-12-03-4: https://www.instagram.com/p/DgvCKqUoa9c/. Próximo: carrossel 07-1 a 10/12."
   }
  ],
  "melhorias": [
@@ -462,18 +474,13 @@
  ],
  "pendente": [
   {
-   "proposta": "2026-12-03-4",
-   "rede": "instagram carrossel",
-   "quando": "2026-12-09 depois das 15h (Composio; slide_1..5.jpg; legenda instagram)"
-  },
-  {
    "tarefa": "PRIORIDADE (David, 07/12): quando ele estiver no PC, pôr TODAS as redes a publicar de graça e sem limite, para deixar de depender do Metricool (20/mês). Lista: YouTube e Pinterest no Composio (alias lifeconomics, canal/conta da Lifeconomics); Threads pela API grátis da Meta (app de programador); TikTok pela Content Posting API (app de programador; sem auditoria da TikTok os posts saem só privados → pedir auditoria ou usar rascunho/inbox). Na 1.ª conversa com ele ao PC, lembrar-lhe isto logo no início.",
    "quando": "próxima vez que o David estiver ao PC"
   },
   {
    "proposta": "2026-12-07-1",
    "rede": "instagram carrossel",
-   "quando": "depois dos carrosséis atrasados (1 por dia, a partir das 15h; Composio; slide_1..5.jpg; legenda instagram)"
+   "quando": "2026-12-10 depois das 15h (Composio; slide_1..5.jpg; legenda instagram)"
   }
  ],
  "temas_publicados": [
