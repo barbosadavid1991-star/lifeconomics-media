@@ -414,6 +414,10 @@
   {
    "data": "2026-12-09",
    "nota": "21:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox ybo3) → sem Telegram. Nada pendente para hoje (IG já teve 1 post hoje). Próximo: carrossel IG 2026-12-07-1 a 10/12 depois das 15h."
+  },
+  {
+   "data": "2026-12-10",
+   "nota": "09:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox 09h1) → sem Telegram: sem pesquisa nem Top 5 (regra do AGENT.md). Métricas IG lidas (2 seguidores; carrosséis 0–3 views). Carrossel IG 2026-12-07-1 (já aprovado) fica para a execução das 16h41. O David tem de dar o token de novo numa conversa."
   }
  ],
  "melhorias": [
@@ -526,14 +530,32 @@
   }
  ],
  "desempenho": {
-  "atualizado": "2026-12-08T09:42Z",
+  "atualizado": "2026-12-10T09:42Z",
   "instagram": [
+   {
+    "post": "carrossel",
+    "link": "https://www.instagram.com/p/DgsdYdQFGAY/",
+    "tipo": "carrossel",
+    "views": 1,
+    "reach": 1,
+    "saved": 0,
+    "shares": 0
+   },
+   {
+    "post": "carrossel",
+    "link": "https://www.instagram.com/p/DgvCKqUoa9c/",
+    "tipo": "carrossel",
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0
+   },
    {
     "post": "2026-12-03-2 (carrossel)",
     "link": "https://www.instagram.com/p/Dgqa6pinTID/",
     "tipo": "carrossel",
-    "views": 2,
-    "reach": 1,
+    "views": 3,
+    "reach": 2,
     "saved": 0,
     "shares": 0
    },
@@ -596,7 +618,8 @@
   "seguidores_ig": 2,
   "decisao_2026-12-07": "Mais comparação de preços (PriceThen, melhor alcance) e números chocantes no 1.º frame; 🤖 sem referência forte esta semana → não forçar.",
   "decisao_2026-12-08": "Reel Netflix (PriceThen) 23 de alcance em 17h, 2.º melhor; carrossel quase sem alcance (1). Manter reels de comparação de preços; carrosséis só como complemento. Sem Top 5 hoje (sem token do Telegram).",
-  "decisao_2026-12-09": "IG: 0 gostos/coment. em todos os posts (8); carrosséis 07/12 e 08/12 sem interação. Manter reels de comparação de preços. Sem Top 5 hoje (sem token do Telegram)."
+  "decisao_2026-12-09": "IG: 0 gostos/coment. em todos os posts (8); carrosséis 07/12 e 08/12 sem interação. Manter reels de comparação de preços. Sem Top 5 hoje (sem token do Telegram).",
+  "decisao_2026-12-10": "Sem dados novos relevantes (carrosséis IG 0–3 views, 2 seguidores); reels continuam muito acima dos carrosséis → priorizar reels quando o Telegram voltar."
  },
  "top5": [
   {
