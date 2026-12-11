@@ -438,6 +438,10 @@
     {
       "data": "2026-12-10",
       "nota": "21:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox jrof) → sem Telegram. Nada aprovado por publicar (IG já teve 1 post hoje). O David tem de dar o token de novo numa conversa."
+    },
+    {
+      "data": "2026-12-11",
+      "nota": "09:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox u6qk) → sem Telegram: sem pesquisa nem Top 5. Métricas IG atualizadas (reels 8–38 views; carrosséis 2–6). Nada aprovado por publicar. O David tem de dar o token de novo numa conversa."
     }
   ],
   "melhorias": [
@@ -551,14 +555,23 @@
     }
   ],
   "desempenho": {
-    "atualizado": "2026-12-10T09:42Z",
+    "atualizado": "2026-12-11T09:42Z",
     "instagram": [
+      {
+        "post": "2026-12-07-1 (carrossel)",
+        "link": "https://www.instagram.com/p/Dgxm-58odiz/",
+        "tipo": "carrossel",
+        "views": 6,
+        "reach": 1,
+        "saved": 0,
+        "shares": 0
+      },
       {
         "post": "carrossel",
         "link": "https://www.instagram.com/p/DgsdYdQFGAY/",
         "tipo": "carrossel",
-        "views": 1,
-        "reach": 1,
+        "views": 2,
+        "reach": 2,
         "saved": 0,
         "shares": 0
       },
@@ -566,8 +579,8 @@
         "post": "carrossel",
         "link": "https://www.instagram.com/p/DgvCKqUoa9c/",
         "tipo": "carrossel",
-        "views": 0,
-        "reach": 0,
+        "views": 5,
+        "reach": 2,
         "saved": 0,
         "shares": 0
       },
@@ -575,8 +588,8 @@
         "post": "2026-12-03-2 (carrossel)",
         "link": "https://www.instagram.com/p/Dgqa6pinTID/",
         "tipo": "carrossel",
-        "views": 3,
-        "reach": 2,
+        "views": 4,
+        "reach": 3,
         "saved": 0,
         "shares": 0
       },
@@ -585,7 +598,7 @@
         "link": "https://www.instagram.com/reel/Dgp4myvKQWO/",
         "tipo": "reel",
         "views": 27,
-        "reach": 23,
+        "reach": 24,
         "saved": 0,
         "shares": 0
       },
