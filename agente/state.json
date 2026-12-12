@@ -454,6 +454,10 @@
     {
       "data": "2026-12-11",
       "nota": "21:42: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox u6qk) → sem Telegram. Nada aprovado por publicar. O David tem de dar o token de novo numa conversa."
+    },
+    {
+      "data": "2026-12-12",
+      "nota": "09:42: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox hczz) → sem Telegram: sem pesquisa nem Top 5. Métricas IG atualizadas (reels 8–38 views; carrosséis 2–7). Nada aprovado por publicar. O David tem de dar o token de novo numa conversa."
     }
   ],
   "melhorias": [
@@ -567,19 +571,26 @@
     }
   ],
   "desempenho": {
-    "atualizado": "2026-12-11T09:42Z",
+    "atualizado": "2026-12-12T09:42Z",
     "instagram": [
       {
-        "post": "2026-12-07-1 (carrossel)",
         "link": "https://www.instagram.com/p/Dgxm-58odiz/",
         "tipo": "carrossel",
+        "views": 7,
+        "reach": 2,
+        "saved": 0,
+        "shares": 0,
+        "likes": 1
+      },
+      {
+        "link": "https://www.instagram.com/p/DgvCKqUoa9c/",
+        "tipo": "carrossel",
         "views": 6,
-        "reach": 1,
+        "reach": 3,
         "saved": 0,
         "shares": 0
       },
       {
-        "post": "carrossel",
         "link": "https://www.instagram.com/p/DgsdYdQFGAY/",
         "tipo": "carrossel",
         "views": 2,
@@ -588,16 +599,6 @@
         "shares": 0
       },
       {
-        "post": "carrossel",
-        "link": "https://www.instagram.com/p/DgvCKqUoa9c/",
-        "tipo": "carrossel",
-        "views": 5,
-        "reach": 2,
-        "saved": 0,
-        "shares": 0
-      },
-      {
-        "post": "2026-12-03-2 (carrossel)",
         "link": "https://www.instagram.com/p/Dgqa6pinTID/",
         "tipo": "carrossel",
         "views": 4,
@@ -606,7 +607,6 @@
         "shares": 0
       },
       {
-        "post": "2026-12-07-1",
         "link": "https://www.instagram.com/reel/Dgp4myvKQWO/",
         "tipo": "reel",
         "views": 27,
@@ -615,7 +615,6 @@
         "shares": 0
       },
       {
-        "post": "2026-12-03-4",
         "link": "https://www.instagram.com/reel/DggE-gLtxcY/",
         "tipo": "reel",
         "views": 38,
@@ -624,7 +623,6 @@
         "shares": 0
       },
       {
-        "post": "2026-12-03-3",
         "link": "https://www.instagram.com/reel/DgflauvxpZm/",
         "tipo": "reel",
         "views": 11,
@@ -633,7 +631,6 @@
         "shares": 0
       },
       {
-        "post": "2026-12-03-2",
         "link": "https://www.instagram.com/reel/Dgd54iChQGq/",
         "tipo": "reel",
         "views": 26,
@@ -642,7 +639,6 @@
         "shares": 0
       },
       {
-        "post": "2026-12-03-1",
         "link": "https://www.instagram.com/reel/Dgd1_RbBOHf/",
         "tipo": "reel",
         "views": 8,
@@ -651,7 +647,6 @@
         "shares": 0
       },
       {
-        "post": "001",
         "link": "https://www.instagram.com/p/DgdyInRCPOi/",
         "tipo": "imagem",
         "views": 10,
