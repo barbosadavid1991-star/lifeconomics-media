@@ -1,0 +1,16 @@
+{"id": "2026-12-14-1-free-local-ai", "composition": "SwapList", "music_seed": 21,
+ "title": "Stop paying $47 a month for AI tools",
+ "highlight": "free", "outroLine": "a year, and the AI runs on your own computer.",
+ "bitCorners": ["bl", "br"],
+ "swaps": [
+  {"paid": "ChatGPT Plus", "price": 20, "category": "AI chat", "free": "Ollama", "note": "Free, open source. Runs AI models on your own computer. 16 GB RAM recommended.", "color": "#0f766e"},
+  {"paid": "Otter Pro", "price": 16.99, "category": "Transcription", "free": "Whisper", "note": "Free, open-source speech-to-text. Works offline on a normal laptop.", "color": "#1d4ed8"},
+  {"paid": "GitHub Copilot Pro", "price": 10, "category": "Code help", "free": "Continue + Ollama", "note": "Free, open-source coding assistant using a local model.", "color": "#111827"}
+ ],
+ "scenes": [
+  {"key": "hook", "say": "You can run AI on your own computer, for free. Here are three AI subscriptions I'd swap, and what you'd keep in a year.", "expr": "choque"},
+  {"key": "swap1", "say": "ChatGPT Plus, twenty dollars a month. Ollama is free and open source. It runs AI models right on your computer. Sixteen gigs of RAM is a good start.", "gesto": "portatil"},
+  {"key": "swap2", "say": "Otter Pro, seventeen dollars a month. Whisper is a free, open source transcriber. It works offline, on a normal laptop.", "expr": "ideia"},
+  {"key": "swap3", "say": "GitHub Copilot, ten dollars. Continue is a free coding assistant, and it can use that same local model.", "gesto": "explicar"},
+  {"key": "outro", "say": "That's about forty seven dollars a month, over five hundred and sixty a year. To be honest, local models are smaller than the top paid ones, but for drafts, notes and code help, they do the job. Save this, and follow for more.", "expr": "sorriso", "pause": 0.8}
+ ]}

@@ -1,0 +1,32 @@
+{"id": "2026-12-14-2-fed-rate-hike", "composition": "PriceThen", "music_seed": 27,
+ "title": "The Fed just raised rates. Here's what it costs you.",
+ "hookTag": "4.00–4.25%", "pill": "FED RATE HIKE",
+ "bitCorners": ["br", "bl"],
+ "yearThen": 2025, "yearNow": 2026, "items": [],
+ "cpi": {"amount": 1, "factor": 1, "avgRate": 0.0},
+ "source": "Federal Reserve (Dec 9, 2026) · FRED prime rate & card APR (Aug 2026)",
+ "bars": [
+  {"title": "The rate your card follows", "sub": "Bank prime rate in 2026", "fmt": "pct",
+   "rows": [{"label": "January", "value": 6.75, "color": "#94a3b8"},
+            {"label": "October", "value": 7.00, "color": "#f59e0b"},
+            {"label": "After Dec 9", "value": 7.25, "color": "#ef4444"}],
+   "badge": "+0.50 points this year"},
+  {"title": "$6,000 on a credit card", "sub": "Interest per year", "suffix": "/yr",
+   "rows": [{"label": "At the average APR (22.36%)", "value": 1341.60, "color": "#ef4444"},
+            {"label": "Extra from 2026's hikes", "value": 30.00, "color": "#facc15"}],
+   "badge": "The hike is small. The APR isn't."}
+ ],
+ "tips": {"title": "3 moves this week", "items": [
+   {"head": "Pay the highest APR first", "sub": "Every $1 paid off stops ~22% interest", "save": ""},
+   {"head": "Check 0% balance transfers", "sub": "Watch the 3–5% transfer fee", "save": ""},
+   {"head": "Move idle cash to high-yield savings", "sub": "Savings rates tend to rise with the Fed", "save": ""}
+ ]},
+ "outroBig": "The Fed sets the rate.",
+ "outroSmall": "You set the balance. (Education, not advice.)",
+ "scenes": [
+  {"key": "hook", "say": "The Fed just raised interest rates again, to four to four and a quarter percent. That's the second hike this year. Here's what it means for your money, in dollars.", "expr": "choque"},
+  {"key": "bars1", "say": "Most credit cards follow the prime rate. It started the year at six seventy five. After this hike, it's about seven and a quarter. Half a point higher.", "gesto": "grafico_subir"},
+  {"key": "bars2", "say": "Say you carry six thousand dollars on a card. At the average rate, twenty two percent, that's about thirteen hundred and forty dollars a year in interest. This year's hikes only add about thirty. The hike is small. The rate you already pay is the real problem.", "expr": "panico"},
+  {"key": "tips", "say": "So here's what to do. One: pay off the highest rate first. Every dollar you pay off stops twenty two percent interest. Two: look at zero percent balance transfers, but watch the fee. Three: if you have cash sitting idle, a high yield savings account usually pays more when the Fed goes up.", "gesto": "contar_um"},
+  {"key": "outro", "say": "The Fed sets the rate. You set the balance. Save this, and follow for more.", "expr": "sorriso", "pause": 0.8}
+ ]}
