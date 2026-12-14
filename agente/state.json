@@ -490,6 +490,10 @@
     {
       "data": "2026-12-14",
       "nota": "12:42: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox gywq) → sem Telegram e sem Top 5 de hoje → nada a criar nem a publicar. O David tem de dar o token de novo numa conversa."
+    },
+    {
+      "data": "2026-12-14",
+      "nota": "~12:55: David deu de novo o token na conversa (validado @lifeconomicshq_bot), guardado nos 2 caminhos do workbench (sandbox gywq). Sem mensagens novas no Telegram. Pesquisa feita e Top 5 enviado (msg 47; recomendados 1 🤖 e 2 📈). Se não responder até às 16h41, criar 1 e 2."
     }
   ],
   "melhorias": [
@@ -694,74 +698,68 @@
     "decisao_2026-12-09": "IG: 0 gostos/coment. em todos os posts (8); carrosséis 07/12 e 08/12 sem interação. Manter reels de comparação de preços. Sem Top 5 hoje (sem token do Telegram).",
     "decisao_2026-12-10": "Sem dados novos relevantes (carrosséis IG 0–3 views, 2 seguidores); reels continuam muito acima dos carrosséis → priorizar reels quando o Telegram voltar.",
     "decisao_2026-12-13": "Sem dados novos (métricas IG iguais a 12/12; conta parada desde 10/12). Manter prioridade a reels de comparação de preços quando o Telegram voltar. Sem Top 5 (sem token).",
-    "decisao_2026-12-14": "Sem dados novos (métricas IG iguais; conta parada desde 10/12). Manter prioridade a reels de comparação de preços quando o Telegram voltar. Sem Top 5 (sem token)."
+    "decisao_2026-12-14": "Sem dados novos (métricas IG iguais; conta parada desde 10/12). Manter prioridade a reels de comparação de preços quando o Telegram voltar. Sem Top 5 (sem token). 12:55: token de volta; Top 5 puxa 🤖 e 📈 (sem posts desde 03/12; últimos 3 foram 💰)."
   },
   "top5": [
     {
-      "data": "2026-12-07",
+      "data": "2026-12-14",
       "n": 1,
-      "pilar": "💰 poupar",
-      "link": "https://www.instagram.com/reel/Dgf5TMoBPax/",
-      "conta": "@marktilbury",
-      "numeros": "191k views, 3,4k gostos, 357 coment.",
-      "formato": "aviso curto sobre subscrição",
-      "porque": "aviso + subida de preço que todos sentem",
-      "como_melhorar": "histórico verificado de preços Netflix + custo anual + rodar subscrições"
+      "pilar": "🤖 IA",
+      "link": "https://www.instagram.com/reel/DgxiQ39hp06/",
+      "conta": "@nick_saraev",
+      "numeros": "286k views, 6k gostos, 4k coment.",
+      "porque": "pago→grátis + comenta X",
+      "como_melhorar": "IA local grátis (Ollama/LM Studio), $240/ano poupados, limites de RAM"
     },
     {
-      "data": "2026-12-07",
+      "data": "2026-12-14",
       "n": 2,
-      "pilar": "📈 investir",
-      "link": "https://www.instagram.com/reel/DgilETdSA-c/",
+      "pilar": "📈 investir/notícias",
+      "link": "https://www.instagram.com/reel/DgvWHrjBMLo/",
       "conta": "@humphreytalks",
-      "numeros": "38,5k views, 754 gostos",
-      "formato": "2 amigos, um começa mais cedo",
-      "porque": "diferença enorme só por começar cedo",
-      "como_melhorar": "conta verificada com barras animadas, sem prometer retornos"
+      "numeros": "212k views, 3,8k gostos",
+      "porque": "notícia que mexe no bolso",
+      "como_melhorar": "Fed 9/12 +0,25 → 4–4,25% (federalreserve.gov), impacto em cartão/poupança"
     },
     {
-      "data": "2026-12-07",
+      "data": "2026-12-14",
       "n": 3,
       "pilar": "🧠 notícias",
-      "link": "https://www.instagram.com/reel/Dgn7qpkhbAg/",
-      "conta": "@humphreytalks",
-      "numeros": "104k views, 1,6k gostos",
-      "formato": "notícia explicada",
-      "porque": "novidade que afeta toda a gente",
-      "como_melhorar": "confirmar em fonte oficial + riscos de negociar de noite"
-    },
-    {
-      "data": "2026-12-07",
-      "n": 4,
-      "pilar": "💰 poupar/inflação",
-      "link": "https://www.instagram.com/reel/Df-gSigv7Fv/",
-      "conta": "@humphreytalks",
-      "numeros": "98k views, 1,9k gostos",
-      "formato": "preços então vs agora",
-      "porque": "nostalgia + choque com números",
-      "como_melhorar": "PriceThen (o nosso melhor alcance) com CPI do BLS"
-    },
-    {
-      "data": "2026-12-07",
-      "n": 5,
-      "pilar": "🧠 mentalidade",
-      "link": "https://www.instagram.com/reel/DgQjbSaSDHy/",
+      "link": "https://www.instagram.com/reel/Dgx55v8tLwV/",
       "conta": "@marktilbury",
-      "numeros": "1,96M views, 84k gostos",
-      "formato": "sketch com lição",
-      "porque": "história curta e engraçada com lição",
-      "como_melhorar": "ChatLesson Bit vs filho com lição nova"
+      "numeros": "384k views, 8,8k gostos",
+      "porque": "tema do momento + números",
+      "como_melhorar": "números verificados, sem imagens do jogo"
+    },
+    {
+      "data": "2026-12-14",
+      "n": 4,
+      "pilar": "🧠 mentalidade",
+      "link": "https://www.instagram.com/reel/Dg0mvVeuf_N/",
+      "conta": "@humphreytalks",
+      "numeros": "109k views, 2,1k gostos, 173 coment.",
+      "porque": "checklist fim de ano",
+      "como_melhorar": "pontuação animada + comentar resultado"
+    },
+    {
+      "data": "2026-12-14",
+      "n": 5,
+      "pilar": "💰 poupar",
+      "link": "https://www.instagram.com/reel/DgGMAFyThye/",
+      "conta": "@humphreytalks",
+      "numeros": "130k views, 2,5k gostos",
+      "porque": "negócio estranho conhecido",
+      "como_melhorar": "ponto de equilíbrio da quota"
     }
   ],
   "top5_enviado": {
-    "data": "2026-12-07",
-    "telegram_msg_id": 32,
+    "data": "2026-12-14",
+    "telegram_msg_id": 47,
     "recomendados": [
-      4,
+      1,
       2
     ],
-    "prazo": "12:41",
-    "escolha": "1 tudo (10:31 UTC)"
+    "prazo": "16:41"
   },
   "voz": "kokoro"
 }
