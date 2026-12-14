@@ -482,6 +482,10 @@
     {
       "data": "2026-12-13",
       "nota": "16:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox 8r2u) → sem Telegram. Nada aprovado por publicar. O David tem de dar o token de novo numa conversa."
+    },
+    {
+      "data": "2026-12-14",
+      "nota": "09:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox gywq) → sem Telegram: sem pesquisa nem Top 5 (regra do AGENT.md). Métricas IG lidas (sem alterações: reels 8–38 views; carrosséis 2–7). Nada aprovado por publicar. O David tem de dar o token de novo numa conversa."
     }
   ],
   "melhorias": [
@@ -685,7 +689,8 @@
     "decisao_2026-12-08": "Reel Netflix (PriceThen) 23 de alcance em 17h, 2.º melhor; carrossel quase sem alcance (1). Manter reels de comparação de preços; carrosséis só como complemento. Sem Top 5 hoje (sem token do Telegram).",
     "decisao_2026-12-09": "IG: 0 gostos/coment. em todos os posts (8); carrosséis 07/12 e 08/12 sem interação. Manter reels de comparação de preços. Sem Top 5 hoje (sem token do Telegram).",
     "decisao_2026-12-10": "Sem dados novos relevantes (carrosséis IG 0–3 views, 2 seguidores); reels continuam muito acima dos carrosséis → priorizar reels quando o Telegram voltar.",
-    "decisao_2026-12-13": "Sem dados novos (métricas IG iguais a 12/12; conta parada desde 10/12). Manter prioridade a reels de comparação de preços quando o Telegram voltar. Sem Top 5 (sem token)."
+    "decisao_2026-12-13": "Sem dados novos (métricas IG iguais a 12/12; conta parada desde 10/12). Manter prioridade a reels de comparação de preços quando o Telegram voltar. Sem Top 5 (sem token).",
+    "decisao_2026-12-14": "Sem dados novos (métricas IG iguais; conta parada desde 10/12). Manter prioridade a reels de comparação de preços quando o Telegram voltar. Sem Top 5 (sem token)."
   },
   "top5": [
     {
