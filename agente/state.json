@@ -553,6 +553,10 @@
     {
       "data": "2026-12-15",
       "nota": "16:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox nxnr) → sem Telegram: mensagens do David por ler. As 2 propostas de 14/12 (IA local grátis; subida da Fed) continuam sem aprovação conhecida → nada publicado. O David tem de dar o token de novo numa conversa."
+    },
+    {
+      "data": "2026-12-15",
+      "nota": "21:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox nxnr; .secrets vazia) → sem Telegram: mensagens do David por ler. As 2 propostas de 14/12 (IA local grátis; subida da Fed) continuam sem aprovação conhecida → nada publicado. O David tem de dar o token de novo numa conversa."
     }
   ],
   "melhorias": [
