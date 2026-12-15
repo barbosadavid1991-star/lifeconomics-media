@@ -541,6 +541,10 @@
     {
       "data": "2026-12-14",
       "nota": "21:41: sem mensagens novas no Telegram (token OK) → as 2 propostas de hoje (IA local grátis; subida da Fed) continuam à espera de aprovação; nada aprovado por publicar. Sem mensagens enviadas."
+    },
+    {
+      "data": "2026-12-15",
+      "nota": "09:41: token do @lifeconomicshq_bot em falta nos 2 caminhos do workbench (sandbox nxnr) → sem Telegram: mensagens do David por ler, sem pesquisa nem Top 5 (regra do AGENT.md). Todas as pastas de /mnt/files têm data de hoje 08:14 e a pasta lifeconomics não existe: o armazenamento parece ter sido recriado, o que explicaria o token desaparecer. Métricas IG lidas (sem alterações). As 2 propostas de 14/12 continuam sem aprovação → nada publicado. O David tem de dar o token de novo numa conversa."
     }
   ],
   "melhorias": [
@@ -674,7 +678,7 @@
     }
   ],
   "desempenho": {
-    "atualizado": "2026-12-13T09:42Z",
+    "atualizado": "2026-12-15T09:42Z",
     "instagram": [
       {
         "link": "https://www.instagram.com/p/Dgxm-58odiz/",
@@ -765,7 +769,8 @@
     "decisao_2026-12-09": "IG: 0 gostos/coment. em todos os posts (8); carrosséis 07/12 e 08/12 sem interação. Manter reels de comparação de preços. Sem Top 5 hoje (sem token do Telegram).",
     "decisao_2026-12-10": "Sem dados novos relevantes (carrosséis IG 0–3 views, 2 seguidores); reels continuam muito acima dos carrosséis → priorizar reels quando o Telegram voltar.",
     "decisao_2026-12-13": "Sem dados novos (métricas IG iguais a 12/12; conta parada desde 10/12). Manter prioridade a reels de comparação de preços quando o Telegram voltar. Sem Top 5 (sem token).",
-    "decisao_2026-12-14": "Sem dados novos (métricas IG iguais; conta parada desde 10/12). Manter prioridade a reels de comparação de preços quando o Telegram voltar. Sem Top 5 (sem token). 12:55: token de volta; Top 5 puxa 🤖 e 📈 (sem posts desde 03/12; últimos 3 foram 💰)."
+    "decisao_2026-12-14": "Sem dados novos (métricas IG iguais; conta parada desde 10/12). Manter prioridade a reels de comparação de preços quando o Telegram voltar. Sem Top 5 (sem token). 12:55: token de volta; Top 5 puxa 🤖 e 📈 (sem posts desde 03/12; últimos 3 foram 💰).",
+    "decisao_2026-12-15": "Sem dados novos (métricas IG iguais a 13/12; nada publicado desde 10/12). Manter prioridade a reels. Sem Top 5 (sem token do Telegram)."
   },
   "top5": [
     {
