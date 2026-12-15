@@ -545,6 +545,10 @@
     {
       "data": "2026-12-15",
       "nota": "09:41: token do @lifeconomicshq_bot em falta nos 2 caminhos do workbench (sandbox nxnr) → sem Telegram: mensagens do David por ler, sem pesquisa nem Top 5 (regra do AGENT.md). Todas as pastas de /mnt/files têm data de hoje 08:14 e a pasta lifeconomics não existe: o armazenamento parece ter sido recriado, o que explicaria o token desaparecer. Métricas IG lidas (sem alterações). As 2 propostas de 14/12 continuam sem aprovação → nada publicado. O David tem de dar o token de novo numa conversa."
+    },
+    {
+      "data": "2026-12-15",
+      "nota": "12:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox nxnr; /mnt/files recriado hoje 08:14) → sem Telegram: mensagens do David por ler e sem Top 5 de hoje → nada a criar. As 2 propostas de 14/12 continuam sem aprovação conhecida → nada publicado. O David tem de dar o token de novo numa conversa."
     }
   ],
   "melhorias": [
