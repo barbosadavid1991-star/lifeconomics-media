@@ -24,7 +24,7 @@ export type Swap = {
   note: string;
   color?: string;
 };
-export type Scene = { key: string; say: string; pose?: string; expr?: string; gesto?: string; start: number; dur: number };
+export type Scene = { key: string; say: string; pose?: string; expr?: string; gesto?: string; pose3d?: string; start: number; dur: number };
 export type SwapListProps = {
   id: string;
   title: string;
@@ -38,6 +38,7 @@ export type SwapListProps = {
   outroLine?: string;
   bitCorners?: ("bl" | "br")[];
   bitMode?: "talk" | "body";
+  estilo?: "2d" | "3d";
 };
 export type SceneExtra = { expr?: string };
 
@@ -389,7 +390,15 @@ export const BitTalker: React.FC<{ p: SwapListProps }> = ({ p }) => {
   const gesto = scene?.gesto && (CAT as any).gestos[scene.gesto];
   let src: string;
   let h = 400;
-  if (gesto) {
+  let squash = 1;
+  if (p.estilo === "3d") {
+    // Bit Voxel 3D: pose de corpo inteiro por cena (pose3d), "respira" e reage à voz
+    const P3 = (CAT as any).poses3d as Record<string, string>;
+    const seq = ["explicar", "apresentar", "ideia", "apontar_dir", "a_pensar", "polegar_cima", "encolher_ombros", "grafico_subir"];
+    src = P3[scene?.pose3d ?? ""] ?? P3[seq[idx % seq.length]];
+    h = 470;
+    squash = 1 + a * 0.035 + Math.sin(frame / 9) * 0.008;
+  } else if (gesto) {
     src = gesto;
     h = 520;
   } else {
@@ -411,7 +420,7 @@ export const BitTalker: React.FC<{ p: SwapListProps }> = ({ p }) => {
         transformOrigin: "bottom center",
       }}
     >
-      <Img src={staticFile(src)} style={{ height: h, imageRendering: "pixelated", scale: right ? "-1 1" : "1 1" }} />
+      <Img src={staticFile(src)} style={{ height: h, imageRendering: p.estilo === "3d" ? "auto" : "pixelated", scale: `${right ? -1 : 1} ${squash}`, transformOrigin: "bottom center" }} />
     </div>
   );
 };

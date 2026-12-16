@@ -255,5 +255,23 @@
    "src": "bit/labios/labio_42.png",
    "abertura": 1
   }
+ },
+ "poses3d": {
+  "neutro": "bit3d/neutro.png",
+  "acenar": "bit3d/acenar.png",
+  "explicar": "bit3d/explicar.png",
+  "ideia": "bit3d/ideia.png",
+  "apontar_esq": "bit3d/apontar_esq.png",
+  "apontar_dir": "bit3d/apontar_dir.png",
+  "encolher_ombros": "bit3d/encolher_ombros.png",
+  "bracos_cruzados": "bit3d/bracos_cruzados.png",
+  "a_pensar": "bit3d/a_pensar.png",
+  "surpreso": "bit3d/surpreso.png",
+  "celebrar": "bit3d/celebrar.png",
+  "polegar_cima": "bit3d/polegar_cima.png",
+  "telemovel": "bit3d/telemovel.png",
+  "grafico_subir": "bit3d/grafico_subir.png",
+  "apresentar": "bit3d/apresentar.png",
+  "facepalm": "bit3d/facepalm.png"
  }
 }
