@@ -621,6 +621,10 @@
     {
       "data": "2026-12-17",
       "nota": "16:41: IA local grátis (2026-12-14-1, aprovada a 16/12) publicada como reel no IG e no FB. Token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox g3rb) → sem Telegram: David não avisado por lá e mensagens dele por ler. Não há mais nada aprovado em fila. O David tem de dar o token de novo numa conversa."
+    },
+    {
+      "data": "2026-12-17",
+      "nota": "21:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox g3rb) → sem Telegram: mensagens do David por ler. Reel da IA local grátis confirmado no IG (54 views, 45 de alcance, 1 guardado em 5h; melhor alcance até agora); o post do dia já saiu e não há mais nada aprovado em fila → nada a publicar. O David tem de dar o token de novo numa conversa."
     }
   ],
   "melhorias": [
@@ -768,6 +772,14 @@
   "desempenho": {
     "atualizado": "2026-12-17",
     "instagram": [
+      {
+        "link": "https://www.instagram.com/reel/DhDokTDhVwW/",
+        "tipo": "reel",
+        "views": 54,
+        "reach": 45,
+        "saved": 1,
+        "shares": 0
+      },
       {
         "link": "https://www.instagram.com/reel/DhAwf6FTsNx/",
         "tipo": "reel",
