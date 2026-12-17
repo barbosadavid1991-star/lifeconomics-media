@@ -597,6 +597,10 @@
     {
       "data": "2026-12-17",
       "nota": "09:41: token do @lifeconomicshq_bot em falta nos 2 caminhos do workbench (sandbox p1rr; sem .secrets nem pasta lifeconomics) → sem Telegram: mensagens do David por ler, sem pesquisa nem Top 5 (regra do AGENT.md). Métricas IG lidas (Fed: 6 views). IA local grátis (aprovada) sai hoje a partir das 15h → publicar na execução das 16h41, mesmo sem token. O David tem de dar o token de novo numa conversa."
+    },
+    {
+      "data": "2026-12-17",
+      "nota": "12:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox g3rb; sem .secrets nem pasta lifeconomics) → sem Telegram: mensagens do David por ler; sem Top 5 de hoje → nada a criar. IA local grátis (aprovada) ainda não saiu no IG (confirmado) e só sai a partir das 15h → publicar na execução das 16h41, mesmo sem token. O David tem de dar o token de novo numa conversa."
     }
   ],
   "melhorias": [
