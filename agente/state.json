@@ -124,7 +124,7 @@
       "titulo": "Stop paying $47 a month for AI tools",
       "pilar": "IA e apps",
       "inspiracao": "reel nick_saraev DgxiQ39hp06 (286k views)",
-      "estado": "APROVADA: publicar 17/12 a partir das 15h (IG reel + FB reel)",
+      "estado": "publicada: IG reel + FB reel (17/12 16:43)",
       "aprovada_por": "David na conversa do Claude 16/12 ~13:55: «Tudo aprovado siga» (Fed hoje, IA local amanhã; IG + FB)",
       "formatos": [
         "reel"
@@ -355,6 +355,22 @@
       "id": "1142859985286800",
       "link": "https://www.facebook.com/reel/1142859985286800/",
       "quando": "2026-12-16T13:56"
+    },
+    {
+      "proposta": "2026-12-14-1",
+      "rede": "instagram reel",
+      "via": "composio",
+      "id": "17930700228432373",
+      "link": "https://www.instagram.com/reel/DhDokTDhVwW/",
+      "quando": "2026-12-17T16:43"
+    },
+    {
+      "proposta": "2026-12-14-1",
+      "rede": "facebook reel (página Lifeconomics)",
+      "via": "composio",
+      "id": "4596335757302967",
+      "link": "https://www.facebook.com/reel/4596335757302967/",
+      "quando": "2026-12-17T16:44"
     }
   ],
   "metricool_mes": {
@@ -601,6 +617,10 @@
     {
       "data": "2026-12-17",
       "nota": "12:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox g3rb; sem .secrets nem pasta lifeconomics) → sem Telegram: mensagens do David por ler; sem Top 5 de hoje → nada a criar. IA local grátis (aprovada) ainda não saiu no IG (confirmado) e só sai a partir das 15h → publicar na execução das 16h41, mesmo sem token. O David tem de dar o token de novo numa conversa."
+    },
+    {
+      "data": "2026-12-17",
+      "nota": "16:41: IA local grátis (2026-12-14-1, aprovada a 16/12) publicada como reel no IG e no FB. Token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox g3rb) → sem Telegram: David não avisado por lá e mensagens dele por ler. Não há mais nada aprovado em fila. O David tem de dar o token de novo numa conversa."
     }
   ],
   "melhorias": [
@@ -687,10 +707,6 @@
     {
       "tarefa": "PRIORIDADE (David, 07/12): quando ele estiver no PC, pôr TODAS as redes a publicar de graça e sem limite, para deixar de depender do Metricool (20/mês). Lista: YouTube e Pinterest no Composio (alias lifeconomics, canal/conta da Lifeconomics); Threads pela API grátis da Meta (app de programador); TikTok pela Content Posting API (app de programador; sem auditoria da TikTok os posts saem só privados → pedir auditoria ou usar rascunho/inbox). Na 1.ª conversa com ele ao PC, lembrar-lhe isto logo no início.",
       "quando": "próxima vez que o David estiver ao PC"
-    },
-    {
-      "tarefa": "Publicar a proposta 2026-12-14-1 (IA local grátis, posts/2026-12-14-1-free-local-ai/reel_9x16.mp4, caption na proposta) como reel no Instagram (conta lifeconomics) e no Facebook (página 1407506449121132). JÁ APROVADA pelo David a 16/12 na conversa → publicar MESMO QUE falte o token do Telegram. Confirmar antes em publicacoes que ainda não saiu; depois registar e tirar daqui.",
-      "quando": "2026-12-17T15:00"
     }
   ],
   "temas_publicados": [
@@ -741,6 +757,12 @@
       "pilar": "investir",
       "formato": "reel",
       "proposta": "2026-12-14-2"
+    },
+    {
+      "data": "2026-12-17",
+      "pilar": "IA e apps",
+      "formato": "reel",
+      "proposta": "2026-12-14-1"
     }
   ],
   "desempenho": {
@@ -910,5 +932,10 @@
     "prazo": "16:41"
   },
   "voz": "kokoro",
-  "testes_estilo": []
+  "testes_estilo": [
+    {
+      "post": "2026-12-14-1",
+      "estilo": "2d"
+    }
+  ]
 }
