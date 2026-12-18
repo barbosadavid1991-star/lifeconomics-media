@@ -1,0 +1,18 @@
+{"id": "2026-12-18-1-everyday-free-swaps", "composition": "SwapList", "music_seed": 33,
+ "title": "4 subscriptions I'd swap for free ones",
+ "highlight": "free", "outroLine": "a year back in your pocket.",
+ "bitCorners": ["br", "bl"], "estilo": "3d",
+ "swaps": [
+  {"paid": "Photoshop", "price": 22.99, "category": "Photo editing", "free": "Photopea", "note": "Free in your browser, opens PSD files. Has ads; GIMP is the free desktop option.", "color": "#1d4ed8"},
+  {"paid": "Audible Premium Plus", "price": 14.95, "category": "Audiobooks", "free": "Libby", "note": "Free audiobooks and e-books with a library card. Popular titles can have a waitlist.", "color": "#ea580c"},
+  {"paid": "Headspace", "price": 12.99, "category": "Meditation", "free": "Medito", "note": "Nonprofit meditation app. 100% free, no ads, no account needed.", "color": "#7c3aed"},
+  {"paid": "Microsoft 365 Personal", "price": 9.99, "category": "Office apps", "free": "LibreOffice", "note": "Free, open-source office suite. Opens Word, Excel and PowerPoint files.", "color": "#0f766e"}
+ ],
+ "scenes": [
+  {"key": "hook", "say": "Sixty one dollars a month. That's what these four apps cost. Here are the free swaps I'd make, and what you keep in a year.", "pose3d": "surpreso"},
+  {"key": "swap1", "say": "Photoshop, twenty three dollars a month. Photopea is free, right in your browser, and it opens Photoshop files. It has ads. For a desktop app, there's GIMP.", "pose3d": "telemovel"},
+  {"key": "swap2", "say": "Audible, fifteen dollars a month. Libby gives you audiobooks for free with a library card. The catch: popular books can have a waitlist.", "pose3d": "ideia"},
+  {"key": "swap3", "say": "Headspace, thirteen dollars. Medito is a nonprofit meditation app. Completely free, no ads, no account.", "pose3d": "polegar_cima"},
+  {"key": "swap4", "say": "Microsoft three sixty five, ten dollars. LibreOffice is free and open source, and it opens your Word and Excel files.", "pose3d": "explicar"},
+  {"key": "outro", "say": "That's about sixty one dollars a month, over seven hundred and thirty dollars a year. Save this, and follow for more free swaps.", "pose3d": "celebrar", "pause": 0.8}
+ ]}

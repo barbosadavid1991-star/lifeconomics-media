@@ -6,6 +6,7 @@ import { ChatCarousel } from "./ChatCarousel";
 import { PriceThen } from "./PriceThen";
 import { PriceCarousel } from "./PriceCarousel";
 import { SubCarousel } from "./SubCarousel";
+import { Checklist, ChecklistCarousel } from "./Checklist";
 
 const fromProps: CalculateMetadataFunction<SwapListProps> = ({ props }) => ({
   durationInFrames: Math.max(30, props.totalFrames || 30),
@@ -41,5 +42,9 @@ export const RemotionRoot: React.FC = () => (
     {/* Versão imagem do PriceThen com blocos "bars" + "tips" (ex.: subida de preço de subscrição) */}
     <Still id="SubCarousel" component={SubCarousel as any} width={1080} height={1350} defaultProps={{ slide: 0 } as any} />
     <Still id="PriceCarousel" component={PriceCarousel as any} width={1080} height={1350} defaultProps={{ slide: 0 } as any} />
+    {/* Formato "checklist com pontuação" (quantos destes N fazes?). Props de agente/video_prep.py */}
+    <Composition id="Checklist" component={Checklist as any} width={1080} height={1920} fps={30}
+      durationInFrames={30} defaultProps={empty as any} calculateMetadata={fromProps as any} />
+    <Still id="ChecklistCarousel" component={ChecklistCarousel as any} width={1080} height={1350} defaultProps={{ slide: 0, items: [], hookBig: "", passMark: 3, outroBig: "", outroSmall: "" } as any} />
   </>
 );

@@ -1,0 +1,23 @@
+{"id": "2026-12-18-2-money-checklist-2027", "composition": "Checklist", "music_seed": 41,
+ "title": "Do 3 of these 5 in 2027 and you're doing great with money",
+ "pill": "2027 MONEY CHECK", "estilo": "2d", "bitCorners": ["bl"],
+ "hookBig": "Do 3 of these 5 in 2027?", "hookSmall": "Then you're doing great with money.",
+ "passMark": 3,
+ "items": [
+  {"head": "3+ months of expenses saved", "sub": "In a high-yield savings account", "why": "A surprise bill doesn't turn into debt."},
+  {"head": "Credit card paid in full", "sub": "Every month, $0 interest", "why": "Card interest often runs above 20% a year."},
+  {"head": "Full employer 401(k) match", "sub": "Never leave free money on the table", "why": "A match is an instant return on what you put in."},
+  {"head": "Investing 15% for retirement", "sub": "Match included, automatic", "why": "A common rule of thumb to retire on time."},
+  {"head": "You know where every dollar goes", "sub": "A budget you actually check", "why": "You can't cut what you can't see."}
+ ],
+ "outroBig": "What's your score?",
+ "outroSmall": "Comment it below 👇 3 or more = you're crushing it.",
+ "scenes": [
+  {"key": "hook", "say": "If you can do at least three of these five things in 2027, you're doing great with money. Count along. Let's see your score.", "expr": "choque"},
+  {"key": "item1", "say": "One. You have at least three months of expenses saved. So a surprise bill doesn't end up on a credit card.", "gesto": "contar_um"},
+  {"key": "item2", "say": "Two. You pay your credit card in full, every month. Card interest is often above twenty percent a year.", "gesto": "contar_dois"},
+  {"key": "item3", "say": "Three. You get your full employer match on your 401k. That's free money.", "gesto": "saco_dinheiro"},
+  {"key": "item4", "say": "Four. You invest around fifteen percent of your income for retirement, on autopilot.", "gesto": "grafico_subir"},
+  {"key": "item5", "say": "Five. You know where every dollar goes. You can't cut what you can't see.", "gesto": "lupa"},
+  {"key": "outro", "say": "So, what's your score? Comment it below. Three or more, you're crushing it. Save this, and check again next year.", "expr": "festejar", "pause": 0.8}
+ ]}
