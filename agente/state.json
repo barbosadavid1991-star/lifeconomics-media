@@ -625,6 +625,10 @@
     {
       "data": "2026-12-17",
       "nota": "21:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox g3rb) → sem Telegram: mensagens do David por ler. Reel da IA local grátis confirmado no IG (54 views, 45 de alcance, 1 guardado em 5h; melhor alcance até agora); o post do dia já saiu e não há mais nada aprovado em fila → nada a publicar. O David tem de dar o token de novo numa conversa."
+    },
+    {
+      "data": "2026-12-18",
+      "nota": "09:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox e8fm; só .secrets/loja) → sem Telegram: mensagens do David por ler, sem pesquisa nem Top 5 (regra do AGENT.md). Métricas IG atualizadas (IA local: 108 views, 102 alcance). Nada aprovado em fila → nada a publicar. O David tem de dar o token de novo numa conversa."
     }
   ],
   "melhorias": [
@@ -770,21 +774,21 @@
     }
   ],
   "desempenho": {
-    "atualizado": "2026-12-17",
+    "atualizado": "2026-12-18",
     "instagram": [
       {
         "link": "https://www.instagram.com/reel/DhDokTDhVwW/",
         "tipo": "reel",
-        "views": 54,
-        "reach": 45,
+        "views": 108,
+        "reach": 102,
         "saved": 1,
         "shares": 0
       },
       {
         "link": "https://www.instagram.com/reel/DhAwf6FTsNx/",
         "tipo": "reel",
-        "views": 6,
-        "reach": 6,
+        "views": 7,
+        "reach": 7,
         "saved": 0,
         "shares": 0
       },
@@ -880,7 +884,8 @@
     "decisao_2026-12-14": "Sem dados novos (métricas IG iguais; conta parada desde 10/12). Manter prioridade a reels de comparação de preços quando o Telegram voltar. Sem Top 5 (sem token). 12:55: token de volta; Top 5 puxa 🤖 e 📈 (sem posts desde 03/12; últimos 3 foram 💰).",
     "decisao_2026-12-15": "Sem dados novos (métricas IG iguais a 13/12; nada publicado desde 10/12). Manter prioridade a reels. Sem Top 5 (sem token do Telegram).",
     "decisao_2026-12-16": "Sem dados novos (métricas IG iguais a 15/12; nada publicado desde 10/12). Manter prioridade a reels. Sem Top 5 (sem token do Telegram).",
-    "decisao_2026-12-17": "Reel da Fed (📈, PriceThen) com 6 views/6 de alcance em ~20h, abaixo dos outros reels de preços (24–35 de alcance); cedo para concluir. Restantes posts iguais. Hoje sai 🤖 (IA local), pilar sem posts desde 03/12. Sem Top 5 (sem token do Telegram)."
+    "decisao_2026-12-17": "Reel da Fed (📈, PriceThen) com 6 views/6 de alcance em ~20h, abaixo dos outros reels de preços (24–35 de alcance); cedo para concluir. Restantes posts iguais. Hoje sai 🤖 (IA local), pilar sem posts desde 03/12. Sem Top 5 (sem token do Telegram).",
+    "decisao_2026-12-18": "IA local grátis (SwapList, 2D, Bit bl/br) é o melhor reel: 108 views/102 alcance em 17h vs Fed 7 → mais pago→grátis com IA; notícias de juros rendem pouco."
   },
   "top5": [
     {
