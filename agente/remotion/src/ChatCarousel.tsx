@@ -48,8 +48,23 @@ const Bubble: React.FC<{ m: Msg }> = ({ m }) => {
   );
 };
 
-export const ChatCarousel: React.FC<ChatLessonProps & { slide: number }> = (p) => {
-  const of = 5;
+type Card = { title: string; lines: string[]; bit?: string; note?: string };
+export const ChatCarousel: React.FC<ChatLessonProps & { slide: number; cards?: Card[]; swipeText?: string; footNote?: string; bit3d?: string }> = (p) => {
+  const cards = p.cards;
+  const of = cards ? cards.length + 3 : 5;
+  if (cards && p.slide >= 2 && p.slide < 2 + cards.length) {
+    const c = cards[p.slide - 2];
+    return (
+      <Frame n={p.slide + 1} of={of}>
+        <div style={{ position: "absolute", top: 100, left: 70, right: 70, color: "white", fontSize: 68, fontWeight: 900, lineHeight: 1.1 }}>{c.title}</div>
+        <div style={{ position: "absolute", top: 300, left: 70, right: 70, background: "rgba(15,23,42,0.85)", borderRadius: 36, padding: 44, color: "white", fontSize: 42, fontWeight: 700, lineHeight: 1.45, display: "flex", flexDirection: "column", gap: 14 }}>
+          {c.lines.map((l, i) => <div key={i} dangerouslySetInnerHTML={{ __html: l }} />)}
+        </div>
+        {c.note ? <div style={{ position: "absolute", bottom: 90, left: 70, right: 420, color: "#94a3b8", fontSize: 30, fontWeight: 600 }}>{c.note}</div> : null}
+        <Bit name={c.bit ?? "explicar"} h={340} />
+      </Frame>
+    );
+  }
   const msgs = (p.scenes ?? []).flatMap((s) => s.msgs ?? []);
   const { weekly, weeks, matchPerDollar, goal } = p.math ?? { weekly: 0, weeks: 0, matchPerDollar: 0, goal: 0 };
   const g = p.growth ?? { amount: 0, rate: 0, years: 0 };
@@ -62,7 +77,7 @@ export const ChatCarousel: React.FC<ChatLessonProps & { slide: number }> = (p) =
           ))}
         </div>
         <div style={{ position: "absolute", top: 700, left: 80, background: RED, color: "white", fontSize: 100, fontWeight: 900, padding: "14px 46px", borderRadius: 34, rotate: "-6deg" }}>{p.hookTag}</div>
-        <div style={{ position: "absolute", top: 930, left: 80, fontSize: 40, color: "#cbd5e1", fontWeight: 700 }}>Swipe for the deal →</div>
+        <div style={{ position: "absolute", top: 930, left: 80, fontSize: 40, color: "#cbd5e1", fontWeight: 700 }}>{p.swipeText ?? "Swipe for the deal →"}</div>
         <Bit name="choque" h={420} />
       </Frame>
     );
@@ -105,15 +120,15 @@ export const ChatCarousel: React.FC<ChatLessonProps & { slide: number }> = (p) =
       </Frame>
     );
   return (
-    <Frame n={5} of={of}>
+    <Frame n={of} of={of}>
       <div style={{ position: "absolute", top: 160, left: 70, right: 70, color: "white", fontSize: 96, fontWeight: 900, lineHeight: 1.05 }}>{p.outroBig}</div>
       <div style={{ position: "absolute", top: 560, left: 70, right: 380, color: YELLOW, fontSize: 44, fontWeight: 800, lineHeight: 1.25 }}>{p.outroSmall}</div>
       <div style={{ position: "absolute", top: 900, left: 70, display: "flex", flexDirection: "column", gap: 20 }}>
-        {["Save this for your family", "Follow @lifeconomicshq"].map((t) => (
+        {[cards ? "Save this prompt" : "Save this for your family", "Follow @lifeconomicshq"].map((t) => (
           <div key={t} style={{ fontSize: 38, fontWeight: 800, color: NAVY, background: YELLOW, padding: "16px 28px", borderRadius: 20 }}>{t}</div>
         ))}
       </div>
-      <div style={{ position: "absolute", bottom: 26, right: 40, fontSize: 24, color: "#94a3b8" }}>Skit · Not financial advice</div>
+      <div style={{ position: "absolute", bottom: 26, right: 40, fontSize: 24, color: "#94a3b8" }}>{p.footNote ?? "Skit · Not financial advice"}</div>
       <Bit name="polegar_cima" h={400} />
     </Frame>
   );

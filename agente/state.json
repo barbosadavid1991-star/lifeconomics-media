@@ -197,6 +197,49 @@
    ],
    "estilo": "2d",
    "caption": "Do 3 of these 5 in 2027? Then you're doing great with money ✅\n\n1. 3+ months of expenses saved\n2. Credit card paid in full every month\n3. Full employer 401(k) match\n4. Investing ~15% for retirement\n5. You know where every dollar goes\n\nWhat's your score? Comment it below 👇\n\nEducation, not financial advice.\n\n#personalfinance #moneytips #financialfreedom #budgeting #emergencyfund #investing #2027goals"
+  },
+  {
+   "id": "2026-12-19-1",
+   "data": "2026-12-19",
+   "n": 1,
+   "top5_n": 1,
+   "pasta": "posts/2026-12-19-1-ai-money-map-2027",
+   "tipo": "video+carrossel",
+   "titulo": "Plan your 2027 money with 1 AI prompt",
+   "pilar": "ia",
+   "inspiracao": "reel dini_inabottle DhBEhTHhtTX (16,6k views)",
+   "estado": "criada 19/12 12:56; reel sai 19/12 21:41 (IG+FB), carrossel 21/12",
+   "aprovada_por": "recomendada; sem resposta até 12:41; autorização permanente do David (18/12) para publicar as 2 recomendadas",
+   "formatos": [
+    "reel",
+    "carrossel"
+   ],
+   "estilo": "3d",
+   "composicao": "ChatLesson (contact AI assistant, cards no carrossel)",
+   "caption": "Plan your 2027 money with 1 AI prompt 👇\n\nCopy this into the free version of ChatGPT, Gemini or Claude:\n\n\"Act as my money coach. My take-home pay is $4,000 a month. Build my 2027 money map: a monthly budget, an emergency fund goal, a debt payoff order and one savings goal. Ask me questions first if anything is missing.\"\n\n(Swap $4,000 for your own number.)\n\nExample it gives you:\n• Needs $2,000 · Wants $1,200 · Savings & debt $800 (50/30/20)\n• Emergency fund: 3 months of needs = $6,000 → $500/mo = 12 months\n• The other $300 → highest-APR debt first\n\n⚠️ Never paste passwords, logins or account numbers into any AI.\n\nSave this prompt 💾 Education, not financial advice.\n\n#ai #chatgpt #budgeting #personalfinance #moneytips #2027goals #aitools"
+  },
+  {
+   "id": "2026-12-19-2",
+   "data": "2026-12-19",
+   "n": 2,
+   "top5_n": 2,
+   "pasta": "posts/2026-12-19-2-two-friends-compound",
+   "tipo": "video+carrossel",
+   "titulo": "Alex put in $36,000. Sam put in $108,000. Who has more at 65?",
+   "pilar": "investir",
+   "inspiracao": "reel humphreytalks DgilETdSA-c (49k views)",
+   "estado": "criada 19/12 13:00; reel sai 20/12 16:41 (IG+FB), carrossel 22/12",
+   "aprovada_por": "recomendada; sem resposta até 12:41; autorização permanente do David (18/12)",
+   "formatos": [
+    "reel",
+    "carrossel"
+   ],
+   "estilo": "2d",
+   "composicao": "TwoFriends (nova)",
+   "fontes": [
+    "cálculo próprio: 7%/ano capitalização mensal, $300/mês"
+   ],
+   "caption": "Alex put in $36,000. Sam put in $108,000. Who has more at 65? 👇\n\n• Alex: $300/month from 25 to 35, then stops → ~$421,000 at 65\n• Sam: $300/month from 35 to 65 → ~$366,000 at 65\n\nAlex put in a third of the money and still ends up with more. That's compound interest: time beats amount.\n\nStarted late? That's fine. The next best day is today.\n\nExample: 7% average yearly return, compounded monthly. Returns are not guaranteed. Education, not financial advice.\n\nSend this to a friend who keeps saying \"later\" 📩\n\n#compoundinterest #investing #personalfinance #moneytips #financialfreedom #retirement"
   }
  ],
  "publicacoes": [
@@ -809,6 +852,22 @@
     "bl"
    ],
    "nota": "Checklist, só canto esquerdo"
+  },
+  {
+   "post": "2026-12-19-1",
+   "cantos": [
+    "bl",
+    "br"
+   ],
+   "nota": "ChatLesson com IA, Bit 3D"
+  },
+  {
+   "post": "2026-12-19-2",
+   "cantos": [
+    "br",
+    "bl"
+   ],
+   "nota": "TwoFriends corrida de 2 linhas"
   }
  ],
  "pendente": [
@@ -832,6 +891,24 @@
   {
    "tarefa": "publicar carrossel 2026-12-18-2 no IG (slide_1..7.jpg)",
    "quando": "2026-12-20 16:41"
+  },
+  {
+   "tarefa": "publicar reel 2026-12-19-1 (IG+FB)",
+   "quando": "2026-12-19 21:41",
+   "nota": "salvo «1 não»/«muda 1»; ler Telegram antes"
+  },
+  {
+   "tarefa": "publicar reel 2026-12-19-2 (IG+FB)",
+   "quando": "2026-12-20 16:41",
+   "nota": "salvo «2 não»"
+  },
+  {
+   "tarefa": "publicar carrossel 2026-12-19-1 no IG (slide_1..6.jpg)",
+   "quando": "2026-12-21 16:41"
+  },
+  {
+   "tarefa": "publicar carrossel 2026-12-19-2 no IG (slide_1..5.jpg)",
+   "quando": "2026-12-22 16:41"
   }
  ],
  "temas_publicados": [
@@ -1134,6 +1211,14 @@
   },
   {
    "post": "2026-12-18-2",
+   "estilo": "2d"
+  },
+  {
+   "post": "2026-12-19-1",
+   "estilo": "3d"
+  },
+  {
+   "post": "2026-12-19-2",
    "estilo": "2d"
   }
  ]

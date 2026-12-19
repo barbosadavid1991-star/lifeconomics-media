@@ -108,7 +108,7 @@ const Phone: React.FC<{ p: ChatLessonProps; idx: number; dur: number }> = ({ p, 
   const old: Msg[] = p.scenes.slice(0, idx).flatMap((s) => s.msgs ?? []);
   const cur = p.scenes[idx].msgs ?? [];
   const step = Math.max(12, Math.floor((dur * 0.75) / Math.max(1, cur.length)));
-  const shown = [...old.map((m) => ({ m, t: 1 })), ...cur.map((m, i) => ({ m, t: spring({ frame: frame - 4 - i * step, fps, config: { damping: 14 } }) }))].slice(-6);
+  const shown = [...old.map((m) => ({ m, t: 1 })), ...cur.map((m, i) => ({ m, t: spring({ frame: frame - 4 - i * step, fps, config: { damping: 14 } }) }))].slice(-((p as any).maxMsgs ?? 6));
   const typing = cur.length && frame < 4 + (cur.length - 1) * step;
   return (
     <div
@@ -132,7 +132,7 @@ const Phone: React.FC<{ p: ChatLessonProps; idx: number; dur: number }> = ({ p, 
         </div>
         <div style={{ fontSize: 40, fontWeight: 800, color: "#0f172a" }}>{p.contact}</div>
       </div>
-      <div style={{ flex: 1, padding: "30px 30px", display: "flex", flexDirection: "column", justifyContent: "flex-end", gap: 20 }}>
+      <div style={{ flex: 1, minHeight: 0, overflow: "hidden", padding: "30px 30px", display: "flex", flexDirection: "column", justifyContent: "flex-end", gap: 20 }}>
         {shown.map((x, i) => (
           <Bubble key={i} m={x.m} t={x.t} />
         ))}
@@ -235,7 +235,7 @@ const Outro: React.FC<{ p: ChatLessonProps }> = ({ p }) => {
           </div>
         ))}
       </div>
-      <div style={{ marginTop: 40, fontSize: 28, color: "#94a3b8" }}>Skit · Not financial advice</div>
+      <div style={{ marginTop: 40, fontSize: 28, color: "#94a3b8" }}>{(p as any).footNote ?? "Skit · Not financial advice"}</div>
     </AbsoluteFill>
   );
 };

@@ -1,0 +1,131 @@
+{
+ "id": "2026-12-19-1-ai-money-map-2027",
+ "composition": "ChatLesson",
+ "music_seed": 52,
+ "title": "Plan your 2027 money with 1 AI prompt",
+ "hookTag": "FREE AI",
+ "pill": "AI MONEY PROMPT",
+ "contact": "AI assistant",
+ "estilo": "3d",
+ "bitCorners": [
+  "bl",
+  "br"
+ ],
+ "math": {
+  "weekly": 0,
+  "weeks": 0,
+  "matchPerDollar": 0,
+  "goal": 1
+ },
+ "growth": {
+  "amount": 0,
+  "rate": 0,
+  "years": 0
+ },
+ "outroBig": "One prompt. Your whole 2027 plan.",
+ "outroSmall": "Never paste passwords or account numbers into any AI.",
+ "swipeText": "Swipe for the prompt →",
+ "footNote": "Example numbers · Education, not financial advice",
+ "cards": [
+  {
+   "title": "The prompt (copy it)",
+   "lines": [
+    "Act as my money coach. My take-home pay is $4,000 a month. Build my 2027 money map: a monthly budget, an emergency fund goal, a debt payoff order and one savings goal. Ask me questions first if anything is missing."
+   ],
+   "bit": "portatil",
+   "note": "Works in the free versions of ChatGPT, Gemini or Claude."
+  },
+  {
+   "title": "Example: $4,000 a month",
+   "lines": [
+    "Needs: <b style='color:#22c55e'>$2,000</b> (50%)",
+    "Wants: <b style='color:#facc15'>$1,200</b> (30%)",
+    "Savings & debt: <b style='color:#60a5fa'>$800</b> (20%)",
+    "Emergency fund: 3 months of needs = <b>$6,000</b>",
+    "$500/month → there in <b style='color:#22c55e'>12 months</b>",
+    "Other $300 → highest-APR debt first"
+   ],
+   "bit": "explicar"
+  },
+  {
+   "title": "Then keep asking",
+   "lines": [
+    "“What should I cut first?”",
+    "“Here are last month's spending categories. Rank my 3 biggest wants.”",
+    "“Make it a weekly check-in list.”"
+   ],
+   "bit": "ideia",
+   "note": "Use your real numbers, never logins or account numbers."
+  }
+ ],
+ "scenes": [
+  {
+   "key": "hook",
+   "say": "Your whole 2027 money plan takes one AI prompt. Free ChatGPT, Gemini or Claude all work. Here's the one I'd copy.",
+   "pose3d": "surpreso"
+  },
+  {
+   "key": "chat1",
+   "say": "Type this. Act as my money coach. My take home pay is four thousand dollars a month. Build my 2027 money map: a budget, an emergency fund goal, a debt plan and one savings goal. And ask me questions first.",
+   "pose3d": "telemovel",
+   "msgs": [
+    {
+     "from": "me",
+     "text": "Act as my money coach. My take-home pay is $4,000/month."
+    },
+    {
+     "from": "me",
+     "text": "Build my 2027 money map: budget, emergency fund goal, debt payoff order, 1 savings goal. Ask me questions first."
+    }
+   ]
+  },
+  {
+   "key": "chat2",
+   "say": "It starts with a simple fifty thirty twenty split. Two thousand for needs, twelve hundred for wants, and eight hundred for savings and debt.",
+   "pose3d": "explicar",
+   "msgs": [
+    {
+     "from": "them",
+     "text": "Start with 50/30/20: Needs $2,000 · Wants $1,200 · Savings & debt $800"
+    }
+   ]
+  },
+  {
+   "key": "chat3",
+   "say": "Then the emergency fund. Three months of needs is six thousand dollars. Five hundred a month gets you there in twelve months. The other three hundred goes to your highest interest debt first.",
+   "pose3d": "grafico_subir",
+   "msgs": [
+    {
+     "from": "them",
+     "text": "Emergency fund: 3 months of needs = $6,000. $500/month → done in 12 months."
+    },
+    {
+     "from": "them",
+     "text": "The other $300 → your highest-APR debt first."
+    }
+   ]
+  },
+  {
+   "key": "chat4",
+   "say": "Then keep asking. What should I cut first? Give it last month's spending categories and it ranks your biggest wants.",
+   "pose3d": "a_pensar",
+   "msgs": [
+    {
+     "from": "me",
+     "text": "What should I cut first?"
+    },
+    {
+     "from": "them",
+     "text": "Paste last month's spending categories and I'll rank your 3 biggest wants."
+    }
+   ]
+  },
+  {
+   "key": "outro",
+   "say": "One prompt, your whole 2027 plan. Just never paste passwords or account numbers into any AI. The full prompt is in the caption. Save it, and follow for more.",
+   "pose3d": "polegar_cima",
+   "pause": 0.8
+  }
+ ],
+ "maxMsgs": 3
+}

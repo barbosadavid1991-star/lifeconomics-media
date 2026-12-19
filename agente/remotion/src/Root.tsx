@@ -7,6 +7,7 @@ import { PriceThen } from "./PriceThen";
 import { PriceCarousel } from "./PriceCarousel";
 import { SubCarousel } from "./SubCarousel";
 import { Checklist, ChecklistCarousel } from "./Checklist";
+import { TwoFriends, TwoFriendsCarousel } from "./TwoFriends";
 
 const fromProps: CalculateMetadataFunction<SwapListProps> = ({ props }) => ({
   durationInFrames: Math.max(30, props.totalFrames || 30),
@@ -46,5 +47,9 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Checklist" component={Checklist as any} width={1080} height={1920} fps={30}
       durationInFrames={30} defaultProps={empty as any} calculateMetadata={fromProps as any} />
     <Still id="ChecklistCarousel" component={ChecklistCarousel as any} width={1080} height={1350} defaultProps={{ slide: 0, items: [], hookBig: "", passMark: 3, outroBig: "", outroSmall: "" } as any} />
+    {/* Formato "2 amigos, começos diferentes" (juros compostos, corrida de 2 linhas). Props de agente/video_prep.py */}
+    <Composition id="TwoFriends" component={TwoFriends as any} width={1080} height={1920} fps={30}
+      durationInFrames={30} defaultProps={empty as any} calculateMetadata={fromProps as any} />
+    <Still id="TwoFriendsCarousel" component={TwoFriendsCarousel as any} width={1080} height={1350} defaultProps={{ slide: 0, friends: [], hookBig: "", hookSmall: "", outroBig: "", outroSmall: "", ageFrom: 25, ageTo: 65, rate: 0.07 } as any} />
   </>
 );
