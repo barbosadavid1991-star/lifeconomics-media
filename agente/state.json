@@ -208,7 +208,7 @@
    "titulo": "Plan your 2027 money with 1 AI prompt",
    "pilar": "ia",
    "inspiracao": "reel dini_inabottle DhBEhTHhtTX (16,6k views)",
-   "estado": "criada 19/12 12:56; reel sai 19/12 21:41 (IG+FB), carrossel 21/12",
+   "estado": "reel publicado 19/12 21:44 (IG DhJUgqQx2X2 + FB); carrossel 21/12",
    "aprovada_por": "recomendada; sem resposta até 12:41; autorização permanente do David (18/12) para publicar as 2 recomendadas; David «Siga» no Telegram 19/12 13:28",
    "formatos": [
     "reel",
@@ -499,6 +499,22 @@
    "id": "18113338823624086",
    "link": "https://www.instagram.com/p/DhIyLVTByul/",
    "quando": "2026-12-19T16:45"
+  },
+  {
+   "proposta": "2026-12-19-1",
+   "rede": "instagram reel",
+   "via": "composio",
+   "id": "17936042178425169",
+   "link": "https://www.instagram.com/reel/DhJUgqQx2X2/",
+   "quando": "2026-12-19T21:44"
+  },
+  {
+   "proposta": "2026-12-19-1",
+   "rede": "facebook reel (página Lifeconomics)",
+   "via": "composio",
+   "id": "1129781783376135",
+   "link": "https://www.facebook.com/reel/1129781783376135/",
+   "quando": "2026-12-19T21:45"
   }
  ],
  "metricool_mes": {
@@ -785,6 +801,10 @@
   {
    "data": "2026-12-19",
    "nota": "16:41: token presente (sandbox 6jw3), Telegram OK. David respondeu «Siga» (13:28) às propostas de hoje. Publicados reel checklist 2027 (IG DhIyRO6hKe4 + FB) e carrossel swaps (IG DhIyLVTByul). Aviso enviado (msg 89). 21:41: reel 2026-12-19-1 (IG+FB). Metricool 18/20 → não usado."
+  },
+  {
+   "data": "2026-12-19",
+   "nota": "21:41: token presente (sandbox 6jw3), Telegram OK, sem mensagens novas do David. Reel 2026-12-19-1 (mapa 2027 com IA, Bit 3D) publicado no IG (DhJUgqQx2X2) e FB. Aviso enviado (msg 90). Próximo: 20/12 16:41 reel 2 + carrossel checklist. Metricool 18/20 → não usado."
   }
  ],
  "melhorias": [
@@ -912,11 +932,6 @@
    "quando": "2026-12-20 16:41"
   },
   {
-   "tarefa": "publicar reel 2026-12-19-1 (IG+FB)",
-   "quando": "2026-12-19 21:41",
-   "nota": "salvo «1 não»/«muda 1»; ler Telegram antes"
-  },
-  {
    "tarefa": "publicar reel 2026-12-19-2 (IG+FB)",
    "quando": "2026-12-20 16:41",
    "nota": "salvo «2 não»"
@@ -1002,6 +1017,12 @@
    "pilar": "poupar",
    "formato": "carrossel",
    "proposta": "2026-12-18-1"
+  },
+  {
+   "data": "2026-12-19",
+   "pilar": "ia",
+   "formato": "reel",
+   "proposta": "2026-12-19-1"
   }
  ],
  "desempenho": {
