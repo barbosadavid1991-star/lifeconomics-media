@@ -1,7 +1,7 @@
 {
  "telegram": {
   "chat_id": 1588121253,
-  "last_update_id": 104064374
+  "last_update_id": 104064375
  },
  "pausa": false,
  "propostas": [
@@ -163,7 +163,7 @@
    "titulo": "4 subscriptions I'd swap for free ones",
    "pilar": "poupar",
    "inspiracao": "reel augustoiago.js Dg0WlNuxJiG (32,9k views)",
-   "estado": "publicada: IG reel + FB reel (18/12 16:43); carrossel noutro dia",
+   "estado": "publicada: IG reel + FB reel (18/12), IG carrossel (19/12 16:45)",
    "aprovada_por": "David no Telegram 18/12 15:22: «Opção 1»",
    "formatos": [
     "reel",
@@ -189,8 +189,8 @@
    "titulo": "Do 3 of these 5 in 2027?",
    "pilar": "mentalidade",
    "inspiracao": "reel humphreytalks Dg0mvVeuf_N (124,7k views)",
-   "estado": "criada 12:35; adiada para 19/12 16:41 (David escolheu «Opção 1»; sem resposta ao pedido de «2 sim»; avisado msg 72 que sai amanhã salvo «2 não»)",
-   "aprovada_por": "recomendada; autorização permanente do David (18/12) para publicar as 2 recomendadas se não responder",
+   "estado": "publicada: IG reel + FB reel (19/12 16:44); carrossel 20/12",
+   "aprovada_por": "recomendada; autorização permanente do David (18/12) para publicar as 2 recomendadas se não responder; David «Siga» no Telegram 19/12 13:28",
    "formatos": [
     "reel",
     "carrossel"
@@ -209,7 +209,7 @@
    "pilar": "ia",
    "inspiracao": "reel dini_inabottle DhBEhTHhtTX (16,6k views)",
    "estado": "criada 19/12 12:56; reel sai 19/12 21:41 (IG+FB), carrossel 21/12",
-   "aprovada_por": "recomendada; sem resposta até 12:41; autorização permanente do David (18/12) para publicar as 2 recomendadas",
+   "aprovada_por": "recomendada; sem resposta até 12:41; autorização permanente do David (18/12) para publicar as 2 recomendadas; David «Siga» no Telegram 19/12 13:28",
    "formatos": [
     "reel",
     "carrossel"
@@ -229,7 +229,7 @@
    "pilar": "investir",
    "inspiracao": "reel humphreytalks DgilETdSA-c (49k views)",
    "estado": "criada 19/12 13:00; reel sai 20/12 16:41 (IG+FB), carrossel 22/12",
-   "aprovada_por": "recomendada; sem resposta até 12:41; autorização permanente do David (18/12)",
+   "aprovada_por": "recomendada; sem resposta até 12:41; autorização permanente do David (18/12); David «Siga» no Telegram 19/12 13:28",
    "formatos": [
     "reel",
     "carrossel"
@@ -475,6 +475,30 @@
    "id": "1149934531374252",
    "link": "https://www.facebook.com/reel/1149934531374252/",
    "quando": "2026-12-18T16:44"
+  },
+  {
+   "proposta": "2026-12-18-2",
+   "rede": "instagram reel",
+   "via": "composio",
+   "id": "18120471722161372",
+   "link": "https://www.instagram.com/reel/DhIyRO6hKe4/",
+   "quando": "2026-12-19T16:44"
+  },
+  {
+   "proposta": "2026-12-18-2",
+   "rede": "facebook reel (página Lifeconomics)",
+   "via": "composio",
+   "id": "1512943084099701",
+   "link": "https://www.facebook.com/reel/1512943084099701/",
+   "quando": "2026-12-19T16:44"
+  },
+  {
+   "proposta": "2026-12-18-1",
+   "rede": "instagram carrossel",
+   "via": "composio",
+   "id": "18113338823624086",
+   "link": "https://www.instagram.com/p/DhIyLVTByul/",
+   "quando": "2026-12-19T16:45"
   }
  ],
  "metricool_mes": {
@@ -757,6 +781,10 @@
   {
    "data": "2026-12-19",
    "nota": "12:41: token presente no workbench (sandbox idz2), Telegram OK, sem mensagens novas do David → criadas as 2 recomendadas: 1 (🤖 mapa 2027 com 1 prompt de IA, ChatLesson + Bit 3D, 68 s, carrossel 6) e 2 (📈 2 amigos/juros compostos, nova composição TwoFriends, Bit 2D, 61 s, carrossel 5). Pré-visualizações enviadas (msgs 74–87) + texto X. Calendário: hoje 16:41 reel checklist + carrossel swaps; 21:41 reel 1; 20/12 16:41 reel 2 + carrossel checklist; 21–22/12 carrosséis 1 e 2. Metricool 18/20 → não usado."
+  },
+  {
+   "data": "2026-12-19",
+   "nota": "16:41: token presente (sandbox 6jw3), Telegram OK. David respondeu «Siga» (13:28) às propostas de hoje. Publicados reel checklist 2027 (IG DhIyRO6hKe4 + FB) e carrossel swaps (IG DhIyLVTByul). Aviso enviado (msg 89). 21:41: reel 2026-12-19-1 (IG+FB). Metricool 18/20 → não usado."
   }
  ],
  "melhorias": [
@@ -880,19 +908,6 @@
    "quando": "próxima vez que o David estiver ao PC"
   },
   {
-   "tarefa": "publicar reel 2026-12-18-1 (IG+FB)",
-   "quando": "2026-12-18 16:41"
-  },
-  {
-   "tarefa": "publicar reel 2026-12-18-2 (IG+FB)",
-   "quando": "2026-12-19 16:41",
-   "nota": "só se o David não responder «2 não»; antes ler o Telegram"
-  },
-  {
-   "tarefa": "publicar carrossel 2026-12-18-1 no IG (slide_1..4.jpg)",
-   "quando": "2026-12-19 16:41"
-  },
-  {
    "tarefa": "publicar carrossel 2026-12-18-2 no IG (slide_1..7.jpg)",
    "quando": "2026-12-20 16:41"
   },
@@ -974,6 +989,18 @@
    "data": "2026-12-18",
    "pilar": "poupar",
    "formato": "reel",
+   "proposta": "2026-12-18-1"
+  },
+  {
+   "data": "2026-12-19",
+   "pilar": "mentalidade",
+   "formato": "reel",
+   "proposta": "2026-12-18-2"
+  },
+  {
+   "data": "2026-12-19",
+   "pilar": "poupar",
+   "formato": "carrossel",
    "proposta": "2026-12-18-1"
   }
  ],
