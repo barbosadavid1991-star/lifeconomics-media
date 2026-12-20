@@ -858,6 +858,10 @@
   {
    "data": "2026-12-20",
    "nota": "09:41: token recriado no workbench (sandbox 95yp; faltava), Telegram OK, sem mensagens novas do David. Métricas IG lidas (2D > 3D). Pesquisa feita e Top 5 enviado (msg 91), recomendados 5 (🤖💰 $114/mês em IA → grátis, SwapList 2D) e 1 (📈 primeiros 100k). Hoje 16:41: reel 2026-12-19-2 (IG+FB) + carrossel 2026-12-18-2 (IG). Sem melhoria do pipeline nesta execução (próxima: gravações de ecrã com Playwright). Metricool 18/20 → não usado."
+  },
+  {
+   "data": "2026-12-20",
+   "nota": "12:41: token presente no workbench (sandbox 2yy7), Telegram OK, sem resposta do David ao Top 5 → criadas as 2 recomendadas: 1 (🤖💰 $75/mês em IA → grátis, SwapList 2D, 60 s, carrossel 4) e 2 (📈 primeiros 100k, PriceThen 3D com barras em anos, 59 s, carrossel 5). Renders em paralelo deram frames corrompidos → refeitos um a um e frames isolados corrigidos. Pré-visualizações enviadas (msgs 92–104) + texto X. Calendário: hoje 16:41 reel 2026-12-19-2 + carrossel 2026-12-18-2; 21:41 reel 2026-12-20-1; 21/12 16:41 reel 2026-12-20-2 + carrossel 2026-12-19-1; 22–24/12 carrosséis. Metricool 18/20 → não usado."
   }
  ],
  "melhorias": [
