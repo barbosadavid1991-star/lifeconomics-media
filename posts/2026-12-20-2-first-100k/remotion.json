@@ -1,0 +1,33 @@
+{"id": "2026-12-20-2-first-100k", "composition": "PriceThen", "music_seed": 44,
+ "title": "Why the first $100k is the hardest",
+ "hookTag": "6.7 years → 1.3 years", "pill": "COMPOUND MATH",
+ "bitCorners": ["br", "bl"], "estilo": "3d",
+ "yearThen": 2026, "yearNow": 2027, "items": [],
+ "cpi": {"amount": 1, "factor": 1, "avgRate": 0.0},
+ "source": "Example: $1,000/month, 7% a year, monthly compounding",
+ "bars": [
+  {"title": "Years to add each $100k", "sub": "$1,000 a month at 7% a year", "fmt": "yrs",
+   "rows": [{"label": "1st $100k", "value": 6.7, "color": "#ef4444"},
+            {"label": "2nd $100k", "value": 4.4, "color": "#f59e0b"},
+            {"label": "10th $100k", "value": 1.3, "color": "#22c55e"}],
+   "badge": "Same $1,000. 5x faster."},
+  {"title": "What your money earns each month", "sub": "Growth at 7% vs. what you put in", "suffix": "/mo",
+   "rows": [{"label": "You put in", "value": 1000, "color": "#94a3b8"},
+            {"label": "Growth at $100k", "value": 590, "color": "#f59e0b"},
+            {"label": "Growth at $1M", "value": 5860, "color": "#22c55e"}],
+   "badge": "At $1M it out-earns you ~6x"}
+ ],
+ "tips": {"title": "How to get to $100k faster", "items": [
+   {"head": "Automate it on payday", "sub": "Money you never see is money you don't spend", "save": ""},
+   {"head": "Raise it 1% with every raise", "sub": "You won't feel it, your future self will", "save": ""},
+   {"head": "Kill high-interest debt first", "sub": "A 22% card cancels out a 7% return", "save": ""}
+ ]},
+ "outroBig": "The first $100k is slow.",
+ "outroSmall": "After that, your money starts doing the work. (Education, not advice.)",
+ "scenes": [
+  {"key": "hook", "say": "The first hundred thousand dollars is the hardest. Not a motivational quote. It's math. Here's why.", "pose3d": "surpreso"},
+  {"key": "bars1", "say": "Say you invest a thousand dollars a month, and it grows seven percent a year. The first hundred thousand takes almost seven years. The second, four and a half. By the tenth, it takes about sixteen months. Same thousand dollars every month.", "pose3d": "grafico_subir"},
+  {"key": "bars2", "say": "Why? At a hundred thousand, your money earns about six hundred dollars a month on its own. At a million, close to six thousand. That's six times what you put in.", "pose3d": "explicar"},
+  {"key": "tips", "say": "So how do you get there faster? One: automate it on payday. Two: every time you get a raise, invest one percent more. Three: pay off high interest debt first. A twenty two percent card cancels out a seven percent return.", "pose3d": "apresentar"},
+  {"key": "outro", "say": "The first hundred K is slow. After that, your money starts doing the work. This is education, not advice. Save this, and follow for more.", "pose3d": "polegar_cima", "pause": 0.8}
+ ]}

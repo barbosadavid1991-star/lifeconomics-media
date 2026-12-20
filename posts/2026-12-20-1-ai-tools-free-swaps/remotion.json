@@ -1,0 +1,18 @@
+{"id": "2026-12-20-1-ai-tools-free-swaps", "composition": "SwapList", "music_seed": 41,
+ "title": "Stop paying $75/mo for AI tools",
+ "highlight": "free", "outroLine": "a year, with free tools that do the same job.",
+ "bitCorners": ["bl", "br"], "estilo": "2d",
+ "swaps": [
+  {"paid": "Grammarly Pro", "price": 30, "category": "Writing help", "free": "LanguageTool", "note": "Free plan checks grammar and spelling in your browser. Fewer rewrite suggestions than Pro.", "color": "#0f766e"},
+  {"paid": "Speechify Premium", "price": 29, "category": "Read aloud", "free": "Edge Read Aloud", "note": "Built into Microsoft Edge. Natural voices, reads web pages and PDFs, free.", "color": "#1d4ed8"},
+  {"paid": "Midjourney Basic", "price": 10, "category": "AI images", "free": "Microsoft Designer", "note": "Free with a Microsoft account. Slower once your daily boosts run out.", "color": "#7c3aed"},
+  {"paid": "ElevenLabs Starter", "price": 6, "category": "AI voice", "free": "Kokoro", "note": "Free, open-source voice model. Runs on a normal laptop, no GPU needed.", "color": "#ea580c"}
+ ],
+ "scenes": [
+  {"key": "hook", "say": "Seventy five dollars a month. That's what these four AI tools cost, paid monthly. Here are the free ones I'd use instead.", "expr": "choque"},
+  {"key": "swap1", "say": "Grammarly Pro, thirty dollars a month. LanguageTool has a free plan that checks your grammar and spelling right in the browser. You get fewer rewrite ideas, but the basics are there.", "gesto": "explicar"},
+  {"key": "swap2", "say": "Speechify, twenty nine dollars a month. Microsoft Edge already has Read Aloud built in. Natural voices, web pages and PDFs, for free.", "expr": "ideia"},
+  {"key": "swap3", "say": "Midjourney, ten dollars. Microsoft Designer makes AI images for free with a Microsoft account. It just gets slower after your daily boosts.", "gesto": "portatil"},
+  {"key": "swap4", "say": "ElevenLabs, six dollars. Kokoro is a free, open source voice model that runs on a normal laptop. Fun fact: it's the voice you're hearing right now.", "expr": "riso"},
+  {"key": "outro", "say": "That's seventy five dollars a month, nine hundred dollars a year. Save this, and follow for more free swaps.", "expr": "sorriso", "pause": 0.8}
+ ]}

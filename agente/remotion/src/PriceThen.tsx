@@ -23,7 +23,7 @@ export type PriceThenProps = Omit<SwapListProps, "swaps" | "scenes"> & {
   bars?: BarsBlock[];
   tips?: { title: string; items: { head: string; sub: string; save?: string }[] };
 };
-export type BarsBlock = { title: string; sub?: string; rows: { label: string; value: number; color?: string; note?: string }[]; badge?: string; suffix?: string; fmt?: "usd" | "pct" };
+export type BarsBlock = { title: string; sub?: string; rows: { label: string; value: number; color?: string; note?: string }[]; badge?: string; suffix?: string; fmt?: "usd" | "pct" | "yrs" };
 
 const NAVY = "#0b1b4d";
 const GREEN = "#22c55e";
@@ -305,7 +305,7 @@ const BarsScene: React.FC<{ p: PriceThenProps; b: BarsBlock; dur: number }> = ({
             <div key={i} style={{ opacity: Math.min(1, t * 2) }}>
               <div style={{ display: "flex", justifyContent: "space-between", color: "white", fontSize: 40, fontWeight: 800, marginBottom: 10 }}>
                 <span>{r.label}</span>
-                <span style={{ color: r.color ?? YELLOW, fontWeight: 900, fontSize: 50 }}>{b.fmt === "pct" ? `${(r.value * t).toFixed(2)}%` : usd(r.value * t)}{b.suffix ?? ""}</span>
+                <span style={{ color: r.color ?? YELLOW, fontWeight: 900, fontSize: 50 }}>{b.fmt === "pct" ? `${(r.value * t).toFixed(2)}%` : b.fmt === "yrs" ? `${(r.value * t).toFixed(1)} yrs` : usd(r.value * t)}{b.suffix ?? ""}</span>
               </div>
               <div style={{ height: 64, background: "rgba(255,255,255,0.1)", borderRadius: 20 }}>
                 <div style={{ width: `${(r.value / max) * 100 * t}%`, height: "100%", background: r.color ?? YELLOW, borderRadius: 20 }} />

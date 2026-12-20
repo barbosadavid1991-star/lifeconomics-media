@@ -44,7 +44,7 @@ export const SubCarousel: React.FC<PriceThenProps & { slide: number; slideBits?:
             <span key={i} style={{ color: /\$|\d{4}/.test(w) ? YELLOW : "white" }}>{w} </span>
           ))}
         </div>
-        <div style={{ position: "absolute", top: 560, left: 70, right: 70, display: "flex", flexDirection: "column", gap: 24 }}>
+        {it ? (<div style={{ position: "absolute", top: 560, left: 70, right: 70, display: "flex", flexDirection: "column", gap: 24 }}>
           {[[p.yearThen, it.then], [p.yearNow, it.now]].map(([y, t]) => {
             const ok = (t as number) <= (p.hookLimit ?? p.cpi.amount);
             return (
@@ -54,7 +54,9 @@ export const SubCarousel: React.FC<PriceThenProps & { slide: number; slideBits?:
               </div>
             );
           })}
-        </div>
+        </div>) : p.hookTag ? (
+          <div style={{ position: "absolute", top: 600, left: 70, background: RED, color: "white", fontSize: 70, fontWeight: 900, padding: "14px 40px", borderRadius: 30, rotate: "-4deg" }}>{p.hookTag}</div>
+        ) : null}
         <div style={{ position: "absolute", top: 860, left: 70, right: 420, color: "#cbd5e1", fontSize: 42, fontWeight: 700, lineHeight: 1.25 }}>
           {p.swipe ?? "Swipe to see what it really costs →"}
         </div>
@@ -73,7 +75,7 @@ export const SubCarousel: React.FC<PriceThenProps & { slide: number; slideBits?:
             <div key={i}>
               <div style={{ display: "flex", justifyContent: "space-between", color: "white", fontSize: 38, fontWeight: 800, marginBottom: 8 }}>
                 <span>{r.label}</span>
-                <span style={{ color: r.color ?? YELLOW, fontWeight: 900, fontSize: 46 }}>{usd(r.value)}{b.suffix ?? ""}</span>
+                <span style={{ color: r.color ?? YELLOW, fontWeight: 900, fontSize: 46 }}>{b.fmt === "pct" ? `${r.value.toFixed(2)}%` : b.fmt === "yrs" ? `${r.value.toFixed(1)} yrs` : usd(r.value)}{b.suffix ?? ""}</span>
               </div>
               <div style={{ height: 52, background: "rgba(255,255,255,0.1)", borderRadius: 18 }}>
                 <div style={{ width: `${(r.value / max) * 100}%`, height: "100%", background: r.color ?? YELLOW, borderRadius: 18 }} />
