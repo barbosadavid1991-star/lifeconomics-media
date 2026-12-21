@@ -910,6 +910,10 @@
   {
    "data": "2026-12-20",
    "nota": "21:41: token presente no workbench (sandbox 2yy7), Telegram OK, sem mensagens novas do David. Reel 2026-12-20-1 ($75/mês em IA → grátis, SwapList 2D) publicado no IG (DhL5WDoA2po) e FB (2421081238429042). Aviso enviado (msg 106). Próximo: 21/12 16:41 reel 2026-12-20-2 + carrossel 2026-12-19-1. Metricool 18/20 → não usado."
+  },
+  {
+   "data": "2026-12-21",
+   "nota": "09:41: token recriado no workbench (sandbox s0j0; faltava nos 2 caminhos), Telegram OK, sem mensagens novas do David. Métricas IG lidas. Pesquisa feita e Top 5 enviado (msg 107), recomendados 1 (💰) e 4 (🧠). Melhoria: gravações reais de ecrã. Hoje 16:41: reel 2026-12-20-2 (IG+FB) + carrossel 2026-12-19-1 (IG). Metricool 18/20 → não usado. Nota: o workbench devolve 403 (firewall) a células com comandos de shell (curl/subprocess) → usar só Python com requests."
   }
  ],
  "melhorias": [
@@ -948,6 +952,10 @@
   {
    "data": "2026-12-20",
    "feito": "PriceThen/SubCarousel: barras com fmt 'yrs' (anos) e capa do SubCarousel sem itens (usa hookTag). Detetor de frames corrompidos (renders em paralelo geram ~100 frames partidos): renderizar SEMPRE um vídeo de cada vez e verificar; frames isolados corrigidos com ffmpeg freezeframes."
+  },
+  {
+   "data": "2026-12-21",
+   "feito": "Gravações reais de ecrã (melhoria 2): agente/gravar_ecra.py grava um site público em mp4 1080x1920 (scroll, destaque, zoom) a partir de um spec.json. Teste: posts/teste-gravacao-ecra (6 s, 30 s a gravar). Enviado ao David; falta aprovação dele e integrar como cena nas composições Remotion."
   }
  ],
  "testes_canto": [
@@ -1286,7 +1294,8 @@
   "decisao_2026-12-17": "Reel da Fed (📈, PriceThen) com 6 views/6 de alcance em ~20h, abaixo dos outros reels de preços (24–35 de alcance); cedo para concluir. Restantes posts iguais. Hoje sai 🤖 (IA local), pilar sem posts desde 03/12. Sem Top 5 (sem token do Telegram).",
   "decisao_2026-12-18": "IA local grátis (SwapList, 2D, Bit bl/br) é o melhor reel: 108 views/102 alcance em 17h vs Fed 7 → mais pago→grátis com IA; notícias de juros rendem pouco. 12:41: Telegram de volta (token recriado). Top 5 enviado; feitos 💰 swaps de apps do dia a dia (SwapList, Bit 3D para comparar com o 2D) e 🧠 checklist 2027 (formato novo, puxa comentários).",
   "decisao_2026-12-19": "Swaps 3D (18/12): 10 views/8 alcance em 17h vs IA local 2D 108/102 → 1.º dado a favor do 2D (ou do tema IA); próximo reel em 2D para confirmar. Top 5 puxa 🤖 e 📈 (atrasados); 🧠 sai hoje.",
-  "decisao_2026-12-20": "2D continua à frente: checklist 2D 23 views/22 alcance em 17h vs mapa IA 3D 13/12 e swaps 3D 15/13; IA local 2D (108) segue o melhor → próximos reels em 2D e formato pago→grátis com IA. Carrosséis rendem quase nada (1–7 views) → prioridade a reels. Top 5 recomenda 5 (💰/🤖 swaps de IA) e 1 (📈 primeiros 100k)."
+  "decisao_2026-12-20": "2D continua à frente: checklist 2D 23 views/22 alcance em 17h vs mapa IA 3D 13/12 e swaps 3D 15/13; IA local 2D (108) segue o melhor → próximos reels em 2D e formato pago→grátis com IA. Carrosséis rendem quase nada (1–7 views) → prioridade a reels. Top 5 recomenda 5 (💰/🤖 swaps de IA) e 1 (📈 primeiros 100k).",
+  "decisao_2026-12-21": "2D vs 3D ainda sem conclusão: mapa IA 3D subiu para 33 views/32 alcance e checklist 2D para 29/28 (parecidos); a vantagem do 2D vinha só do reel IA local (108/102), que pode ser do tema. Swaps IA 2D 16/15 em 12h, Alex vs Sam 2D 17/17 em 17h. Carrosséis quase a zero (0-7 views) → reels primeiro. Equilíbrio: 7 dias com 3 reels 🤖 e só 1 💰 e 1 🧠 → recomendados 1 (💰 desafio de poupança) e 4 (🧠 rendimento por idade)."
  },
  "top5": [
   {
@@ -1438,14 +1447,64 @@
    "numeros": "3,3k views, 34 gostos",
    "porque": "$114/mês em IA → alternativas grátis",
    "como_melhorar": "SwapList 2D, só planos grátis oficiais"
+  },
+  {
+   "data": "2026-12-21",
+   "n": 1,
+   "pilar": "💰 poupar",
+   "link": "https://www.tiktok.com/@money_mindset_you/video/7719892085553466645",
+   "conta": "@money_mindset_you",
+   "numeros": "531,6k views, 9,6k gostos, 6,4k partilhas, 8,9k guardados (7 s)",
+   "porque": "desafio de poupança para guardar e enviar ao parceiro",
+   "como_melhorar": "$20/semana = $1.040 até ao Natal de 2027, contador animado"
+  },
+  {
+   "data": "2026-12-21",
+   "n": 2,
+   "pilar": "💰 poupar",
+   "link": "https://www.instagram.com/reel/DhEIa1dhgPN/",
+   "conta": "@marktilbury",
+   "numeros": "240,4k views, 5,6k gostos, 74 coment.",
+   "porque": "custo vs preço de um produto conhecido",
+   "como_melhorar": "4 coisas do dia a dia com fontes + poupança a fazer em casa"
+  },
+  {
+   "data": "2026-12-21",
+   "n": 3,
+   "pilar": "🤖 IA",
+   "link": "https://www.tiktok.com/@olegxyz/video/7719948679527812373",
+   "conta": "@olegxyz",
+   "numeros": "36k views, 1,6k gostos, 2,2k guardados (46 s)",
+   "porque": "cancela as subscrições + lista grátis",
+   "como_melhorar": "menos ferramentas, limites reais, poupança/ano"
+  },
+  {
+   "data": "2026-12-21",
+   "n": 4,
+   "pilar": "🧠 mentalidade",
+   "link": "https://www.instagram.com/reel/Dg8U17FNs6y/",
+   "conta": "@humphreytalks",
+   "numeros": "130,3k views, 1,4k gostos, 90 coment.",
+   "porque": "rendimento por idade: comparação",
+   "como_melhorar": "dados oficiais dos EUA em barras + passo seguinte"
+  },
+  {
+   "data": "2026-12-21",
+   "n": 5,
+   "pilar": "🧠 mentalidade",
+   "link": "https://www.tiktok.com/@carrr_uhhh/video/7721020586264235295",
+   "conta": "@carrr_uhhh",
+   "numeros": "47,2k views, 3,3k gostos, 461 guardados (102 s)",
+   "porque": "regras simples de low buy 2027",
+   "como_melhorar": "5 regras em 60 s, cada uma com um número"
   }
  ],
  "top5_enviado": {
-  "data": "2026-12-20",
-  "telegram_msg_id": 91,
+  "data": "2026-12-21",
+  "telegram_msg_id": 107,
   "recomendados": [
-   5,
-   1
+   1,
+   4
   ],
   "prazo": "12:41"
  },
