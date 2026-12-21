@@ -208,7 +208,7 @@
    "titulo": "Plan your 2027 money with 1 AI prompt",
    "pilar": "ia",
    "inspiracao": "reel dini_inabottle DhBEhTHhtTX (16,6k views)",
-   "estado": "reel publicado 19/12 21:44 (IG DhJUgqQx2X2 + FB); carrossel 21/12",
+   "estado": "publicada: reel 19/12 21:44 (IG+FB) e carrossel 21/12 16:44 (IG DhN741FBbx_)",
    "aprovada_por": "recomendada; sem resposta até 12:41; autorização permanente do David (18/12) para publicar as 2 recomendadas; David «Siga» no Telegram 19/12 13:28",
    "formatos": [
     "reel",
@@ -277,7 +277,7 @@
    "titulo": "Why the first $100k is the hardest",
    "pilar": "investir",
    "inspiracao": "reel themarkethustle Dg6e_9YRk9S (96,3k views)",
-   "estado": "criada 20/12 13:20; reel sai 21/12 16:41 (IG+FB), carrossel 24/12",
+   "estado": "reel publicado 21/12 16:44 (IG DhN7ycoNJTn + FB); carrossel 24/12",
    "aprovada_por": "recomendada; sem resposta do David até 12:41 (msg 91); autorização permanente do David (18/12) para publicar as 2 recomendadas",
    "formatos": [
     "reel",
@@ -628,6 +628,30 @@
    "id": "2421081238429042",
    "link": "https://www.facebook.com/reel/2421081238429042/",
    "quando": "2026-12-20T21:45"
+  },
+  {
+   "proposta": "2026-12-20-2",
+   "rede": "instagram reel",
+   "via": "composio",
+   "id": "17906986014379005",
+   "link": "https://www.instagram.com/reel/DhN7ycoNJTn/",
+   "quando": "2026-12-21T16:44"
+  },
+  {
+   "proposta": "2026-12-20-2",
+   "rede": "facebook reel (página Lifeconomics)",
+   "via": "composio",
+   "id": "994608733489714",
+   "link": "https://www.facebook.com/reel/994608733489714/",
+   "quando": "2026-12-21T16:44"
+  },
+  {
+   "proposta": "2026-12-19-1",
+   "rede": "instagram carrossel",
+   "via": "composio",
+   "id": "18107962958361287",
+   "link": "https://www.instagram.com/p/DhN741FBbx_/",
+   "quando": "2026-12-21T16:44"
   }
  ],
  "metricool_mes": {
@@ -942,6 +966,10 @@
   {
    "data": "2026-12-21",
    "nota": "12:41: token presente (sandbox s0j0), Telegram OK. David respondeu «Opção 1» → criada só a 1 (💰 desafio 52 semanas, 67 s, 2D, carrossel 6); a 4 não foi feita. Frames 117 e 870 corrompidos no render → corrigidos com freezeframes. Pré-visualizações enviadas (msgs 110–118) + texto X. ATENÇÃO: «1 …» refere-se a 2026-12-21-1; «100k não» cancela o reel 2026-12-20-2. Calendário: hoje 16:41 reel 2026-12-20-2 + carrossel 2026-12-19-1; 22/12 reel 2026-12-21-1 + carrossel 2026-12-19-2; 23–25/12 carrosséis. NRF não publicou valor por pessoa em 2026 (não usar). Metricool 18/20 → não usado."
+  },
+  {
+   "data": "2026-12-21",
+   "nota": "16:41: token presente (sandbox s0j0), Telegram OK, sem mensagens novas do David. Publicados reel 2026-12-20-2 (primeiros 100k, IG DhN7ycoNJTn + FB 994608733489714) e carrossel 2026-12-19-1 (mapa 2027 com IA, IG DhN741FBbx_). Sem comentários por responder no IG. Aviso enviado no Telegram. Nada para as 21:41 além de ler mensagens. Próximo: 22/12 16:41 reel 2026-12-21-1 + carrossel 2026-12-19-2. Metricool 18/20 → não usado."
   }
  ],
  "melhorias": [
@@ -1101,17 +1129,8 @@
    "quando": "próxima vez que o David estiver ao PC"
   },
   {
-   "tarefa": "publicar carrossel 2026-12-19-1 no IG (slide_1..6.jpg)",
-   "quando": "2026-12-21 16:41"
-  },
-  {
    "tarefa": "publicar carrossel 2026-12-19-2 no IG (slide_1..5.jpg)",
    "quando": "2026-12-22 16:41"
-  },
-  {
-   "tarefa": "publicar reel 2026-12-20-2 (IG+FB)",
-   "quando": "2026-12-21 16:41",
-   "nota": "salvo «100k não» (ou «2 não»); com carrossel 2026-12-19-1"
   },
   {
    "tarefa": "publicar reel 2026-12-21-1 (IG+FB)",
@@ -1227,6 +1246,18 @@
    "pilar": "ia/poupar",
    "formato": "reel",
    "proposta": "2026-12-20-1"
+  },
+  {
+   "data": "2026-12-21",
+   "pilar": "investir",
+   "formato": "reel",
+   "proposta": "2026-12-20-2"
+  },
+  {
+   "data": "2026-12-21",
+   "pilar": "ia",
+   "formato": "carrossel",
+   "proposta": "2026-12-19-1"
   }
  ],
  "desempenho": {
