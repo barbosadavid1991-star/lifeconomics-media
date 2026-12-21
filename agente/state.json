@@ -938,6 +938,10 @@
   {
    "data": "2026-12-21",
    "nota": "09:41: token recriado no workbench (sandbox s0j0; faltava nos 2 caminhos), Telegram OK, sem mensagens novas do David. Métricas IG lidas. Pesquisa feita e Top 5 enviado (msg 107), recomendados 1 (💰) e 4 (🧠). Melhoria: gravações reais de ecrã. Hoje 16:41: reel 2026-12-20-2 (IG+FB) + carrossel 2026-12-19-1 (IG). Metricool 18/20 → não usado. Nota: o workbench devolve 403 (firewall) a células com comandos de shell (curl/subprocess) → usar só Python com requests."
+  },
+  {
+   "data": "2026-12-21",
+   "nota": "12:41: token presente (sandbox s0j0), Telegram OK. David respondeu «Opção 1» → criada só a 1 (💰 desafio 52 semanas, 67 s, 2D, carrossel 6); a 4 não foi feita. Frames 117 e 870 corrompidos no render → corrigidos com freezeframes. Pré-visualizações enviadas (msgs 110–118) + texto X. ATENÇÃO: «1 …» refere-se a 2026-12-21-1; «100k não» cancela o reel 2026-12-20-2. Calendário: hoje 16:41 reel 2026-12-20-2 + carrossel 2026-12-19-1; 22/12 reel 2026-12-21-1 + carrossel 2026-12-19-2; 23–25/12 carrosséis. NRF não publicou valor por pessoa em 2026 (não usar). Metricool 18/20 → não usado."
   }
  ],
  "melhorias": [
@@ -1107,7 +1111,7 @@
   {
    "tarefa": "publicar reel 2026-12-20-2 (IG+FB)",
    "quando": "2026-12-21 16:41",
-   "nota": "salvo «2 não»; com carrossel 2026-12-19-1"
+   "nota": "salvo «100k não» (ou «2 não»); com carrossel 2026-12-19-1"
   },
   {
    "tarefa": "publicar reel 2026-12-21-1 (IG+FB)",
