@@ -2,6 +2,7 @@ import React from "react";
 import { AbsoluteFill, Easing, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Audio } from "@remotion/media";
 import { Background, BitCorner, BitTalker, Captions, TopPill, SwapListProps } from "./SwapList";
+import { TrackerData, TrackerGrid, money } from "./Tracker";
 
 /* Formato "preços ENTÃO vs AGORA" (inflação): item a item com etiqueta de preço a subir, cesto total,
    poder de compra de uma nota de $10 a encolher e a lição. Dados verificados (BLS). Bit narra num canto. */
@@ -21,9 +22,10 @@ export type PriceThenProps = Omit<SwapListProps, "swaps" | "scenes"> & {
   outroSmall: string;
   hookLimit?: number;
   bars?: BarsBlock[];
+  tracker?: TrackerData;
   tips?: { title: string; items: { head: string; sub: string; save?: string }[] };
 };
-export type BarsBlock = { title: string; sub?: string; rows: { label: string; value: number; color?: string; note?: string }[]; badge?: string; suffix?: string; fmt?: "usd" | "pct" | "yrs" };
+export type BarsBlock = { title: string; sub?: string; rows: { label: string; value: number; color?: string; note?: string }[]; badge?: string; suffix?: string; fmt?: "usd" | "usd0" | "pct" | "yrs" };
 
 const NAVY = "#0b1b4d";
 const GREEN = "#22c55e";
@@ -91,8 +93,8 @@ const Hook: React.FC<{ p: PriceThenProps }> = ({ p }) => {
               lineHeight: 1.08,
               fontWeight: 900,
               color: /\$|\d{4}/.test(w) ? YELLOW : "white",
-              opacity: interpolate(frame, [i * 3, i * 3 + 8], [0, 1], clamp),
-              translate: `0px ${interpolate(frame, [i * 3, i * 3 + 10], [40, 0], { ...clamp, easing: ease })}px`,
+              opacity: p.tracker ? 1 : interpolate(frame, [i * 3, i * 3 + 8], [0, 1], clamp),
+              translate: p.tracker ? "0px 0px" : `0px ${interpolate(frame, [i * 3, i * 3 + 10], [40, 0], { ...clamp, easing: ease })}px`,
             }}
           >
             {w}
@@ -112,6 +114,11 @@ const Hook: React.FC<{ p: PriceThenProps }> = ({ p }) => {
         {row(`${p.yearNow}`, nowTotal, nowTotal <= (p.hookLimit ?? p.cpi.amount), 70)}
       </div>
       </>)}
+      {p.tracker && (
+        <div style={{ position: "absolute", top: 580, width: "100%", display: "flex", justifyContent: "center" }}>
+          <TrackerGrid t={p.tracker} filled={interpolate(frame, [6, 70], [0, 52], clamp)} width={940} box={64} numbers={false} labels={false} />
+        </div>
+      )}
       {p.hookTag && (
         <div style={{ position: "absolute", top: 1010, width: "100%", display: "flex", justifyContent: "center" }}>
           <div style={{ background: RED, color: "white", fontSize: 64, fontWeight: 900, padding: "12px 40px", borderRadius: 30, rotate: `${-4 + Math.sin(frame / 8) * 2}deg`, scale: String(tag) }}>
@@ -305,7 +312,7 @@ const BarsScene: React.FC<{ p: PriceThenProps; b: BarsBlock; dur: number }> = ({
             <div key={i} style={{ opacity: Math.min(1, t * 2) }}>
               <div style={{ display: "flex", justifyContent: "space-between", color: "white", fontSize: 40, fontWeight: 800, marginBottom: 10 }}>
                 <span>{r.label}</span>
-                <span style={{ color: r.color ?? YELLOW, fontWeight: 900, fontSize: 50 }}>{b.fmt === "pct" ? `${(r.value * t).toFixed(2)}%` : b.fmt === "yrs" ? `${(r.value * t).toFixed(1)} yrs` : usd(r.value * t)}{b.suffix ?? ""}</span>
+                <span style={{ color: r.color ?? YELLOW, fontWeight: 900, fontSize: 50 }}>{b.fmt === "pct" ? `${(r.value * t).toFixed(2)}%` : b.fmt === "yrs" ? `${(r.value * t).toFixed(1)} yrs` : b.fmt === "usd0" ? money(r.value * t) : usd(r.value * t)}{b.suffix ?? ""}</span>
               </div>
               <div style={{ height: 64, background: "rgba(255,255,255,0.1)", borderRadius: 20 }}>
                 <div style={{ width: `${(r.value / max) * 100 * t}%`, height: "100%", background: r.color ?? YELLOW, borderRadius: 20 }} />
@@ -320,6 +327,25 @@ const BarsScene: React.FC<{ p: PriceThenProps; b: BarsBlock; dur: number }> = ({
           <div style={{ background: YELLOW, color: NAVY, fontSize: 60, fontWeight: 900, padding: "14px 38px", borderRadius: 28, rotate: "-3deg" }}>{b.badge}</div>
         </div>
       )}
+      <Source p={p} />
+    </AbsoluteFill>
+  );
+};
+
+/* ---------- desafio de 52 semanas: grelha a encher + total ---------- */
+const TrackerScene: React.FC<{ p: PriceThenProps; dur: number }> = ({ p, dur }) => {
+  const frame = useCurrentFrame();
+  const t = p.tracker!;
+  const filled = interpolate(frame, (t.keys ?? [0.3, 0.45, 0.61, 0.92]).map((k) => k * dur), [0, 13, 26, 52], clamp);
+  const whole = Math.floor(filled + 0.001);
+  return (
+    <AbsoluteFill>
+      <div style={{ position: "absolute", top: 185, left: 60, right: 60, textAlign: "center", color: "white", fontSize: 60, fontWeight: 900, wordSpacing: 8, lineHeight: 1.1 }}>{t.title}</div>
+      <div style={{ position: "absolute", top: 265, width: "100%", textAlign: "center", color: YELLOW, fontSize: 150, fontWeight: 900, fontVariantNumeric: "tabular-nums" }}>{money(whole * t.weekly)}</div>
+      <div style={{ position: "absolute", top: 450, width: "100%", textAlign: "center", color: "#cbd5e1", fontSize: 38, fontWeight: 800 }}>week {whole} of 52 · {money(t.weekly)} each</div>
+      <div style={{ position: "absolute", top: 540, left: 70 }}>
+        <TrackerGrid t={t} filled={filled} width={940} box={64} />
+      </div>
       <Source p={p} />
     </AbsoluteFill>
   );
@@ -401,6 +427,8 @@ export const PriceThen: React.FC<PriceThenProps> = (p) => {
               <Outro p={p} />
             ) : sc.key.startsWith("bars") && p.bars ? (
               <BarsScene p={p} b={p.bars[barScenes.indexOf(sc)]} dur={sc.dur} />
+            ) : sc.key === "tracker" && p.tracker ? (
+              <TrackerScene p={p} dur={sc.dur} />
             ) : sc.key === "tips" && p.tips ? (
               <TipsScene p={p} dur={sc.dur} />
             ) : (

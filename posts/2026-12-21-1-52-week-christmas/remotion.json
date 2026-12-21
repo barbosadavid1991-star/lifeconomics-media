@@ -1,0 +1,37 @@
+{"id": "2026-12-21-1-52-week-christmas", "composition": "PriceThen", "music_seed": 52,
+ "title": "$20 a week = $1,040 by next Christmas",
+ "hookTag": "The 52-box challenge", "pill": "SAVINGS CHALLENGE 2027",
+ "bitCorners": ["bl", "br"], "estilo": "2d",
+ "yearThen": 2026, "yearNow": 2027, "items": [],
+ "cpi": {"amount": 1, "factor": 1, "avgRate": 0.0},
+ "source": "Jan 1 – Dec 24, 2027 · Card APR: Fed G.19, Q3 2026",
+ "swipe": "Swipe for the tracker →",
+ "slideBits": ["saco_dinheiro", "calendario", "contar_um", "facepalm", "explicar", "polegar_cima"],
+ "tracker": {"weekly": 20, "keys": [0.34, 0.585, 0.78, 0.925], "title": "1 box = 1 Friday = $20", "sub": "Jan 1 → Dec 24, 2027 · 52 Fridays · $1,040",
+   "rows": ["Jan – Mar", "Apr – Jun", "Jul – Sep", "Oct – Dec"]},
+ "bars": [
+  {"title": "Pick your number", "sub": "Same 52 Fridays, before any interest", "fmt": "usd0",
+   "rows": [{"label": "$10 a week", "value": 520, "color": "#38bdf8"},
+            {"label": "$20 a week", "value": 1040, "color": "#22c55e"},
+            {"label": "$50 a week", "value": 2600, "color": "#facc15"}],
+   "badge": "Small and steady wins"},
+  {"title": "Same $1,040 on a credit card", "sub": "22.36% APR, paying $50 a month", "fmt": "usd0",
+   "rows": [{"label": "Save it first", "value": 1040, "color": "#22c55e"},
+            {"label": "Put it on a card", "value": 1328, "color": "#ef4444"}],
+   "badge": "+$288 and 27 months to pay"}
+ ],
+ "tips": {"title": "3 rules that make it stick", "items": [
+   {"head": "Automate it on payday", "sub": "No willpower needed"},
+   {"head": "Keep it in a separate account", "sub": "Out of sight, earning interest"},
+   {"head": "Missed a week? Do two", "sub": "Never quit over one empty box"}
+ ]},
+ "outroBig": "First box: Jan 1.",
+ "outroSmall": "Send this to whoever is doing it with you.",
+ "scenes": [
+  {"key": "hook", "say": "Twenty dollars a week. That's one thousand and forty dollars by next Christmas. And the whole plan fits in fifty two boxes.", "gesto": "saco_dinheiro"},
+  {"key": "tracker", "say": "From New Year's Day to Christmas Eve, twenty twenty seven has fifty two Fridays. Every Friday, move twenty dollars and cross off one box. By the end of March, you have two hundred and sixty. By the end of June, five hundred and twenty. And the last box lands on Christmas Eve.", "expr": "contente"},
+  {"key": "bars1", "say": "Twenty is too much? Ten a week still gets you five hundred and twenty. Can you do fifty? That's twenty six hundred.", "gesto": "contar_um"},
+  {"key": "bars2", "say": "Now put that same thousand and forty on a credit card. At the average rate, paying fifty dollars a month, it takes you twenty seven months, and costs about two hundred and ninety dollars in interest.", "expr": "choque"},
+  {"key": "tips", "say": "Three rules make it stick. One: automate it on payday. Two: keep it in a separate savings account, so you don't touch it. Three: missed a week? Do two the next one. Never quit over one empty box.", "expr": "confiante_leve"},
+  {"key": "outro", "say": "Your first box is January first. Save this, and send it to whoever is doing it with you.", "gesto": "polegar_cima", "pause": 0.9}
+ ]}

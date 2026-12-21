@@ -3,6 +3,7 @@ import { AbsoluteFill, Img, staticFile } from "remotion";
 import { loadFont } from "@remotion/fonts";
 import CAT from "./catalogo_bit.json";
 import type { PriceThenProps } from "./PriceThen";
+import { TrackerGrid, money } from "./Tracker";
 
 loadFont({ family: "Inter", url: staticFile("fonts/Inter.ttf"), weight: "100 900" });
 
@@ -31,9 +32,28 @@ const Frame: React.FC<{ n: number; of: number; src?: string; children: React.Rea
   </AbsoluteFill>
 );
 
-export const SubCarousel: React.FC<PriceThenProps & { slide: number; slideBits?: string[]; swipe?: string }> = (p) => {
-  const bars = p.bars ?? [];
-  const of = bars.length + 3;
+type SubProps = PriceThenProps & { slide: number; slideBits?: string[]; swipe?: string };
+/* Com "tracker", o slide 1 é a grelha de 52 semanas em branco (para guardar e riscar) e o resto avança um. */
+export const SubCarousel: React.FC<SubProps> = (props) => {
+  const extra = props.tracker ? 1 : 0;
+  const bars = props.bars ?? [];
+  const of = bars.length + 3 + extra;
+  const num = props.slide + 1;
+  if (extra && props.slide === 1) {
+    const t = props.tracker!;
+    return (
+      <Frame n={2} of={of}>
+        <div style={{ position: "absolute", top: 100, left: 70, right: 70, fontSize: 64, fontWeight: 900, wordSpacing: 8, color: "white", lineHeight: 1.1 }}>{t.title}</div>
+        {t.sub && <div style={{ position: "absolute", top: 255, left: 70, right: 70, color: YELLOW, fontSize: 38, fontWeight: 800 }}>{t.sub}</div>}
+        <div style={{ position: "absolute", top: 350, left: 70 }}>
+          <TrackerGrid t={t} filled={0} width={940} box={66} />
+        </div>
+        <div style={{ position: "absolute", top: 950, left: 70, right: 420, color: "#cbd5e1", fontSize: 42, fontWeight: 800, lineHeight: 1.25 }}>Screenshot this. Cross off one box every Friday.</div>
+        <Bit name={props.slideBits?.[1] ?? "calendario"} />
+      </Frame>
+    );
+  }
+  const p = { ...props, slide: props.slide > 1 ? props.slide - extra : props.slide };
   const bit = (i: number, d: string) => p.slideBits?.[i] ?? d;
   const it = p.items[0];
   if (p.slide === 0)
@@ -67,7 +87,7 @@ export const SubCarousel: React.FC<PriceThenProps & { slide: number; slideBits?:
     const b = bars[p.slide - 1];
     const max = Math.max(...b.rows.map((r) => r.value));
     return (
-      <Frame n={p.slide + 1} of={of} src={p.source}>
+      <Frame n={num} of={of} src={p.source}>
         <div style={{ position: "absolute", top: 110, left: 70, right: 70, fontSize: 64, fontWeight: 900, color: "white", lineHeight: 1.1 }}>{b.title}</div>
         {b.sub && <div style={{ position: "absolute", top: 300, left: 70, right: 70, color: "#cbd5e1", fontSize: 36, fontWeight: 700 }}>{b.sub}</div>}
         <div style={{ position: "absolute", top: 390, left: 70, right: 70, display: "flex", flexDirection: "column", gap: 30 }}>
@@ -75,7 +95,7 @@ export const SubCarousel: React.FC<PriceThenProps & { slide: number; slideBits?:
             <div key={i}>
               <div style={{ display: "flex", justifyContent: "space-between", color: "white", fontSize: 38, fontWeight: 800, marginBottom: 8 }}>
                 <span>{r.label}</span>
-                <span style={{ color: r.color ?? YELLOW, fontWeight: 900, fontSize: 46 }}>{b.fmt === "pct" ? `${r.value.toFixed(2)}%` : b.fmt === "yrs" ? `${r.value.toFixed(1)} yrs` : usd(r.value)}{b.suffix ?? ""}</span>
+                <span style={{ color: r.color ?? YELLOW, fontWeight: 900, fontSize: 46 }}>{b.fmt === "pct" ? `${r.value.toFixed(2)}%` : b.fmt === "yrs" ? `${r.value.toFixed(1)} yrs` : b.fmt === "usd0" ? money(r.value) : usd(r.value)}{b.suffix ?? ""}</span>
               </div>
               <div style={{ height: 52, background: "rgba(255,255,255,0.1)", borderRadius: 18 }}>
                 <div style={{ width: `${(r.value / max) * 100}%`, height: "100%", background: r.color ?? YELLOW, borderRadius: 18 }} />
@@ -86,13 +106,13 @@ export const SubCarousel: React.FC<PriceThenProps & { slide: number; slideBits?:
         {b.badge && (
           <div style={{ position: "absolute", top: 880, left: 70, background: YELLOW, color: NAVY, fontSize: 54, fontWeight: 900, padding: "14px 34px", borderRadius: 26, rotate: "-3deg" }}>{b.badge}</div>
         )}
-        <Bit name={bit(p.slide, p.slide === 1 ? "desconfiado" : "facepalm")} h={300} />
+        <Bit name={bit(num - 1, p.slide === 1 ? "desconfiado" : "facepalm")} h={300} />
       </Frame>
     );
   }
   if (p.slide === bars.length + 1 && p.tips)
     return (
-      <Frame n={p.slide + 1} of={of} src={p.source}>
+      <Frame n={num} of={of} src={p.source}>
         <div style={{ position: "absolute", top: 100, left: 70, right: 70, fontSize: 70, fontWeight: 900, color: YELLOW }}>{p.tips.title}</div>
         <div style={{ position: "absolute", top: 230, left: 60, right: 60, display: "flex", flexDirection: "column", gap: 24 }}>
           {p.tips.items.map((t, i) => (
@@ -106,7 +126,7 @@ export const SubCarousel: React.FC<PriceThenProps & { slide: number; slideBits?:
             </div>
           ))}
         </div>
-        <Bit name={bit(p.slide, "explicar")} />
+        <Bit name={bit(num - 1, "explicar")} />
       </Frame>
     );
   return (
@@ -118,7 +138,7 @@ export const SubCarousel: React.FC<PriceThenProps & { slide: number; slideBits?:
           <div key={t} style={{ fontSize: 36, fontWeight: 800, color: NAVY, background: YELLOW, padding: "16px 26px", borderRadius: 20 }}>{t}</div>
         ))}
       </div>
-      <div style={{ position: "absolute", top: 970, left: 70, fontSize: 26, color: "#94a3b8" }}>{p.source}. Not financial advice.</div>
+      <div style={{ position: "absolute", top: 970, left: 70, width: 580, fontSize: 26, color: "#94a3b8" }}>{p.source}. Not financial advice.</div>
       <Bit name={bit(of - 1, "explicar")} />
     </Frame>
   );
