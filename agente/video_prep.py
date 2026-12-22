@@ -49,6 +49,13 @@ def main(path):
         parts.append(a)
     voice = np.concatenate(parts)
     total = frame
+    # gravações reais de ecrã (agente/gravar_ecra.py): "screens": [{"file": "posts/<id>/x.mp4", ...}]
+    import shutil
+    for j, scr in enumerate(spec.get("screens", [])):
+        src = scr.get("file") or scr.get("src")
+        if src and os.path.exists(os.path.join(ROOT, src)):
+            shutil.copy(os.path.join(ROOT, src), os.path.join(pub, f"screen{j}.mp4"))
+            scr["src"] = f"{vid}/screen{j}.mp4"
     mus = music(total / FPS + 0.5, spec.get("music_seed", 3))[: len(voice)]
     env = np.convolve(np.abs(voice), np.ones(4410) / 4410, mode="same")
     duck = np.convolve(np.where(env > 0.01, 0.09, 0.2), np.ones(8820) / 8820, mode="same")

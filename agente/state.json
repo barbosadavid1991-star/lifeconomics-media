@@ -974,6 +974,10 @@
   {
    "data": "2026-12-21",
    "nota": "21:41: token presente (sandbox s0j0), Telegram OK, sem mensagens novas do David. IG: 0 comentários nos últimos 12 posts; reel 2026-12-20-2 com 3 gostos em 5h. Nada por publicar hoje; nenhuma mensagem enviada. Próximo: 22/12 09:41 Top 5; 16:41 reel 2026-12-21-1 (IG+FB) + carrossel 2026-12-19-2 (IG). Metricool 18/20 → não usado."
+  },
+  {
+   "data": "2026-12-22",
+   "nota": "09:41: token recriado no workbench (sandbox facq; faltava nos 2 caminhos), Telegram OK, sem mensagens novas do David. Métricas IG lidas (reel primeiros 100k 3D: 326 views/287 alcance, o melhor de sempre). Pesquisa feita e Top 5 enviado (msg 120), recomendados 4 (🧠 $1.000 de 5 maneiras) e 1 (💰 calendário de compras). Melhoria: cena de gravação de ecrã no PriceThen. Hoje 16:41: reel 2026-12-21-1 (IG+FB) + carrossel 2026-12-19-2 (IG). Metricool 18/20 → não usado."
   }
  ],
  "melhorias": [
@@ -1020,6 +1024,10 @@
   {
    "data": "2026-12-21",
    "feito": "PriceThen: cena 'tracker' (grelha de 52 semanas a encher, src/Tracker.tsx; keys = sincronizar com a voz), barras fmt 'usd0' (dólares sem cêntimos), gancho visível logo no 1.º frame quando há tracker; SubCarousel com slide de grelha em branco para guardar."
+  },
+  {
+   "data": "2026-12-22",
+   "feito": "Gravação real de ecrã integrada no Remotion: PriceThen aceita cenas 'screen*' com props screens [{file, title, label}] (telemóvel com mola, zoom lento, etiqueta REAL SCREEN); video_prep.py copia os mp4 para public/<id>/screenN.mp4. Teste: posts/teste-gravacao-ecra/cena_remotion.png. Enviado ao David."
   }
  ],
  "testes_canto": [
@@ -1265,7 +1273,7 @@
   }
  ],
  "desempenho": {
-  "atualizado": "2026-12-18",
+  "atualizado": "2026-12-22",
   "instagram": [
    {
     "link": "https://www.instagram.com/reel/DhDokTDhVwW/",
@@ -1379,7 +1387,8 @@
   "decisao_2026-12-18": "IA local grátis (SwapList, 2D, Bit bl/br) é o melhor reel: 108 views/102 alcance em 17h vs Fed 7 → mais pago→grátis com IA; notícias de juros rendem pouco. 12:41: Telegram de volta (token recriado). Top 5 enviado; feitos 💰 swaps de apps do dia a dia (SwapList, Bit 3D para comparar com o 2D) e 🧠 checklist 2027 (formato novo, puxa comentários).",
   "decisao_2026-12-19": "Swaps 3D (18/12): 10 views/8 alcance em 17h vs IA local 2D 108/102 → 1.º dado a favor do 2D (ou do tema IA); próximo reel em 2D para confirmar. Top 5 puxa 🤖 e 📈 (atrasados); 🧠 sai hoje.",
   "decisao_2026-12-20": "2D continua à frente: checklist 2D 23 views/22 alcance em 17h vs mapa IA 3D 13/12 e swaps 3D 15/13; IA local 2D (108) segue o melhor → próximos reels em 2D e formato pago→grátis com IA. Carrosséis rendem quase nada (1–7 views) → prioridade a reels. Top 5 recomenda 5 (💰/🤖 swaps de IA) e 1 (📈 primeiros 100k).",
-  "decisao_2026-12-21": "2D vs 3D ainda sem conclusão: mapa IA 3D subiu para 33 views/32 alcance e checklist 2D para 29/28 (parecidos); a vantagem do 2D vinha só do reel IA local (108/102), que pode ser do tema. Swaps IA 2D 16/15 em 12h, Alex vs Sam 2D 17/17 em 17h. Carrosséis quase a zero (0-7 views) → reels primeiro. Equilíbrio: 7 dias com 3 reels 🤖 e só 1 💰 e 1 🧠 → recomendados 1 (💰 desafio de poupança) e 4 (🧠 rendimento por idade)."
+  "decisao_2026-12-21": "2D vs 3D ainda sem conclusão: mapa IA 3D subiu para 33 views/32 alcance e checklist 2D para 29/28 (parecidos); a vantagem do 2D vinha só do reel IA local (108/102), que pode ser do tema. Swaps IA 2D 16/15 em 12h, Alex vs Sam 2D 17/17 em 17h. Carrosséis quase a zero (0-7 views) → reels primeiro. Equilíbrio: 7 dias com 3 reels 🤖 e só 1 💰 e 1 🧠 → recomendados 1 (💰 desafio de poupança) e 4 (🧠 rendimento por idade).",
+  "decisao_2026-12-22": "Reel 'primeiros 100k' (📈, 3D, PriceThen barras) chegou a 326 views/287 alcance em 17h — 3x o melhor anterior → mais barras/comparações de números e 3D nos ganchos de investir. Carrosséis continuam 0–7 → reels primeiro. 🤖 acima do alvo (4/10 em 7 dias) → recomendados 4 (🧠/📈 $1.000 de 5 maneiras) e 1 (💰 calendário de compras)."
  },
  "top5": [
   {
@@ -1581,14 +1590,64 @@
    "numeros": "47,2k views, 3,3k gostos, 461 guardados (102 s)",
    "porque": "regras simples de low buy 2027",
    "como_melhorar": "5 regras em 60 s, cada uma com um número"
+  },
+  {
+   "data": "2026-12-22",
+   "n": 1,
+   "pilar": "💰 poupar",
+   "link": "https://www.tiktok.com/@mrwalterchao/video/7721114090936044813",
+   "conta": "@mrwalterchao",
+   "numeros": "398k views, 35,6k gostos, 11,6k partilhas, 21,3k guardados (85 s)",
+   "porque": "melhor altura para comprar carro/TV/iPhone — lista para guardar",
+   "como_melhorar": "calendário 2027 mês a mês com fontes, Bit a apontar"
+  },
+  {
+   "data": "2026-12-22",
+   "n": 2,
+   "pilar": "💰 poupar",
+   "link": "https://www.tiktok.com/@businesswithnoah/video/7721014536270073101",
+   "conta": "@businesswithnoah",
+   "numeros": "490k views, 69,1k gostos, 8,9k partilhas, 22,3k guardados (64 s)",
+   "porque": "códigos secretos nos preços da Costco",
+   "como_melhorar": "códigos explicados: verdade vs mito"
+  },
+  {
+   "data": "2026-12-22",
+   "n": 3,
+   "pilar": "📈 investir",
+   "link": "https://www.tiktok.com/@tradionlabs/video/7720867654570970381",
+   "conta": "@tradionlabs",
+   "numeros": "127k views, 9,9k gostos, 4,9k guardados (52 s)",
+   "porque": "matemática de $1.000/mês em dividendos",
+   "como_melhorar": "quanto é preciso a 2/4/6% em barras + anos a $500/mês"
+  },
+  {
+   "data": "2026-12-22",
+   "n": 4,
+   "pilar": "🧠 mentalidade",
+   "link": "https://www.tiktok.com/@steven/video/7721684787919850774",
+   "conta": "@steven",
+   "numeros": "1,95M views, 124k gostos, 9,7k partilhas, 50,1k guardados (125 s)",
+   "porque": "o que farias com $1.000? (debate)",
+   "como_melhorar": "$1.000 de 5 maneiras ao fim de 10 anos, barras com fontes"
+  },
+  {
+   "data": "2026-12-22",
+   "n": 5,
+   "pilar": "🤖 IA",
+   "link": "https://www.tiktok.com/@beautyofanaquarius/video/7720009645288410382",
+   "conta": "@beautyofanaquarius",
+   "numeros": "35,9k views, 2,9k gostos, 1,6k guardados (13 s)",
+   "porque": "painel de dinheiro 2027 feito com ChatGPT",
+   "como_melhorar": "1 prompt grátis → painel, gravação real de ecrã"
   }
  ],
  "top5_enviado": {
-  "data": "2026-12-21",
-  "telegram_msg_id": 107,
+  "data": "2026-12-22",
+  "telegram_msg_id": 120,
   "recomendados": [
-   1,
-   4
+   4,
+   1
   ],
   "prazo": "12:41"
  },

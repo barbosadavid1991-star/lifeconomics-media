@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, Easing, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
-import { Audio } from "@remotion/media";
+import { Audio, Video } from "@remotion/media";
 import { Background, BitCorner, BitTalker, Captions, TopPill, SwapListProps } from "./SwapList";
 import { TrackerData, TrackerGrid, money } from "./Tracker";
 
@@ -24,6 +24,8 @@ export type PriceThenProps = Omit<SwapListProps, "swaps" | "scenes"> & {
   bars?: BarsBlock[];
   tracker?: TrackerData;
   tips?: { title: string; items: { head: string; sub: string; save?: string }[] };
+  /* gravações reais de ecrã (gravar_ecra.py → video_prep copia para public/<id>/screenN.mp4); cenas "screen*" */
+  screens?: { src: string; title?: string; label?: string }[];
 };
 export type BarsBlock = { title: string; sub?: string; rows: { label: string; value: number; color?: string; note?: string }[]; badge?: string; suffix?: string; fmt?: "usd" | "usd0" | "pct" | "yrs" };
 
@@ -381,6 +383,23 @@ const TipsScene: React.FC<{ p: PriceThenProps; dur: number }> = ({ p, dur }) => 
   );
 };
 
+/* ---------- gravação real de ecrã num telemóvel (entra com mola, zoom lento, etiqueta "REAL SCREEN") ---------- */
+const ScreenScene: React.FC<{ p: PriceThenProps; s: { src: string; title?: string; label?: string }; dur: number }> = ({ p, s, dur }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const t = spring({ frame, fps, config: { damping: 15 } });
+  const zoom = interpolate(frame, [0, dur], [1, 1.06], clamp);
+  return (
+    <AbsoluteFill>
+      {s.title && <div style={{ position: "absolute", top: 175, left: 60, right: 60, textAlign: "center", color: "white", fontSize: 58, fontWeight: 900, lineHeight: 1.1 }}>{s.title}</div>}
+      <div style={{ position: "absolute", top: s.title ? 300 : 220, left: 260, width: 560, height: 996, borderRadius: 50, border: "14px solid #0f172a", overflow: "hidden", boxShadow: "0 30px 80px rgba(0,0,0,0.55)", background: "black", translate: `0px ${(1 - t) * 900}px`, scale: String(zoom) }}>
+        <Video src={staticFile(s.src)} muted style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+      </div>
+      <div style={{ position: "absolute", top: s.title ? 275 : 195, left: 220, background: RED, color: "white", fontSize: 30, fontWeight: 900, padding: "10px 22px", borderRadius: 16, rotate: "-4deg", opacity: t }}>{s.label ?? "REAL SCREEN"}</div>
+    </AbsoluteFill>
+  );
+};
+
 /* ---------- fecho ---------- */
 const Outro: React.FC<{ p: PriceThenProps }> = ({ p }) => {
   const frame = useCurrentFrame();
@@ -407,6 +426,7 @@ export const PriceThen: React.FC<PriceThenProps> = (p) => {
   const sp = p as unknown as SwapListProps;
   const itemScenes = p.scenes.filter((s) => s.key.startsWith("item"));
   const barScenes = p.scenes.filter((s) => s.key.startsWith("bars"));
+  const screenScenes = p.scenes.filter((s) => s.key.startsWith("screen"));
   return (
     <AbsoluteFill style={{ fontFamily: "Inter", backgroundColor: NAVY }}>
       <Background />
@@ -429,6 +449,8 @@ export const PriceThen: React.FC<PriceThenProps> = (p) => {
               <BarsScene p={p} b={p.bars[barScenes.indexOf(sc)]} dur={sc.dur} />
             ) : sc.key === "tracker" && p.tracker ? (
               <TrackerScene p={p} dur={sc.dur} />
+            ) : sc.key.startsWith("screen") && p.screens ? (
+              <ScreenScene p={p} s={p.screens[screenScenes.indexOf(sc)]} dur={sc.dur} />
             ) : sc.key === "tips" && p.tips ? (
               <TipsScene p={p} dur={sc.dur} />
             ) : (
