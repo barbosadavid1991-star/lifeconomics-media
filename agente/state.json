@@ -1,1793 +1,1824 @@
 {
-  "telegram": {
-    "chat_id": 1588121253,
-    "last_update_id": 104064376
+ "telegram": {
+  "chat_id": 1588121253,
+  "last_update_id": 104064377
+ },
+ "pausa": false,
+ "propostas": [
+  {
+   "id": "2026-12-03-1",
+   "data": "2026-12-03",
+   "n": 1,
+   "pasta": "posts/2026-12-03-1-5-free-money-tools",
+   "tipo": "video",
+   "titulo": "5 free tools that quietly save you money",
+   "inspiracao": "reel nick_saraev DgP6f32vdxA (25 Claude Code plugins, 12k likes, 17k comentários)",
+   "estado": "publicada",
+   "aprovada_por": "David no chat (03/12 00:28: «posta com o que conseguires»)"
   },
-  "pausa": false,
-  "propostas": [
-    {
-      "id": "2026-12-03-1",
-      "data": "2026-12-03",
-      "n": 1,
-      "pasta": "posts/2026-12-03-1-5-free-money-tools",
-      "tipo": "video",
-      "titulo": "5 free tools that quietly save you money",
-      "inspiracao": "reel nick_saraev DgP6f32vdxA (25 Claude Code plugins, 12k likes, 17k comentários)",
-      "estado": "publicada",
-      "aprovada_por": "David no chat (03/12 00:28: «posta com o que conseguires»)"
-    },
-    {
-      "id": "2026-12-03-2",
-      "data": "2026-12-03",
-      "n": 2,
-      "pasta": "posts/2026-12-03-2-paid-to-free-swaps",
-      "tipo": "video",
-      "titulo": "I replaced 9 paid apps with free ones",
-      "inspiracao": "reel augustoiago.js DfV7-w3xJKw",
-      "estado": "publicada",
-      "aprovada_por": "David: «Está bem.» no Telegram + 👏 no chat (03/12 00:48)",
-      "carrossel": [
-        "posts/2026-12-03-2-paid-to-free-swaps/slide_1.jpg",
-        "posts/2026-12-03-2-paid-to-free-swaps/slide_2.jpg",
-        "posts/2026-12-03-2-paid-to-free-swaps/slide_3.jpg",
-        "posts/2026-12-03-2-paid-to-free-swaps/slide_4.jpg",
-        "posts/2026-12-03-2-paid-to-free-swaps/slide_5.jpg"
-      ]
-    },
-    {
-      "id": "2026-12-03-3",
-      "data": "2026-12-03",
-      "n": 2,
-      "top5_n": 2,
-      "pasta": "posts/2026-12-03-3-kid-console-deal",
-      "tipo": "video+carrossel",
-      "titulo": "My son tried to get me to buy him a $300 console",
-      "pilar": "mentalidade",
-      "inspiracao": "reel marktilbury DfXQut_u1Ow (Son Tries To Trick Millionaire Dad, 1,2M views)",
-      "estado": "publicada (IG reel 03/12, IG carrossel 08/12; Metricool 03/12)",
-      "aprovada_por": "David no chat (03/12 ~07h48: «Opção 2»); Telegram «Opção 2 tudo» + «Gosto siga.»",
-      "formatos": [
-        "reel",
-        "carrossel",
-        "imagem",
-        "x"
-      ],
-      "carrossel": [
-        "posts/2026-12-03-3-kid-console-deal/slide_1.jpg",
-        "posts/2026-12-03-3-kid-console-deal/slide_2.jpg",
-        "posts/2026-12-03-3-kid-console-deal/slide_3.jpg",
-        "posts/2026-12-03-3-kid-console-deal/slide_4.jpg",
-        "posts/2026-12-03-3-kid-console-deal/slide_5.jpg"
-      ]
-    },
-    {
-      "id": "2026-12-03-4",
-      "data": "2026-12-03",
-      "n": 1,
-      "top5_n": 1,
-      "pasta": "posts/2026-12-03-4-inflation-1990",
-      "tipo": "video+carrossel",
-      "titulo": "$10 in 1990 vs $10 today",
-      "pilar": "investir",
-      "inspiracao": "reel marktilbury Deru4c2ujg- (16,7M views)",
-      "estado": "publicada (IG reel 21:19; Metricool 21:40–21:50); IG carrossel pendente 6/12",
-      "pedido": "David no chat (03/12 ~21h): fazer post novo agora, escolheu Inflação; manter carrosséis repetidos 4/12 e 5/12",
-      "formatos": [
-        "reel",
-        "carrossel",
-        "imagem",
-        "x"
-      ],
-      "carrossel": [
-        "posts/2026-12-03-4-inflation-1990/slide_1.jpg",
-        "posts/2026-12-03-4-inflation-1990/slide_2.jpg",
-        "posts/2026-12-03-4-inflation-1990/slide_3.jpg",
-        "posts/2026-12-03-4-inflation-1990/slide_4.jpg",
-        "posts/2026-12-03-4-inflation-1990/slide_5.jpg"
-      ],
-      "aprovada_por": "David no chat (03/12 ~21h20: «sim a tudo, manda para todas as redes»)"
-    },
-    {
-      "id": "2026-12-07-1",
-      "data": "2026-12-07",
-      "n": 1,
-      "top5_n": 1,
-      "pasta": "posts/2026-12-07-1-netflix-price",
-      "tipo": "video+carrossel",
-      "titulo": "Netflix was $7.99. Now it's $19.99.",
-      "pilar": "poupar",
-      "inspiracao": "reel marktilbury Dgf5TMoBPax (A Warning to ALL NETFLIX USERS, 191k views)",
-      "estado": "publicada: IG reel + FB reel (07/12 16:45); IG carrossel noutro dia; X enviado ao David; IG carrossel publicado 10/12 16:44",
-      "aprovada_por": "David no Telegram 07/12 10:31 UTC: «1 tudo»",
-      "formatos": [
-        "reel",
-        "carrossel",
-        "imagem",
-        "x"
-      ],
-      "carrossel": [
-        "posts/2026-12-07-1-netflix-price/slide_1.jpg",
-        "posts/2026-12-07-1-netflix-price/slide_2.jpg",
-        "posts/2026-12-07-1-netflix-price/slide_3.jpg",
-        "posts/2026-12-07-1-netflix-price/slide_4.jpg",
-        "posts/2026-12-07-1-netflix-price/slide_5.jpg"
-      ],
-      "fontes": "help.netflix.com/en/node/24926 ($19.99/$8.99 US), cabletv.com histórico ($7.99 em 2011), BLS CPI (fator ~1,49 2011→2026)"
-    },
-    {
-      "id": "2026-12-14-1",
-      "data": "2026-12-14",
-      "n": 1,
-      "top5_n": 1,
-      "pasta": "posts/2026-12-14-1-free-local-ai",
-      "tipo": "video",
-      "titulo": "Stop paying $47 a month for AI tools",
-      "pilar": "IA e apps",
-      "inspiracao": "reel nick_saraev DgxiQ39hp06 (286k views)",
-      "estado": "publicada: IG reel + FB reel (17/12 16:43)",
-      "aprovada_por": "David na conversa do Claude 16/12 ~13:55: «Tudo aprovado siga» (Fed hoje, IA local amanhã; IG + FB)",
-      "formatos": [
-        "reel"
-      ],
-      "caption": "You can run AI on your own computer for free. 3 swaps:\n\n1) ChatGPT Plus ($20/mo) → Ollama\n2) Otter Pro ($16.99/mo) → Whisper\n3) GitHub Copilot Pro ($10/mo) → Continue + Ollama\n\n≈$564 a year back. Honest note: local models are smaller than the top paid ones, but for drafts, notes and code help they do the job. 16 GB RAM recommended.\n\nSave this for later 💾\n\n#ai #freeai #ollama #moneytips #personalfinance #savemoney #productivity"
-    },
-    {
-      "id": "2026-12-14-2",
-      "data": "2026-12-14",
-      "n": 2,
-      "top5_n": 2,
-      "pasta": "posts/2026-12-14-2-fed-rate-hike",
-      "tipo": "video",
-      "titulo": "The Fed just raised rates. Here's what it costs you.",
-      "pilar": "investir",
-      "inspiracao": "reel humphreytalks DgvWHrjBMLo (212k views)",
-      "estado": "publicada: IG reel + FB reel (16/12 13:55)",
-      "aprovada_por": "David na conversa do Claude 16/12 ~13:55: «Tudo aprovado siga» (Fed hoje, IA local amanhã; IG + FB)",
-      "formatos": [
-        "reel"
-      ],
-      "fontes": [
-        "federalreserve.gov monetary20261209a (+0,25 → 4–4,25%)",
-        "FRED DPRIME (6,75 jan → 7,00 out)",
-        "FRED TERMCBCCINTNS 22,36% (ago 2026)"
-      ],
-      "caption": "The Fed raised rates again on Dec 9: 4.00–4.25%, the second hike of 2026.\n\nWhat it means in dollars:\n• Prime rate (what most cards follow): 6.75% → ~7.25% this year\n• $6,000 on a card at the average 22.36% APR ≈ $1,342/yr in interest\n• This year's hikes add only ~$30 of that\n\nThe hike is small. The APR isn't.\n\n3 moves: pay the highest APR first, check 0% balance transfers (watch the fee), move idle cash to high-yield savings.\n\nEducation, not financial advice. Sources: Federal Reserve, FRED.\n\n#fed #interestrates #creditcard #personalfinance #moneytips #debtfree"
-    },
-    {
-      "id": "2026-12-18-1",
-      "data": "2026-12-18",
-      "n": 1,
-      "top5_n": 1,
-      "pasta": "posts/2026-12-18-1-everyday-free-swaps",
-      "tipo": "video+carrossel",
-      "titulo": "4 subscriptions I'd swap for free ones",
-      "pilar": "poupar",
-      "inspiracao": "reel augustoiago.js Dg0WlNuxJiG (32,9k views)",
-      "estado": "publicada: IG reel + FB reel (18/12), IG carrossel (19/12 16:45)",
-      "aprovada_por": "David no Telegram 18/12 15:22: «Opção 1»",
-      "formatos": [
-        "reel",
-        "carrossel"
-      ],
-      "estilo": "3d",
-      "fontes": [
-        "adobe.com Photoshop US$22.99/mo",
-        "microsoft.com M365 Personal US$9.99/mo",
-        "headspace.com US$12.99/mo",
-        "Audible Premium Plus US$14.95/mo",
-        "meditofoundation.org"
-      ],
-      "caption": "4 subscriptions I'd swap for free ones 👇\n\n• Photoshop $22.99/mo → Photopea (free in your browser, opens PSD files; has ads) or GIMP\n• Audible Premium Plus $14.95/mo → Libby (free audiobooks with a library card; popular titles can have a waitlist)\n• Headspace $12.99/mo → Medito (nonprofit, 100% free, no ads)\n• Microsoft 365 Personal $9.99/mo → LibreOffice (free, open source, opens Word/Excel files)\n\n$60.92 a month ≈ $731 a year back in your pocket.\n\nUS prices from the official sites. Not sponsored.\n\nSave this for later 💾\n\n#savemoney #freeapps #subscriptions #moneytips #personalfinance #frugalliving #opensource"
-    },
-    {
-      "id": "2026-12-18-2",
-      "data": "2026-12-18",
-      "n": 2,
-      "top5_n": 2,
-      "pasta": "posts/2026-12-18-2-money-checklist-2027",
-      "tipo": "video+carrossel",
-      "titulo": "Do 3 of these 5 in 2027?",
-      "pilar": "mentalidade",
-      "inspiracao": "reel humphreytalks Dg0mvVeuf_N (124,7k views)",
-      "estado": "publicada: IG reel + FB reel (19/12 16:44); IG carrossel (20/12 16:46)",
-      "aprovada_por": "recomendada; autorização permanente do David (18/12) para publicar as 2 recomendadas se não responder; David «Siga» no Telegram 19/12 13:28",
-      "formatos": [
-        "reel",
-        "carrossel"
-      ],
-      "estilo": "2d",
-      "caption": "Do 3 of these 5 in 2027? Then you're doing great with money ✅\n\n1. 3+ months of expenses saved\n2. Credit card paid in full every month\n3. Full employer 401(k) match\n4. Investing ~15% for retirement\n5. You know where every dollar goes\n\nWhat's your score? Comment it below 👇\n\nEducation, not financial advice.\n\n#personalfinance #moneytips #financialfreedom #budgeting #emergencyfund #investing #2027goals"
-    },
-    {
-      "id": "2026-12-19-1",
-      "data": "2026-12-19",
-      "n": 1,
-      "top5_n": 1,
-      "pasta": "posts/2026-12-19-1-ai-money-map-2027",
-      "tipo": "video+carrossel",
-      "titulo": "Plan your 2027 money with 1 AI prompt",
-      "pilar": "ia",
-      "inspiracao": "reel dini_inabottle DhBEhTHhtTX (16,6k views)",
-      "estado": "publicada: reel 19/12 21:44 (IG+FB) e carrossel 21/12 16:44 (IG DhN741FBbx_)",
-      "aprovada_por": "recomendada; sem resposta até 12:41; autorização permanente do David (18/12) para publicar as 2 recomendadas; David «Siga» no Telegram 19/12 13:28",
-      "formatos": [
-        "reel",
-        "carrossel"
-      ],
-      "estilo": "3d",
-      "composicao": "ChatLesson (contact AI assistant, cards no carrossel)",
-      "caption": "Plan your 2027 money with 1 AI prompt 👇\n\nCopy this into the free version of ChatGPT, Gemini or Claude:\n\n\"Act as my money coach. My take-home pay is $4,000 a month. Build my 2027 money map: a monthly budget, an emergency fund goal, a debt payoff order and one savings goal. Ask me questions first if anything is missing.\"\n\n(Swap $4,000 for your own number.)\n\nExample it gives you:\n• Needs $2,000 · Wants $1,200 · Savings & debt $800 (50/30/20)\n• Emergency fund: 3 months of needs = $6,000 → $500/mo = 12 months\n• The other $300 → highest-APR debt first\n\n⚠️ Never paste passwords, logins or account numbers into any AI.\n\nSave this prompt 💾 Education, not financial advice.\n\n#ai #chatgpt #budgeting #personalfinance #moneytips #2027goals #aitools"
-    },
-    {
-      "id": "2026-12-19-2",
-      "data": "2026-12-19",
-      "n": 2,
-      "top5_n": 2,
-      "pasta": "posts/2026-12-19-2-two-friends-compound",
-      "tipo": "video+carrossel",
-      "titulo": "Alex put in $36,000. Sam put in $108,000. Who has more at 65?",
-      "pilar": "investir",
-      "inspiracao": "reel humphreytalks DgilETdSA-c (49k views)",
-      "estado": "publicada: IG reel + FB reel (20/12 16:44); carrossel 22/12",
-      "aprovada_por": "recomendada; sem resposta até 12:41; autorização permanente do David (18/12); David «Siga» no Telegram 19/12 13:28",
-      "formatos": [
-        "reel",
-        "carrossel"
-      ],
-      "estilo": "2d",
-      "composicao": "TwoFriends (nova)",
-      "fontes": [
-        "cálculo próprio: 7%/ano capitalização mensal, $300/mês"
-      ],
-      "caption": "Alex put in $36,000. Sam put in $108,000. Who has more at 65? 👇\n\n• Alex: $300/month from 25 to 35, then stops → ~$421,000 at 65\n• Sam: $300/month from 35 to 65 → ~$366,000 at 65\n\nAlex put in a third of the money and still ends up with more. That's compound interest: time beats amount.\n\nStarted late? That's fine. The next best day is today.\n\nExample: 7% average yearly return, compounded monthly. Returns are not guaranteed. Education, not financial advice.\n\nSend this to a friend who keeps saying \"later\" 📩\n\n#compoundinterest #investing #personalfinance #moneytips #financialfreedom #retirement"
-    },
-    {
-      "id": "2026-12-20-1",
-      "data": "2026-12-20",
-      "n": 1,
-      "top5_n": 5,
-      "pasta": "posts/2026-12-20-1-ai-tools-free-swaps",
-      "tipo": "video+carrossel",
-      "titulo": "Stop paying $75/mo for AI tools",
-      "pilar": "ia/poupar",
-      "inspiracao": "reel editorsinventory DhIZgTtvzju (3,3k views)",
-      "estado": "reel publicado 20/12 21:44 (IG DhL5WDoA2po + FB); carrossel 23/12",
-      "aprovada_por": "recomendada; sem resposta do David até 12:41 (msg 91); autorização permanente do David (18/12) para publicar as 2 recomendadas",
-      "formatos": [
-        "reel",
-        "carrossel"
-      ],
-      "estilo": "2d",
-      "composicao": "SwapList + SwapCarousel (4 slides)",
-      "fontes": [
-        "grammarly.com/plans + support.grammarly.com: Pro $30/mês mensal",
-        "pricingsaas/allable: Midjourney Basic $10/mês mensal",
-        "centriweb: ElevenLabs Starter $6/mês",
-        "compareaisubscriptions/timtis: Speechify Premium $29/mês mensal"
-      ],
-      "caption": "Stop paying $75/mo for AI tools 👇\n\n• Grammarly Pro ($30/mo) → LanguageTool: free plan checks grammar + spelling in your browser\n• Speechify Premium ($29/mo) → Edge Read Aloud: built into Microsoft Edge, natural voices, free\n• Midjourney Basic ($10/mo) → Microsoft Designer: free with a Microsoft account (slower after daily boosts)\n• ElevenLabs Starter ($6/mo) → Kokoro: free, open-source voice that runs on a normal laptop (it's the voice in this video)\n\n$75 a month = $900 a year.\nHonest note: free plans have limits. For everyday use, they do the job.\n\nPrices: official monthly plans, Dec 2026. Not sponsored.\nSave this 💾 and send it to a friend paying for all four.\n\n#aitools #freetools #savemoney #personalfinance #productivity #moneytips"
-    },
-    {
-      "id": "2026-12-20-2",
-      "data": "2026-12-20",
-      "n": 2,
-      "top5_n": 1,
-      "pasta": "posts/2026-12-20-2-first-100k",
-      "tipo": "video+carrossel",
-      "titulo": "Why the first $100k is the hardest",
-      "pilar": "investir",
-      "inspiracao": "reel themarkethustle Dg6e_9YRk9S (96,3k views)",
-      "estado": "reel publicado 21/12 16:44 (IG DhN7ycoNJTn + FB); carrossel 24/12",
-      "aprovada_por": "recomendada; sem resposta do David até 12:41 (msg 91); autorização permanente do David (18/12) para publicar as 2 recomendadas",
-      "formatos": [
-        "reel",
-        "carrossel"
-      ],
-      "estilo": "3d",
-      "composicao": "PriceThen (barras fmt 'yrs' novo) + SubCarousel (5 slides)",
-      "fontes": [
-        "cálculo próprio: $1.000/mês, 7%/ano, capitalização mensal"
-      ],
-      "caption": "Why the first $100k is the hardest 👇\n\nInvest $1,000 a month at 7% a year:\n• 1st $100k → 6.7 years\n• 2nd $100k → 4.4 years\n• 10th $100k → 1.3 years\n\nWhy? At $100k your money earns ~$590 a month on its own. At $1M, ~$5,860 — almost 6x what you put in.\n\nGet there faster:\n1. Automate it on payday\n2. Invest 1% more with every raise\n3. Kill high-interest debt first (a 22% card cancels out a 7% return)\n\nExample: 7% average yearly return, compounded monthly. Returns are not guaranteed. Education, not financial advice.\n\nSave this 💾 for the slow years.\n\n#investing #compoundinterest #personalfinance #moneytips #financialfreedom #first100k"
-    },
-    {
-      "id": "2026-12-21-1",
-      "data": "2026-12-21",
-      "n": 1,
-      "top5_n": 1,
-      "pasta": "posts/2026-12-21-1-52-week-christmas",
-      "tipo": "video+carrossel",
-      "titulo": "$20 a week = $1,040 by next Christmas",
-      "pilar": "poupar",
-      "inspiracao": "tiktok money_mindset_you 7719892085553466645 (531,6k views)",
-      "estado": "criada 21/12 13:10; reel sai 22/12 16:41 (IG+FB), carrossel 25/12",
-      "aprovada_por": "David no Telegram 21/12 10:55: «Opção 1»",
-      "formatos": [
-        "reel",
-        "carrossel"
-      ],
-      "estilo": "2d",
-      "composicao": "PriceThen + cena tracker (grelha 52 semanas, nova) + SubCarousel (6 slides)",
-      "fontes": [
-        "https://www.federalreserve.gov/releases/g19/current/ (22,36% APR, Q3 2026)",
-        "cálculo próprio: 52 sextas 01/01–24/12/2027; $1.040 a 22,36%/12 com $50/mês = 27 meses, $288 de juros"
-      ],
-      "caption": "$20 a week = $1,040 by next Christmas 👇\n\n2027 has 52 Fridays between Jan 1 and Christmas Eve. One Friday, one box, $20:\n• End of March: $260\n• End of June: $520\n• End of September: $780\n• Dec 24: $1,040\n\nToo much? $10 a week = $520. Can do more? $50 a week = $2,600.\n\nPut the same $1,040 on a card at 22.36% APR and pay $50 a month: 27 months and about $288 in interest.\n\n3 rules:\n1. Automate it on payday\n2. Keep it in a separate savings account\n3. Missed a week? Do two the next one\n\nSave this 💾 and send it to whoever is doing it with you.\n\nTotals are before any interest. Card APR: Federal Reserve G.19, Q3 2026, accounts assessed interest. Education, not financial advice.\n\n#savingschallenge #savemoney #52weekchallenge #moneytips #personalfinance #budgeting #christmas2027"
-    },
-    {
-      "id": "2026-12-22-1",
-      "data": "2026-12-22",
-      "n": 1,
-      "top5_n": 4,
-      "pasta": "posts/2026-12-22-1-1000-five-ways",
-      "tipo": "video+carrossel",
-      "titulo": "$1,000, 5 ways, 10 years later",
-      "pilar": "mentalidade/investir",
-      "inspiracao": "tiktok @steven 7721684787919850774 (1,95M views)",
-      "estado": "criada 22/12 13:06; reel sai 23/12 16:41 (IG+FB), carrossel 26/12",
-      "aprovada_por": "recomendada; sem resposta do David até 12:41 (Top 5 msg 120); autorização permanente do David (18/12)",
-      "formatos": [
-        "reel",
-        "carrossel"
-      ],
-      "estilo": "3d",
-      "composicao": "PriceThen (barras) + SubCarousel (5 slides)",
-      "duracao_s": 68.7,
-      "fontes": [
-        "FDIC média poupança 0,38% APY (maio 2026, via financebuzz)",
-        "HYSA até ~4–4,4% APY (thecollegeinvestor 9/11/2026)",
-        "S&P 500 ~10% média longo prazo (exemplo)",
-        "cálculo próprio, inflação de exemplo 3%"
-      ],
-      "caption": "$1,000. 5 choices. 10 years later 👇\n\n• Spend it → $0\n• Under the mattress → still $1,000, but at 3% inflation it buys ~$744 of today's stuff\n• Big-bank savings (0.38% avg) → ~$1,039\n• High-yield savings (4%) → ~$1,480\n• S&P 500 index fund (10% long-run avg) → ~$2,594\n\nBefore you invest it:\n1. Keep a small emergency fund\n2. Pay off any card above 20% (a guaranteed return)\n3. Then invest and give it years, not weeks\n\nExamples only: rates change and index funds can drop 20%+ in a bad year. Returns are not guaranteed. Education, not financial advice.\n\nWhich one are you? Comment below 👇\n\n#personalfinance #investing #compoundinterest #savingmoney #moneytips #financialliteracy",
-      "texto_x": "$1,000 after 10 years:\nSpend it → $0\nMattress → buys ~$744 (3% inflation)\nBig-bank savings 0.38% → $1,039\nHigh-yield 4% → $1,480\nS&P 500 index (10% avg) → $2,594\nSame money. Different place. (Not advice.)"
-    },
-    {
-      "id": "2026-12-22-2",
-      "data": "2026-12-22",
-      "n": 2,
-      "top5_n": 1,
-      "pasta": "posts/2026-12-22-2-best-month-to-buy",
-      "tipo": "video+carrossel",
-      "titulo": "Stop paying full price in 2027: the best month to buy 6 big things",
-      "pilar": "poupar",
-      "inspiracao": "tiktok @mrwalterchao 7721114090936044813 (398k views)",
-      "estado": "criada 22/12 13:06; reel sai 24/12 16:41 (IG+FB), carrossel 27/12",
-      "aprovada_por": "recomendada; sem resposta do David até 12:41 (Top 5 msg 120); autorização permanente do David (18/12)",
-      "formatos": [
-        "reel",
-        "carrossel"
-      ],
-      "estilo": "2d",
-      "composicao": "PriceThen (tipsList, 2 cenas de dicas — novo) + SubCarousel (4 slides)",
-      "duracao_s": 56.0,
-      "fontes": [
-        "Consumer Reports best time to buy (via Yahoo Finance)",
-        "Edmunds: fim de ano para carros",
-        "padrões, não garantias"
-      ],
-      "caption": "Stop paying full price in 2027 📅 The best month to buy 6 big things:\n\n1. January: TVs & treadmills\n2. February: furniture & mattresses (Presidents' Day)\n3. July: outdoor furniture\n4. August: laptops & backpacks (back-to-school)\n5. September: last year's iPhone & grills\n6. Nov–Dec: TVs, toys & cars (Black Friday + year-end dealer goals)\n\nThese are typical sale patterns (Consumer Reports buying calendar, Edmunds), not promises. Always compare prices before you buy.\n\nScreenshot this 📸 and send it to someone about to buy a TV.\n\n#savemoney #moneytips #personalfinance #shoppingtips #frugalliving #2027goals",
-      "texto_x": "Best month to buy in 2027:\nJan: TVs, treadmills\nFeb: furniture, mattresses\nJul: outdoor furniture\nAug: laptops\nSep: last year's iPhone, grills\nNov–Dec: TVs, toys, cars\nPatterns, not promises. Screenshot it."
-    }
-  ],
-  "publicacoes": [
-    {
-      "proposta": "2026-12-03-1",
-      "rede": "instagram",
-      "via": "composio",
-      "link": "https://www.instagram.com/reel/Dgd1_RbBOHf/",
-      "quando": "2026-12-03T00:30"
-    },
-    {
-      "proposta": "2026-12-03-1",
-      "rede": "tiktok",
-      "via": "metricool",
-      "id": 451835216,
-      "quando": "2026-12-03T00:40"
-    },
-    {
-      "proposta": "2026-12-03-1",
-      "rede": "youtube_short",
-      "via": "metricool",
-      "id": 451835216,
-      "quando": "2026-12-03T00:40"
-    },
-    {
-      "proposta": "2026-12-03-2",
-      "rede": "instagram reel",
-      "via": "composio",
-      "link": "https://www.instagram.com/reel/Dgd54iChQGq/",
-      "quando": "2026-12-03T01:05"
-    },
-    {
-      "proposta": "2026-12-03-2",
-      "rede": "tiktok+youtube_short",
-      "via": "metricool",
-      "id": 451860054,
-      "quando": "2026-12-03T01:08"
-    },
-    {
-      "proposta": "2026-12-03-2",
-      "rede": "threads (carrossel)",
-      "via": "metricool",
-      "id": 451860068,
-      "quando": "2026-12-03T01:08"
-    },
-    {
-      "proposta": "2026-12-03-2",
-      "rede": "pinterest (slide 1)",
-      "via": "metricool",
-      "id": 451860073,
-      "quando": "2026-12-03T01:09"
-    },
-    {
-      "proposta": "2026-12-03-2",
-      "rede": "facebook reel",
-      "via": "metricool",
-      "id": 451860087,
-      "quando": "2026-12-03T01:09"
-    },
-    {
-      "proposta": "2026-12-03-2",
-      "rede": "x (texto)",
-      "via": "browser",
-      "quando": "2026-12-03T01:06"
-    },
-    {
-      "proposta": "2026-12-03-3",
-      "rede": "tiktok+youtube_short+facebook reel",
-      "via": "metricool",
-      "id": 452137868,
-      "quando": "2026-12-03T15:00 (agendado)"
-    },
-    {
-      "proposta": "2026-12-03-3",
-      "rede": "threads (carrossel)",
-      "via": "metricool",
-      "id": 452137895,
-      "quando": "2026-12-03T15:05 (agendado)"
-    },
-    {
-      "proposta": "2026-12-03-3",
-      "rede": "pinterest (slide 1)",
-      "via": "metricool",
-      "id": 452137912,
-      "quando": "2026-12-03T15:10 (agendado)"
-    },
-    {
-      "proposta": "2026-12-03-3",
-      "rede": "x (texto)",
-      "via": "telegram ao David",
-      "quando": "2026-12-03T07:54"
-    },
-    {
-      "proposta": "2026-12-03-3",
-      "rede": "instagram reel",
-      "via": "composio",
-      "id": "17995722450119683",
-      "link": "https://www.instagram.com/reel/DgflauvxpZm/",
-      "quando": "2026-12-03T16:43"
-    },
-    {
-      "proposta": "2026-12-03-4",
-      "rede": "instagram reel",
-      "via": "composio",
-      "id": "18475861966139910",
-      "link": "https://www.instagram.com/reel/DggE-gLtxcY/",
-      "quando": "2026-12-03T21:19"
-    },
-    {
-      "proposta": "2026-12-03-4",
-      "rede": "tiktok+youtube_short+facebook reel",
-      "via": "metricool",
-      "id": 453226744,
-      "quando": "2026-12-03T21:40 (agendado)"
-    },
-    {
-      "proposta": "2026-12-03-4",
-      "rede": "threads (carrossel)",
-      "via": "metricool",
-      "id": 453226563,
-      "quando": "2026-12-03T21:45 (agendado)"
-    },
-    {
-      "proposta": "2026-12-03-4",
-      "rede": "pinterest (slide 1)",
-      "via": "metricool",
-      "id": 453226585,
-      "quando": "2026-12-03T21:50 (agendado)"
-    },
-    {
-      "proposta": "2026-12-03-4",
-      "rede": "x (texto)",
-      "via": "telegram ao David",
-      "quando": "2026-12-03T21:20"
-    },
-    {
-      "proposta": "2026-12-07-1",
-      "rede": "instagram reel",
-      "via": "composio",
-      "id": "18105066230071652",
-      "link": "https://www.instagram.com/reel/Dgp4myvKQWO/",
-      "quando": "2026-12-07T16:45"
-    },
-    {
-      "proposta": "2026-12-07-1",
-      "rede": "facebook reel (página Lifeconomics)",
-      "via": "composio",
-      "id": "1154828167524027",
-      "quando": "2026-12-07T16:46"
-    },
-    {
-      "proposta": "2026-12-07-1",
-      "rede": "x (texto)",
-      "via": "telegram ao David",
-      "quando": "2026-12-07T16:47"
-    },
-    {
-      "proposta": "2026-12-03-2",
-      "rede": "instagram carrossel",
-      "via": "composio",
-      "id": "18652062865039923",
-      "link": "https://www.instagram.com/p/Dgqa6pinTID/",
-      "quando": "2026-12-07T21:43"
-    },
-    {
-      "proposta": "2026-12-03-3",
-      "rede": "instagram carrossel",
-      "via": "composio",
-      "id": "17873384868662887",
-      "link": "https://www.instagram.com/p/DgsdYdQFGAY/",
-      "quando": "2026-12-08T16:42"
-    },
-    {
-      "proposta": "2026-12-03-4",
-      "rede": "instagram carrossel",
-      "via": "composio",
-      "id": "18133389046875200",
-      "link": "https://www.instagram.com/p/DgvCKqUoa9c/",
-      "quando": "2026-12-09T16:42"
-    },
-    {
-      "proposta": "2026-12-07-1",
-      "rede": "instagram carrossel",
-      "via": "composio",
-      "id": "18122673721772617",
-      "link": "https://www.instagram.com/p/Dgxm-58odiz/",
-      "quando": "2026-12-10T16:44"
-    },
-    {
-      "proposta": "2026-12-14-2",
-      "rede": "instagram reel",
-      "via": "composio",
-      "id": "18076588277602131",
-      "link": "https://www.instagram.com/reel/DhAwf6FTsNx/",
-      "quando": "2026-12-16T13:55"
-    },
-    {
-      "proposta": "2026-12-14-2",
-      "rede": "facebook reel (página Lifeconomics)",
-      "via": "composio",
-      "id": "1142859985286800",
-      "link": "https://www.facebook.com/reel/1142859985286800/",
-      "quando": "2026-12-16T13:56"
-    },
-    {
-      "proposta": "2026-12-14-1",
-      "rede": "instagram reel",
-      "via": "composio",
-      "id": "17930700228432373",
-      "link": "https://www.instagram.com/reel/DhDokTDhVwW/",
-      "quando": "2026-12-17T16:43"
-    },
-    {
-      "proposta": "2026-12-14-1",
-      "rede": "facebook reel (página Lifeconomics)",
-      "via": "composio",
-      "id": "4596335757302967",
-      "link": "https://www.facebook.com/reel/4596335757302967/",
-      "quando": "2026-12-17T16:44"
-    },
-    {
-      "proposta": "2026-12-18-1",
-      "rede": "instagram reel",
-      "via": "composio",
-      "id": "18185718457441273",
-      "link": "https://www.instagram.com/reel/DhGNVcphDHx/",
-      "quando": "2026-12-18T16:43"
-    },
-    {
-      "proposta": "2026-12-18-1",
-      "rede": "facebook reel (página Lifeconomics)",
-      "via": "composio",
-      "id": "1149934531374252",
-      "link": "https://www.facebook.com/reel/1149934531374252/",
-      "quando": "2026-12-18T16:44"
-    },
-    {
-      "proposta": "2026-12-18-2",
-      "rede": "instagram reel",
-      "via": "composio",
-      "id": "18120471722161372",
-      "link": "https://www.instagram.com/reel/DhIyRO6hKe4/",
-      "quando": "2026-12-19T16:44"
-    },
-    {
-      "proposta": "2026-12-18-2",
-      "rede": "facebook reel (página Lifeconomics)",
-      "via": "composio",
-      "id": "1512943084099701",
-      "link": "https://www.facebook.com/reel/1512943084099701/",
-      "quando": "2026-12-19T16:44"
-    },
-    {
-      "proposta": "2026-12-18-1",
-      "rede": "instagram carrossel",
-      "via": "composio",
-      "id": "18113338823624086",
-      "link": "https://www.instagram.com/p/DhIyLVTByul/",
-      "quando": "2026-12-19T16:45"
-    },
-    {
-      "proposta": "2026-12-19-1",
-      "rede": "instagram reel",
-      "via": "composio",
-      "id": "17936042178425169",
-      "link": "https://www.instagram.com/reel/DhJUgqQx2X2/",
-      "quando": "2026-12-19T21:44"
-    },
-    {
-      "proposta": "2026-12-19-1",
-      "rede": "facebook reel (página Lifeconomics)",
-      "via": "composio",
-      "id": "1129781783376135",
-      "link": "https://www.facebook.com/reel/1129781783376135/",
-      "quando": "2026-12-19T21:45"
-    },
-    {
-      "proposta": "2026-12-19-2",
-      "rede": "instagram reel",
-      "via": "composio",
-      "id": "18145670368738818",
-      "link": "https://www.instagram.com/reel/DhLW5yPhGMK/",
-      "quando": "2026-12-20T16:44"
-    },
-    {
-      "proposta": "2026-12-19-2",
-      "rede": "facebook reel (página Lifeconomics)",
-      "via": "composio",
-      "id": "1712707730588969",
-      "link": "https://www.facebook.com/reel/1712707730588969/",
-      "quando": "2026-12-20T16:45"
-    },
-    {
-      "proposta": "2026-12-18-2",
-      "rede": "instagram carrossel",
-      "via": "composio",
-      "id": "18032206157869011",
-      "link": "https://www.instagram.com/p/DhLXDtTBMy1/",
-      "quando": "2026-12-20T16:46"
-    },
-    {
-      "proposta": "2026-12-20-1",
-      "rede": "instagram reel",
-      "via": "composio",
-      "id": "18021276368978105",
-      "link": "https://www.instagram.com/reel/DhL5WDoA2po/",
-      "quando": "2026-12-20T21:44"
-    },
-    {
-      "proposta": "2026-12-20-1",
-      "rede": "facebook reel (página Lifeconomics)",
-      "via": "composio",
-      "id": "2421081238429042",
-      "link": "https://www.facebook.com/reel/2421081238429042/",
-      "quando": "2026-12-20T21:45"
-    },
-    {
-      "proposta": "2026-12-20-2",
-      "rede": "instagram reel",
-      "via": "composio",
-      "id": "17906986014379005",
-      "link": "https://www.instagram.com/reel/DhN7ycoNJTn/",
-      "quando": "2026-12-21T16:44"
-    },
-    {
-      "proposta": "2026-12-20-2",
-      "rede": "facebook reel (página Lifeconomics)",
-      "via": "composio",
-      "id": "994608733489714",
-      "link": "https://www.facebook.com/reel/994608733489714/",
-      "quando": "2026-12-21T16:44"
-    },
-    {
-      "proposta": "2026-12-19-1",
-      "rede": "instagram carrossel",
-      "via": "composio",
-      "id": "18107962958361287",
-      "link": "https://www.instagram.com/p/DhN741FBbx_/",
-      "quando": "2026-12-21T16:44"
-    }
-  ],
-  "metricool_mes": {
-    "2026-12": 18
+  {
+   "id": "2026-12-03-2",
+   "data": "2026-12-03",
+   "n": 2,
+   "pasta": "posts/2026-12-03-2-paid-to-free-swaps",
+   "tipo": "video",
+   "titulo": "I replaced 9 paid apps with free ones",
+   "inspiracao": "reel augustoiago.js DfV7-w3xJKw",
+   "estado": "publicada",
+   "aprovada_por": "David: «Está bem.» no Telegram + 👏 no chat (03/12 00:48)",
+   "carrossel": [
+    "posts/2026-12-03-2-paid-to-free-swaps/slide_1.jpg",
+    "posts/2026-12-03-2-paid-to-free-swaps/slide_2.jpg",
+    "posts/2026-12-03-2-paid-to-free-swaps/slide_3.jpg",
+    "posts/2026-12-03-2-paid-to-free-swaps/slide_4.jpg",
+    "posts/2026-12-03-2-paid-to-free-swaps/slide_5.jpg"
+   ]
   },
-  "ultimo_link_instagram": "2026-12-02",
-  "log": [
-    {
-      "data": "2026-12-02",
-      "nota": "Post 001 (apresentação do Bit) publicado em IG, TikTok, FB, Threads, Pinterest via Metricool e X à mão."
-    },
-    {
-      "data": "2026-12-03",
-      "nota": "David: vídeo fraco mas publicar o que der e melhorar com o tempo. Próxima melhoria: gravações de ecrã reais (Playwright), Remotion, Bit a falar, voz Kokoro."
-    },
-    {
-      "data": "2026-12-03",
-      "nota": "07:35 Lisboa: token do @lifeconomicshq_bot em falta no workbench do Composio (/mnt/files vazio, nem o ficheiro principal nem a reserva). Sem Telegram: não enviei o Top 5 nem fiz a pesquisa (regra do AGENT.md). Guardei só as métricas do IG. O David tem de voltar a dar o token numa conversa."
-    },
-    {
-      "data": "2026-12-03",
-      "nota": "07:45: David deu de novo o token do bot (validado: @lifeconomicshq_bot) e guardei-o nos 2 caminhos do workbench. Top 5 enviado no Telegram (recomendados 1 e 2: 📈 e 🧠 a zero). Melhoria diária (Kokoro TTS) adiada para a próxima execução."
-    },
-    {
-      "data": "2026-12-03",
-      "nota": "07:50: David escolheu «Opção 2» no chat. Criado reel ChatLesson (57 s) + carrossel 5 slides; pré-visualização enviada no Telegram. Publicar na execução das 16h41."
-    },
-    {
-      "data": "2026-12-03",
-      "nota": "07:54: aprovado no Telegram («Opção 2 tudo», «Gosto siga.»). Agendado Metricool 15:00–15:10 (3 posts, 15/20 no mês). Texto X enviado. IG reel na execução das 16h41; IG carrossel a 5/12."
-    },
-    {
-      "data": "2026-12-03",
-      "nota": "09:41: sem mensagens novas no Telegram. Top 5 e criação já feitos hoje; publicação IG fica para as 16h41. Melhoria do dia: Kokoro TTS (teste enviado ao David)."
-    },
-    {
-      "data": "2026-12-03",
-      "nota": "09:55: teste da voz Kokoro enviado no Telegram (msg 22); aguarda «voz sim/não»."
-    },
-    {
-      "data": "2026-12-03",
-      "nota": "12:43: David «Voz sim» → Kokoro fica padrão (confirmado no Telegram, msg 24). Escolha do dia já feita (Opção 2, criada e aprovada); nada novo a criar. IG reel do 2026-12-03-3 fica para a execução das 16h41."
-    },
-    {
-      "data": "2026-12-03",
-      "nota": "16:42: sem mensagens novas no Telegram. Publicado o reel do post 3 no IG (Composio, lifeconomicshq): https://www.instagram.com/reel/DgflauvxpZm/. David avisado."
-    },
-    {
-      "data": "2026-12-03",
-      "nota": "21:15: token do @lifeconomicshq_bot desapareceu outra vez do workbench (sandbox nova só tem o token do outro robô). Sem Telegram. David pediu no chat post novo: criado 2026-12-03-4 (inflação 1990 vs hoje, 84 s + carrossel 5). Pré-visualização enviada no chat; publica depois da aprovação."
-    },
-    {
-      "data": "2026-12-03",
-      "nota": "21:25: David deu de novo o token (validado @lifeconomicshq_bot), guardado nos 2 caminhos do workbench (sandbox c1d8; atenção: o workbench às vezes abre outra sandbox sem estes ficheiros). Pré-visualização do post 4 enviada no Telegram; aguarda «4 sim»."
-    },
-    {
-      "data": "2026-12-03",
-      "nota": "21:20: David aprovou no chat o post 4 para todas as redes. IG reel publicado; Metricool agendado (18/20, ficam 2 de reserva → resto do mês só IG pelo Composio salvo emergência). Texto X enviado no Telegram."
-    },
-    {
-      "data": "2026-12-03",
-      "nota": "21:22: David pediu alternativas ao limite do Metricool. Facebook: a ligação Composio gere a Página Lifeconomics → passa a publicar por lá. Links Composio gerados para YouTube e Pinterest (alias lifeconomics, expiram em 10 min). Threads e TikTok exigem app de programador → Metricool fica para TikTok."
-    },
-    {
-      "data": "2026-12-03",
-      "nota": "21:25: David prefere ligar YouTube/Pinterest amanhã. Lição: antes de usar orçamento pago/limitado, verificar SEMPRE primeiro as ligações grátis já existentes (ex.: FB pelo Composio já gerla a Página)."
-    },
-    {
-      "data": "2026-12-03",
-      "nota": "21:41: token OK nos 2 caminhos; sem mensagens novas no Telegram. Tudo de hoje já publicado/agendado; pendentes são para 4–6/12. Nada a fazer."
-    },
-    {
-      "data": "2026-12-07",
-      "nota": "09:41: token do @lifeconomicshq_bot em falta nos 2 caminhos do workbench (sandbox nova só tem ficheiros de outros projetos). Sem Telegram: não fiz pesquisa nem Top 5 nem publiquei (regra do AGENT.md). Só guardei métricas do IG. Atenção: nada publicado desde 03/12; carrosséis IG de 4–6/12 continuam pendentes. O David tem de voltar a dar o token numa conversa (e convém guardá-lo num sítio que persista)."
-    },
-    {
-      "data": "2026-12-07",
-      "nota": "~09:50: David deu de novo o token na conversa (validado @lifeconomicshq_bot), guardado nos 2 caminhos do workbench (sandbox xym1). Pesquisa feita e Top 5 enviado no Telegram (msg 32; recomendados 4 e 2). Melhoria diária adiada. Carrosséis IG atrasados (4–6/12) publicam a partir das 15h, 1 por dia."
-    },
-    {
-      "data": "2026-12-07",
-      "nota": "12:43: David escolheu «1 tudo» (Netflix). Criado reel PriceThen 74 s + carrossel 5 (SubCarousel), dados verificados (Netflix Help Center, CableTV, BLS). Pré-visualização enviada no Telegram. Metricool 18/20 → TikTok/YT não; publica IG+FB pelo Composio na execução das 16h41 (+ carrossel IG atrasado 1/dia)."
-    },
-    {
-      "data": "2026-12-07",
-      "nota": "16:41: Telegram: David «Tudo» (13:51 UTC) = confirma Netflix. Publicado reel Netflix no IG (Dgp4myvKQWO) e FB (página Lifeconomics) pelo Composio; X enviado ao David (msg 42). TikTok/YT não (Metricool 18/20, reserva). 21h41: publicar carrossel IG atrasado 2026-12-03-2."
-    },
-    {
-      "data": "2026-12-07",
-      "nota": "~16:50: David lembrou: quando estiver no PC, ligar todas as redes grátis e sem limite. Tarefa em 'pendente' atualizada como prioridade."
-    },
-    {
-      "data": "2026-12-07",
-      "nota": "21:41: sem mensagens novas no Telegram. Publicado no IG (Composio, lifeconomicshq) o carrossel atrasado 2026-12-03-2: https://www.instagram.com/p/Dgqa6pinTID/. David avisado (msg 43). Próximos carrosséis: 03-3 a 8/12, 03-4 a 9/12, 07-1 depois."
-    },
-    {
-      "data": "2026-12-08",
-      "nota": "09:41: token do @lifeconomicshq_bot outra vez em falta nos 2 caminhos do workbench (sandbox nova o8sg, /mnt/files/.secrets vazio). Sem Telegram: não fiz pesquisa nem Top 5 (regra do AGENT.md). Só guardei métricas do IG. O David tem de voltar a dar o token numa conversa — e é preciso um sítio que persista (o workbench do Composio é apagado entre sandboxes)."
-    },
-    {
-      "data": "2026-12-08",
-      "nota": "12:42: token do @lifeconomicshq_bot continua em falta no workbench (sandbox o8sg). Sem Telegram e sem Top 5 de hoje → nada a criar. Carrossel IG 2026-12-03-3 fica para a execução das 16h41 (já aprovado, Composio lifeconomicshq)."
-    },
-    {
-      "data": "2026-12-08",
-      "nota": "16:41: token do @lifeconomicshq_bot continua em falta no workbench (sandbox o8sg) → sem Telegram (não deu para avisar o David). Publicado no IG (Composio, lifeconomicshq) o carrossel já aprovado 2026-12-03-3: https://www.instagram.com/p/DgsdYdQFGAY/. Próximo: carrossel 03-4 a 9/12."
-    },
-    {
-      "data": "2026-12-09",
-      "nota": "09:41: token do @lifeconomicshq_bot outra vez em falta nos 2 caminhos do workbench (sandbox nova ybo3). Sem Telegram: sem pesquisa nem Top 5 (regra do AGENT.md). Métricas IG lidas. Carrossel IG 2026-12-03-4 (já aprovado) fica para a execução das 16h41. O David tem de dar o token de novo numa conversa e guardá-lo num sítio que persista."
-    },
-    {
-      "data": "2026-12-09",
-      "nota": "12:42: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox ybo3). Sem Telegram e sem Top 5 de hoje → nada a criar. Carrossel IG 2026-12-03-4 (já aprovado) fica para a execução das 16h41."
-    },
-    {
-      "data": "2026-12-09",
-      "nota": "16:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox ybo3) → sem Telegram (não deu para avisar o David). Publicado no IG (Composio, lifeconomicshq) o carrossel já aprovado 2026-12-03-4: https://www.instagram.com/p/DgvCKqUoa9c/. Próximo: carrossel 07-1 a 10/12."
-    },
-    {
-      "data": "2026-12-09",
-      "nota": "21:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox ybo3) → sem Telegram. Nada pendente para hoje (IG já teve 1 post hoje). Próximo: carrossel IG 2026-12-07-1 a 10/12 depois das 15h."
-    },
-    {
-      "data": "2026-12-10",
-      "nota": "09:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox 09h1) → sem Telegram: sem pesquisa nem Top 5 (regra do AGENT.md). Métricas IG lidas (2 seguidores; carrosséis 0–3 views). Carrossel IG 2026-12-07-1 (já aprovado) fica para a execução das 16h41. O David tem de dar o token de novo numa conversa."
-    },
-    {
-      "data": "2026-12-10",
-      "nota": "12:42: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox lqhl) → sem Telegram e sem Top 5 de hoje → nada a criar. Carrossel IG 2026-12-07-1 (já aprovado) fica para a execução das 16h41."
-    },
-    {
-      "data": "2026-12-10",
-      "nota": "16:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox lqhl) → sem Telegram (não deu para avisar o David). Publicado no IG (Composio, lifeconomicshq) o carrossel já aprovado 2026-12-07-1: https://www.instagram.com/p/Dgxm-58odiz/. Não há mais propostas aprovadas por publicar."
-    },
-    {
-      "data": "2026-12-10",
-      "nota": "21:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox jrof) → sem Telegram. Nada aprovado por publicar (IG já teve 1 post hoje). O David tem de dar o token de novo numa conversa."
-    },
-    {
-      "data": "2026-12-11",
-      "nota": "09:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox u6qk) → sem Telegram: sem pesquisa nem Top 5. Métricas IG atualizadas (reels 8–38 views; carrosséis 2–6). Nada aprovado por publicar. O David tem de dar o token de novo numa conversa."
-    },
-    {
-      "data": "2026-12-11",
-      "nota": "12:42: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox u6qk) → sem Telegram e sem Top 5 de hoje → nada a criar nem a publicar. O David tem de dar o token de novo numa conversa."
-    },
-    {
-      "data": "2026-12-11",
-      "nota": "16:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox u6qk) → sem Telegram. Nada aprovado por publicar. O David tem de dar o token de novo numa conversa."
-    },
-    {
-      "data": "2026-12-11",
-      "nota": "21:42: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox u6qk) → sem Telegram. Nada aprovado por publicar. O David tem de dar o token de novo numa conversa."
-    },
-    {
-      "data": "2026-12-12",
-      "nota": "09:42: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox hczz) → sem Telegram: sem pesquisa nem Top 5. Métricas IG atualizadas (reels 8–38 views; carrosséis 2–7). Nada aprovado por publicar. O David tem de dar o token de novo numa conversa."
-    },
-    {
-      "data": "2026-12-12",
-      "nota": "12:42: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox hczz) → sem Telegram e sem Top 5 de hoje → nada a criar nem a publicar. O David tem de dar o token de novo numa conversa."
-    },
-    {
-      "data": "2026-12-12",
-      "nota": "16:42: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox hczz) → sem Telegram. Nada aprovado por publicar. O David tem de dar o token de novo numa conversa."
-    },
-    {
-      "data": "2026-12-12",
-      "nota": "21:42: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox hczz) → sem Telegram. Nada aprovado por publicar. O David tem de dar o token de novo numa conversa."
-    },
-    {
-      "data": "2026-12-13",
-      "nota": "09:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox 8r2u) → sem Telegram: sem pesquisa nem Top 5 (regra do AGENT.md). Métricas IG lidas (sem alterações: reels 8–38 views; carrosséis 2–7). Nada aprovado por publicar. O David tem de dar o token de novo numa conversa."
-    },
-    {
-      "data": "2026-12-13",
-      "nota": "12:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox 8r2u) → sem Telegram e sem Top 5 de hoje → nada a criar nem a publicar. O David tem de dar o token de novo numa conversa."
-    },
-    {
-      "data": "2026-12-13",
-      "nota": "16:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox 8r2u) → sem Telegram. Nada aprovado por publicar. O David tem de dar o token de novo numa conversa."
-    },
-    {
-      "data": "2026-12-14",
-      "nota": "09:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox gywq) → sem Telegram: sem pesquisa nem Top 5 (regra do AGENT.md). Métricas IG lidas (sem alterações: reels 8–38 views; carrosséis 2–7). Nada aprovado por publicar. O David tem de dar o token de novo numa conversa."
-    },
-    {
-      "data": "2026-12-14",
-      "nota": "12:42: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox gywq) → sem Telegram e sem Top 5 de hoje → nada a criar nem a publicar. O David tem de dar o token de novo numa conversa."
-    },
-    {
-      "data": "2026-12-14",
-      "nota": "~12:55: David deu de novo o token na conversa (validado @lifeconomicshq_bot), guardado nos 2 caminhos do workbench (sandbox gywq). Sem mensagens novas no Telegram. Pesquisa feita e Top 5 enviado (msg 47; recomendados 1 🤖 e 2 📈). Se não responder até às 16h41, criar 1 e 2."
-    },
-    {
-      "data": "2026-12-14",
-      "nota": "16:41: sem resposta do David ao Top 5 → criados os 2 recomendados (reels): 1 IA local grátis (SwapList, 53 s) e 2 subida de juros da Fed (PriceThen, 62 s; dados verificados Fed/FRED). Pré-visualizações enviadas; só publico depois de ele aprovar. Telegram: 2 vídeos + msg 50 enviados 17:0x."
-    },
-    {
-      "data": "2026-12-14",
-      "nota": "21:41: sem mensagens novas no Telegram (token OK) → as 2 propostas de hoje (IA local grátis; subida da Fed) continuam à espera de aprovação; nada aprovado por publicar. Sem mensagens enviadas."
-    },
-    {
-      "data": "2026-12-15",
-      "nota": "09:41: token do @lifeconomicshq_bot em falta nos 2 caminhos do workbench (sandbox nxnr) → sem Telegram: mensagens do David por ler, sem pesquisa nem Top 5 (regra do AGENT.md). Todas as pastas de /mnt/files têm data de hoje 08:14 e a pasta lifeconomics não existe: o armazenamento parece ter sido recriado, o que explicaria o token desaparecer. Métricas IG lidas (sem alterações). As 2 propostas de 14/12 continuam sem aprovação → nada publicado. O David tem de dar o token de novo numa conversa."
-    },
-    {
-      "data": "2026-12-15",
-      "nota": "12:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox nxnr; /mnt/files recriado hoje 08:14) → sem Telegram: mensagens do David por ler e sem Top 5 de hoje → nada a criar. As 2 propostas de 14/12 continuam sem aprovação conhecida → nada publicado. O David tem de dar o token de novo numa conversa."
-    },
-    {
-      "data": "2026-12-15",
-      "nota": "16:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox nxnr) → sem Telegram: mensagens do David por ler. As 2 propostas de 14/12 (IA local grátis; subida da Fed) continuam sem aprovação conhecida → nada publicado. O David tem de dar o token de novo numa conversa."
-    },
-    {
-      "data": "2026-12-15",
-      "nota": "21:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox nxnr; .secrets vazia) → sem Telegram: mensagens do David por ler. As 2 propostas de 14/12 (IA local grátis; subida da Fed) continuam sem aprovação conhecida → nada publicado. O David tem de dar o token de novo numa conversa."
-    },
-    {
-      "data": "2026-12-16",
-      "nota": "09:41: token do @lifeconomicshq_bot em falta nos 2 caminhos do workbench (sandbox v3fl; /mnt/files com data de hoje 08:04, sem .secrets nem pasta lifeconomics) → sem Telegram: mensagens do David por ler, sem pesquisa nem Top 5 (regra do AGENT.md). Métricas IG lidas (sem alterações). As 2 propostas de 14/12 (IA local grátis; subida da Fed) continuam sem aprovação conhecida → nada publicado. O David tem de dar o token de novo numa conversa."
-    },
-    {
-      "data": "2026-12-16",
-      "nota": "12:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox v3fl; sem .secrets nem pasta lifeconomics) → sem Telegram: mensagens do David por ler e sem Top 5 de hoje → nada a criar. As 2 propostas de 14/12 (IA local grátis; subida da Fed) continuam sem aprovação conhecida → nada publicado. O David tem de dar o token de novo numa conversa."
-    },
-    {
-      "data": "2026-12-16",
-      "nota": "~13:55: David aprovou na conversa do Claude as 2 propostas de 14/12 → Fed publicada no IG e FB; IA local grátis marcada para 17/12 a partir das 15h (ver pendente). Token do Telegram ainda em falta."
-    },
-    {
-      "data": "2026-12-16",
-      "nota": "16:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox v3fl) → sem Telegram: mensagens do David por ler. Reel da Fed confirmado no IG (13:55); já saiu o post do dia e a IA local grátis (aprovada) só sai a 17/12 a partir das 15h → nada a publicar agora. O David tem de dar o token de novo numa conversa."
-    },
-    {
-      "data": "2026-12-16",
-      "nota": "21:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox v3fl) → sem Telegram: mensagens do David por ler. O post do dia (Fed) já saiu no IG e FB; a IA local grátis (aprovada) só sai a 17/12 a partir das 15h → nada a publicar agora. O David tem de dar o token de novo numa conversa."
-    },
-    {
-      "data": "2026-12-17",
-      "nota": "09:41: token do @lifeconomicshq_bot em falta nos 2 caminhos do workbench (sandbox p1rr; sem .secrets nem pasta lifeconomics) → sem Telegram: mensagens do David por ler, sem pesquisa nem Top 5 (regra do AGENT.md). Métricas IG lidas (Fed: 6 views). IA local grátis (aprovada) sai hoje a partir das 15h → publicar na execução das 16h41, mesmo sem token. O David tem de dar o token de novo numa conversa."
-    },
-    {
-      "data": "2026-12-17",
-      "nota": "12:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox g3rb; sem .secrets nem pasta lifeconomics) → sem Telegram: mensagens do David por ler; sem Top 5 de hoje → nada a criar. IA local grátis (aprovada) ainda não saiu no IG (confirmado) e só sai a partir das 15h → publicar na execução das 16h41, mesmo sem token. O David tem de dar o token de novo numa conversa."
-    },
-    {
-      "data": "2026-12-17",
-      "nota": "16:41: IA local grátis (2026-12-14-1, aprovada a 16/12) publicada como reel no IG e no FB. Token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox g3rb) → sem Telegram: David não avisado por lá e mensagens dele por ler. Não há mais nada aprovado em fila. O David tem de dar o token de novo numa conversa."
-    },
-    {
-      "data": "2026-12-17",
-      "nota": "21:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox g3rb) → sem Telegram: mensagens do David por ler. Reel da IA local grátis confirmado no IG (54 views, 45 de alcance, 1 guardado em 5h; melhor alcance até agora); o post do dia já saiu e não há mais nada aprovado em fila → nada a publicar. O David tem de dar o token de novo numa conversa."
-    },
-    {
-      "data": "2026-12-18",
-      "nota": "09:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox e8fm; só .secrets/loja) → sem Telegram: mensagens do David por ler, sem pesquisa nem Top 5 (regra do AGENT.md). Métricas IG atualizadas (IA local: 108 views, 102 alcance). Nada aprovado em fila → nada a publicar. O David tem de dar o token de novo numa conversa."
-    },
-    {
-      "data": "2026-12-18",
-      "nota": "12:41: token do @lifeconomicshq_bot recriado no workbench (2 caminhos) e Telegram a funcionar; sem mensagens novas do David. Top 5 enviado (msg 56) + pré-visualizações (carrosséis e reels) das propostas 1 (💰 swaps grátis, 3D) e 2 (🧠 checklist 2027, 2D). Reel 1 sai às 16:41, reel 2 às 21:41 (IG + FB). Metricool 18/20 (2 de reserva) → não usar."
-    },
-    {
-      "data": "2026-12-18",
-      "nota": "12:41 (2.º disparo): token presente no workbench, Telegram OK, sem mensagens novas do David. Etapa B já feita → nada a criar; reel 1 sai às 16:41 e reel 2 às 21:41 (IG + FB)."
-    },
-    {
-      "data": "2026-12-18",
-      "nota": "16:41: Telegram OK (token presente, sandbox eakh). David respondeu «Opção 1» às 15:22 → reel 1 (swaps grátis, 3D) publicado no IG (DhGNVcphDHx) e FB (página Lifeconomics). Proposta 2 (checklist 2027) em espera: perguntado ao David (msg 71) se quer «2 sim» para 21:41. Metricool 18/20 → não usado."
-    },
-    {
-      "data": "2026-12-18",
-      "nota": "21:41: Telegram OK (token presente, sandbox fwap), sem mensagens novas do David. Reel 2 (checklist 2027) não publicado hoje (já saiu o reel 1; David só escolheu «Opção 1») → adiado para 19/12 16:41 salvo «2 não» (avisado, msg 72). Metricool 18/20 → não usado."
-    },
-    {
-      "data": "2026-12-19",
-      "nota": "09:41: token presente/recriado no workbench (sandbox x3bi), Telegram OK, sem mensagens novas do David. Métricas IG lidas. Pesquisa feita e Top 5 enviado (msg 73), recomendados 1 (🤖 mapa 2027 com IA) e 2 (📈 2 amigos/juros compostos). 16:41: publicar reel 2 (checklist) + carrossel 1 (swaps) no IG/FB. Sem melhoria do pipeline hoje (próxima: gravações de ecrã com Playwright). Metricool 18/20 → não usado."
-    },
-    {
-      "data": "2026-12-19",
-      "nota": "12:41: token presente no workbench (sandbox idz2), Telegram OK, sem mensagens novas do David → criadas as 2 recomendadas: 1 (🤖 mapa 2027 com 1 prompt de IA, ChatLesson + Bit 3D, 68 s, carrossel 6) e 2 (📈 2 amigos/juros compostos, nova composição TwoFriends, Bit 2D, 61 s, carrossel 5). Pré-visualizações enviadas (msgs 74–87) + texto X. Calendário: hoje 16:41 reel checklist + carrossel swaps; 21:41 reel 1; 20/12 16:41 reel 2 + carrossel checklist; 21–22/12 carrosséis 1 e 2. Metricool 18/20 → não usado."
-    },
-    {
-      "data": "2026-12-19",
-      "nota": "16:41: token presente (sandbox 6jw3), Telegram OK. David respondeu «Siga» (13:28) às propostas de hoje. Publicados reel checklist 2027 (IG DhIyRO6hKe4 + FB) e carrossel swaps (IG DhIyLVTByul). Aviso enviado (msg 89). 21:41: reel 2026-12-19-1 (IG+FB). Metricool 18/20 → não usado."
-    },
-    {
-      "data": "2026-12-19",
-      "nota": "21:41: token presente (sandbox 6jw3), Telegram OK, sem mensagens novas do David. Reel 2026-12-19-1 (mapa 2027 com IA, Bit 3D) publicado no IG (DhJUgqQx2X2) e FB. Aviso enviado (msg 90). Próximo: 20/12 16:41 reel 2 + carrossel checklist. Metricool 18/20 → não usado."
-    },
-    {
-      "data": "2026-12-20",
-      "nota": "09:41: token recriado no workbench (sandbox 95yp; faltava), Telegram OK, sem mensagens novas do David. Métricas IG lidas (2D > 3D). Pesquisa feita e Top 5 enviado (msg 91), recomendados 5 (🤖💰 $114/mês em IA → grátis, SwapList 2D) e 1 (📈 primeiros 100k). Hoje 16:41: reel 2026-12-19-2 (IG+FB) + carrossel 2026-12-18-2 (IG). Sem melhoria do pipeline nesta execução (próxima: gravações de ecrã com Playwright). Metricool 18/20 → não usado."
-    },
-    {
-      "data": "2026-12-20",
-      "nota": "12:41: token presente no workbench (sandbox 2yy7), Telegram OK, sem resposta do David ao Top 5 → criadas as 2 recomendadas: 1 (🤖💰 $75/mês em IA → grátis, SwapList 2D, 60 s, carrossel 4) e 2 (📈 primeiros 100k, PriceThen 3D com barras em anos, 59 s, carrossel 5). Renders em paralelo deram frames corrompidos → refeitos um a um e frames isolados corrigidos. Pré-visualizações enviadas (msgs 92–104) + texto X. Calendário: hoje 16:41 reel 2026-12-19-2 + carrossel 2026-12-18-2; 21:41 reel 2026-12-20-1; 21/12 16:41 reel 2026-12-20-2 + carrossel 2026-12-19-1; 22–24/12 carrosséis. Metricool 18/20 → não usado."
-    },
-    {
-      "data": "2026-12-20",
-      "nota": "16:41: token presente no workbench (sandbox 2yy7), Telegram OK, sem mensagens novas do David. Publicados reel 2026-12-19-2 (Alex vs Sam, IG DhLW5yPhGMK + FB) e carrossel 2026-12-18-2 (checklist 2027, IG DhLXDtTBMy1). Aviso enviado (msg 105). Próximo: 21:41 reel 2026-12-20-1 (IG+FB). Metricool 18/20 → não usado."
-    },
-    {
-      "data": "2026-12-20",
-      "nota": "21:41: token presente no workbench (sandbox 2yy7), Telegram OK, sem mensagens novas do David. Reel 2026-12-20-1 ($75/mês em IA → grátis, SwapList 2D) publicado no IG (DhL5WDoA2po) e FB (2421081238429042). Aviso enviado (msg 106). Próximo: 21/12 16:41 reel 2026-12-20-2 + carrossel 2026-12-19-1. Metricool 18/20 → não usado."
-    },
-    {
-      "data": "2026-12-21",
-      "nota": "09:41: token recriado no workbench (sandbox s0j0; faltava nos 2 caminhos), Telegram OK, sem mensagens novas do David. Métricas IG lidas. Pesquisa feita e Top 5 enviado (msg 107), recomendados 1 (💰) e 4 (🧠). Melhoria: gravações reais de ecrã. Hoje 16:41: reel 2026-12-20-2 (IG+FB) + carrossel 2026-12-19-1 (IG). Metricool 18/20 → não usado. Nota: o workbench devolve 403 (firewall) a células com comandos de shell (curl/subprocess) → usar só Python com requests."
-    },
-    {
-      "data": "2026-12-21",
-      "nota": "12:41: token presente (sandbox s0j0), Telegram OK. David respondeu «Opção 1» → criada só a 1 (💰 desafio 52 semanas, 67 s, 2D, carrossel 6); a 4 não foi feita. Frames 117 e 870 corrompidos no render → corrigidos com freezeframes. Pré-visualizações enviadas (msgs 110–118) + texto X. ATENÇÃO: «1 …» refere-se a 2026-12-21-1; «100k não» cancela o reel 2026-12-20-2. Calendário: hoje 16:41 reel 2026-12-20-2 + carrossel 2026-12-19-1; 22/12 reel 2026-12-21-1 + carrossel 2026-12-19-2; 23–25/12 carrosséis. NRF não publicou valor por pessoa em 2026 (não usar). Metricool 18/20 → não usado."
-    },
-    {
-      "data": "2026-12-21",
-      "nota": "16:41: token presente (sandbox s0j0), Telegram OK, sem mensagens novas do David. Publicados reel 2026-12-20-2 (primeiros 100k, IG DhN7ycoNJTn + FB 994608733489714) e carrossel 2026-12-19-1 (mapa 2027 com IA, IG DhN741FBbx_). Sem comentários por responder no IG. Aviso enviado no Telegram. Nada para as 21:41 além de ler mensagens. Próximo: 22/12 16:41 reel 2026-12-21-1 + carrossel 2026-12-19-2. Metricool 18/20 → não usado."
-    },
-    {
-      "data": "2026-12-21",
-      "nota": "21:41: token presente (sandbox s0j0), Telegram OK, sem mensagens novas do David. IG: 0 comentários nos últimos 12 posts; reel 2026-12-20-2 com 3 gostos em 5h. Nada por publicar hoje; nenhuma mensagem enviada. Próximo: 22/12 09:41 Top 5; 16:41 reel 2026-12-21-1 (IG+FB) + carrossel 2026-12-19-2 (IG). Metricool 18/20 → não usado."
-    },
-    {
-      "data": "2026-12-22",
-      "nota": "09:41: token recriado no workbench (sandbox facq; faltava nos 2 caminhos), Telegram OK, sem mensagens novas do David. Métricas IG lidas (reel primeiros 100k 3D: 326 views/287 alcance, o melhor de sempre). Pesquisa feita e Top 5 enviado (msg 120), recomendados 4 (🧠 $1.000 de 5 maneiras) e 1 (💰 calendário de compras). Melhoria: cena de gravação de ecrã no PriceThen. Hoje 16:41: reel 2026-12-21-1 (IG+FB) + carrossel 2026-12-19-2 (IG). Metricool 18/20 → não usado. Melhoria enviada ao David (msg 121, pede «ecrã sim/não»)."
-    },
-    {
-      "data": "2026-12-22",
-      "nota": "12:41: token presente (sandbox facq), Telegram OK, sem resposta do David ao Top 5 → criados os 2 recomendados: 2026-12-22-1 ($1.000 de 5 maneiras, 3D, 69 s, carrossel 5) e 2026-12-22-2 (melhor mês para comprar, 2D, 56 s, carrossel 4; PriceThen ganhou tipsList). Frames e slides verificados (badge sobreposto à nota corrigido com novo render). Pré-visualizações enviadas (msgs 122–133) + texto X. Calendário: hoje 16:41 reel 2026-12-21-1 + carrossel 2026-12-19-2; 23/12 reel 22-1 + carrossel 20-1; 24/12 reel 22-2 + carrossel 20-2; 25/12 carrossel 21-1; 26/12 carrossel 22-1; 27/12 carrossel 22-2. Metricool 18/20 → não usado."
-    }
-  ],
-  "melhorias": [
-    {
-      "data": "2026-12-03",
-      "feito": "Remotion: composição SwapList (cartões animados, contador, Bit no canto com anel que reage à voz, legendas)"
-    },
-    {
-      "data": "2026-12-03",
-      "feito": "Remotion: composição ChatLesson (conversa de telemóvel + conta + juros compostos) e ChatCarousel (5 slides)"
-    },
-    {
-      "data": "2026-12-03",
-      "feito": "Voz Kokoro TTS (am_michael, Apache-2.0, int8 CPU) é agora a voz por defeito em render_video.py/video_prep.py; Piper fica como reserva (LC_TTS=piper ou se o Kokoro falhar). Teste: posts/teste-kokoro (ChatLesson do post 3, 66 s). Enviado ao David para aprovar."
-    },
-    {
-      "data": "2026-12-03",
-      "feito": "David respondeu «Voz sim» no Telegram: Kokoro aprovado como voz por defeito."
-    },
-    {
-      "data": "2026-12-03",
-      "feito": "Remotion: composição PriceThen (preços então vs agora, barras, recibo, nota de $10 a encolher, curva de inflação) e PriceCarousel (5 slides)"
-    },
-    {
-      "data": "2026-12-07",
-      "feito": "PriceThen: cenas novas 'bars*' (barras horizontais) e 'tips' (dicas numeradas) + hookLimit; Still SubCarousel (carrossel com barras/dicas)"
-    },
-    {
-      "data": "2026-12-14",
-      "feito": "PriceThen: barras aceitam fmt 'pct' e o gancho funciona sem itens (para notícias de juros)."
-    },
-    {
-      "data": "2026-12-18",
-      "feito": "Remotion: composição Checklist (lista tapada → marca ponto a ponto, contador SCORE x/N, «comenta a tua pontuação») e Still ChecklistCarousel (capa + 1 ponto por slide + pontuação)."
-    },
-    {
-      "data": "2026-12-20",
-      "feito": "PriceThen/SubCarousel: barras com fmt 'yrs' (anos) e capa do SubCarousel sem itens (usa hookTag). Detetor de frames corrompidos (renders em paralelo geram ~100 frames partidos): renderizar SEMPRE um vídeo de cada vez e verificar; frames isolados corrigidos com ffmpeg freezeframes."
-    },
-    {
-      "data": "2026-12-21",
-      "feito": "Gravações reais de ecrã (melhoria 2): agente/gravar_ecra.py grava um site público em mp4 1080x1920 (scroll, destaque, zoom) a partir de um spec.json. Teste: posts/teste-gravacao-ecra (6 s, 30 s a gravar). Enviado ao David; falta aprovação dele e integrar como cena nas composições Remotion."
-    },
-    {
-      "data": "2026-12-21",
-      "feito": "PriceThen: cena 'tracker' (grelha de 52 semanas a encher, src/Tracker.tsx; keys = sincronizar com a voz), barras fmt 'usd0' (dólares sem cêntimos), gancho visível logo no 1.º frame quando há tracker; SubCarousel com slide de grelha em branco para guardar."
-    },
-    {
-      "data": "2026-12-22",
-      "feito": "Gravação real de ecrã integrada no Remotion: PriceThen aceita cenas 'screen*' com props screens [{file, title, label}] (telemóvel com mola, zoom lento, etiqueta REAL SCREEN); video_prep.py copia os mp4 para public/<id>/screenN.mp4. Teste: posts/teste-gravacao-ecra/cena_remotion.png. Enviado ao David."
-    },
-    {
-      "data": "2026-12-22",
-      "feito": "PriceThen/SubCarousel: tipsList (várias cenas de dicas 'tips','tips2'… com numeração contínua) para listas maiores (ex.: calendário de compras de 6 meses)."
-    }
-  ],
-  "testes_canto": [
-    {
-      "post": "2026-12-03-2",
-      "cantos": [
-        "br",
-        "bl"
-      ],
-      "nota": "alterna por cena"
-    },
-    {
-      "post": "2026-12-03-3",
-      "cantos": [
-        "br",
-        "bl"
-      ],
-      "nota": "alterna por cena; Bit a falar (catálogo novo)"
-    },
-    {
-      "post": "2026-12-03-4",
-      "cantos": [
-        "bl",
-        "br"
-      ],
-      "nota": "alterna por cena; começa à esquerda"
-    },
-    {
-      "post": "2026-12-07-1",
-      "cantos": [
-        "br",
-        "bl"
-      ],
-      "nota": "alterna por cena; PriceThen com barras+dicas"
-    },
-    {
-      "post": "2026-12-14-1",
-      "cantos": [
-        "bl",
-        "br"
-      ],
-      "nota": "SwapList IA local"
-    },
-    {
-      "post": "2026-12-14-2",
-      "cantos": [
-        "br",
-        "bl"
-      ],
-      "nota": "PriceThen só barras (formato % novo)"
-    },
-    {
-      "post": "2026-12-18-1",
-      "cantos": [
-        "br",
-        "bl"
-      ],
-      "nota": "SwapList com Bit 3D"
-    },
-    {
-      "post": "2026-12-18-2",
-      "cantos": [
-        "bl"
-      ],
-      "nota": "Checklist, só canto esquerdo"
-    },
-    {
-      "post": "2026-12-19-1",
-      "cantos": [
-        "bl",
-        "br"
-      ],
-      "nota": "ChatLesson com IA, Bit 3D"
-    },
-    {
-      "post": "2026-12-19-2",
-      "cantos": [
-        "br",
-        "bl"
-      ],
-      "nota": "TwoFriends corrida de 2 linhas"
-    },
-    {
-      "post": "2026-12-20-1",
-      "cantos": [
-        "bl",
-        "br"
-      ],
-      "nota": "SwapList IA 2D"
-    },
-    {
-      "post": "2026-12-20-2",
-      "cantos": [
-        "br",
-        "bl"
-      ],
-      "nota": "PriceThen anos até cada 100k, 3D"
-    },
-    {
-      "post": "2026-12-21-1",
-      "cantos": [
-        "bl",
-        "br"
-      ],
-      "nota": "PriceThen com grelha de 52 semanas, 2D"
-    },
-    {
-      "post": "2026-12-22-1",
-      "cantos": [
-        "br",
-        "bl"
-      ],
-      "nota": "PriceThen barras $1.000 de 5 maneiras, 3D"
-    },
-    {
-      "post": "2026-12-22-2",
-      "cantos": [
-        "bl"
-      ],
-      "nota": "PriceThen 2 cenas de dicas (calendário de compras), 2D"
-    }
-  ],
-  "pendente": [
-    {
-      "tarefa": "PRIORIDADE (David, 07/12): quando ele estiver no PC, pôr TODAS as redes a publicar de graça e sem limite, para deixar de depender do Metricool (20/mês). Lista: YouTube e Pinterest no Composio (alias lifeconomics, canal/conta da Lifeconomics); Threads pela API grátis da Meta (app de programador); TikTok pela Content Posting API (app de programador; sem auditoria da TikTok os posts saem só privados → pedir auditoria ou usar rascunho/inbox). Na 1.ª conversa com ele ao PC, lembrar-lhe isto logo no início.",
-      "quando": "próxima vez que o David estiver ao PC"
-    },
-    {
-      "tarefa": "publicar carrossel 2026-12-19-2 no IG (slide_1..5.jpg)",
-      "quando": "2026-12-22 16:41"
-    },
-    {
-      "tarefa": "publicar reel 2026-12-21-1 (IG+FB)",
-      "quando": "2026-12-22 16:41",
-      "nota": "salvo «1 não»; com carrossel 2026-12-19-2"
-    },
-    {
-      "tarefa": "publicar carrossel 2026-12-20-1 no IG (slide_1..4.jpg)",
-      "quando": "2026-12-23 16:41",
-      "nota": "com reel 2026-12-22-1"
-    },
-    {
-      "tarefa": "publicar carrossel 2026-12-20-2 no IG (slide_1..5.jpg)",
-      "quando": "2026-12-24 16:41",
-      "nota": "com reel 2026-12-22-2"
-    },
-    {
-      "tarefa": "publicar carrossel 2026-12-21-1 no IG (slide_1..6.jpg)",
-      "quando": "2026-12-25 16:41"
-    },
-    {
-      "tarefa": "publicar reel 2026-12-22-1 (IG+FB)",
-      "quando": "2026-12-23 16:41"
-    },
-    {
-      "tarefa": "publicar reel 2026-12-22-2 (IG+FB)",
-      "quando": "2026-12-24 16:41"
-    },
-    {
-      "tarefa": "publicar carrossel 2026-12-22-1 no IG (slide_1..5.jpg)",
-      "quando": "2026-12-26 16:41"
-    },
-    {
-      "tarefa": "publicar carrossel 2026-12-22-2 no IG (slide_1..4.jpg)",
-      "quando": "2026-12-27 16:41"
-    }
-  ],
-  "temas_publicados": [
-    {
-      "data": "2026-12-02",
-      "pilar": "apresentação",
-      "formato": "imagem",
-      "proposta": "001"
-    },
-    {
-      "data": "2026-12-03",
-      "pilar": "IA e apps",
-      "formato": "reel",
-      "proposta": "2026-12-03-1"
-    },
-    {
-      "data": "2026-12-03",
-      "pilar": "poupar",
-      "formato": "reel+carrossel",
-      "proposta": "2026-12-03-2"
-    },
-    {
-      "data": "2026-12-03",
-      "pilar": "mentalidade",
-      "formato": "reel+carrossel+pin",
-      "proposta": "2026-12-03-3"
-    },
-    {
-      "data": "2026-12-03",
-      "pilar": "investir",
-      "formato": "reel+carrossel+pin",
-      "proposta": "2026-12-03-4"
-    },
-    {
-      "data": "2026-12-07",
-      "pilar": "poupar",
-      "formato": "reel",
-      "proposta": "2026-12-07-1"
-    },
-    {
-      "data": "2026-12-10",
-      "pilar": "poupar",
-      "formato": "carrossel",
-      "proposta": "2026-12-07-1"
-    },
-    {
-      "data": "2026-12-16",
-      "pilar": "investir",
-      "formato": "reel",
-      "proposta": "2026-12-14-2"
-    },
-    {
-      "data": "2026-12-17",
-      "pilar": "IA e apps",
-      "formato": "reel",
-      "proposta": "2026-12-14-1"
-    },
-    {
-      "data": "2026-12-18",
-      "pilar": "poupar",
-      "formato": "reel",
-      "proposta": "2026-12-18-1"
-    },
-    {
-      "data": "2026-12-19",
-      "pilar": "mentalidade",
-      "formato": "reel",
-      "proposta": "2026-12-18-2"
-    },
-    {
-      "data": "2026-12-19",
-      "pilar": "poupar",
-      "formato": "carrossel",
-      "proposta": "2026-12-18-1"
-    },
-    {
-      "data": "2026-12-19",
-      "pilar": "ia",
-      "formato": "reel",
-      "proposta": "2026-12-19-1"
-    },
-    {
-      "data": "2026-12-20",
-      "pilar": "investir",
-      "formato": "reel",
-      "proposta": "2026-12-19-2"
-    },
-    {
-      "data": "2026-12-20",
-      "pilar": "mentalidade",
-      "formato": "carrossel",
-      "proposta": "2026-12-18-2"
-    },
-    {
-      "data": "2026-12-20",
-      "pilar": "ia/poupar",
-      "formato": "reel",
-      "proposta": "2026-12-20-1"
-    },
-    {
-      "data": "2026-12-21",
-      "pilar": "investir",
-      "formato": "reel",
-      "proposta": "2026-12-20-2"
-    },
-    {
-      "data": "2026-12-21",
-      "pilar": "ia",
-      "formato": "carrossel",
-      "proposta": "2026-12-19-1"
-    }
-  ],
-  "desempenho": {
-    "atualizado": "2026-12-22",
-    "instagram": [
-      {
-        "link": "https://www.instagram.com/reel/DhDokTDhVwW/",
-        "tipo": "reel",
-        "views": 108,
-        "reach": 102,
-        "saved": 1,
-        "shares": 0
-      },
-      {
-        "link": "https://www.instagram.com/reel/DhAwf6FTsNx/",
-        "tipo": "reel",
-        "views": 7,
-        "reach": 7,
-        "saved": 0,
-        "shares": 0
-      },
-      {
-        "link": "https://www.instagram.com/p/Dgxm-58odiz/",
-        "tipo": "carrossel",
-        "views": 7,
-        "reach": 2,
-        "saved": 0,
-        "shares": 0,
-        "likes": 1
-      },
-      {
-        "link": "https://www.instagram.com/p/DgvCKqUoa9c/",
-        "tipo": "carrossel",
-        "views": 6,
-        "reach": 3,
-        "saved": 0,
-        "shares": 0
-      },
-      {
-        "link": "https://www.instagram.com/p/DgsdYdQFGAY/",
-        "tipo": "carrossel",
-        "views": 2,
-        "reach": 2,
-        "saved": 0,
-        "shares": 0
-      },
-      {
-        "link": "https://www.instagram.com/p/Dgqa6pinTID/",
-        "tipo": "carrossel",
-        "views": 4,
-        "reach": 3,
-        "saved": 0,
-        "shares": 0
-      },
-      {
-        "link": "https://www.instagram.com/reel/Dgp4myvKQWO/",
-        "tipo": "reel",
-        "views": 27,
-        "reach": 24,
-        "saved": 0,
-        "shares": 0
-      },
-      {
-        "link": "https://www.instagram.com/reel/DggE-gLtxcY/",
-        "tipo": "reel",
-        "views": 38,
-        "reach": 35,
-        "saved": 0,
-        "shares": 0
-      },
-      {
-        "link": "https://www.instagram.com/reel/DgflauvxpZm/",
-        "tipo": "reel",
-        "views": 11,
-        "reach": 9,
-        "saved": 0,
-        "shares": 0
-      },
-      {
-        "link": "https://www.instagram.com/reel/Dgd54iChQGq/",
-        "tipo": "reel",
-        "views": 26,
-        "reach": 10,
-        "saved": 3,
-        "shares": 0
-      },
-      {
-        "link": "https://www.instagram.com/reel/Dgd1_RbBOHf/",
-        "tipo": "reel",
-        "views": 8,
-        "reach": 5,
-        "saved": 0,
-        "shares": 0
-      },
-      {
-        "link": "https://www.instagram.com/p/DgdyInRCPOi/",
-        "tipo": "imagem",
-        "views": 10,
-        "reach": 3,
-        "saved": 0,
-        "shares": 0
-      }
-    ],
-    "resumo": "07/12: conta parada desde 03/12 (2 seguidores). Inflação (PriceThen, 📈) é o reel com mais alcance (35); SwapList (💰) o único com guardados (3). Ajuste: mais comparações de preços/números chocantes e listas pago→grátis.",
-    "seguidores_ig": 2,
-    "decisao_2026-12-07": "Mais comparação de preços (PriceThen, melhor alcance) e números chocantes no 1.º frame; 🤖 sem referência forte esta semana → não forçar.",
-    "decisao_2026-12-08": "Reel Netflix (PriceThen) 23 de alcance em 17h, 2.º melhor; carrossel quase sem alcance (1). Manter reels de comparação de preços; carrosséis só como complemento. Sem Top 5 hoje (sem token do Telegram).",
-    "decisao_2026-12-09": "IG: 0 gostos/coment. em todos os posts (8); carrosséis 07/12 e 08/12 sem interação. Manter reels de comparação de preços. Sem Top 5 hoje (sem token do Telegram).",
-    "decisao_2026-12-10": "Sem dados novos relevantes (carrosséis IG 0–3 views, 2 seguidores); reels continuam muito acima dos carrosséis → priorizar reels quando o Telegram voltar.",
-    "decisao_2026-12-13": "Sem dados novos (métricas IG iguais a 12/12; conta parada desde 10/12). Manter prioridade a reels de comparação de preços quando o Telegram voltar. Sem Top 5 (sem token).",
-    "decisao_2026-12-14": "Sem dados novos (métricas IG iguais; conta parada desde 10/12). Manter prioridade a reels de comparação de preços quando o Telegram voltar. Sem Top 5 (sem token). 12:55: token de volta; Top 5 puxa 🤖 e 📈 (sem posts desde 03/12; últimos 3 foram 💰).",
-    "decisao_2026-12-15": "Sem dados novos (métricas IG iguais a 13/12; nada publicado desde 10/12). Manter prioridade a reels. Sem Top 5 (sem token do Telegram).",
-    "decisao_2026-12-16": "Sem dados novos (métricas IG iguais a 15/12; nada publicado desde 10/12). Manter prioridade a reels. Sem Top 5 (sem token do Telegram).",
-    "decisao_2026-12-17": "Reel da Fed (📈, PriceThen) com 6 views/6 de alcance em ~20h, abaixo dos outros reels de preços (24–35 de alcance); cedo para concluir. Restantes posts iguais. Hoje sai 🤖 (IA local), pilar sem posts desde 03/12. Sem Top 5 (sem token do Telegram).",
-    "decisao_2026-12-18": "IA local grátis (SwapList, 2D, Bit bl/br) é o melhor reel: 108 views/102 alcance em 17h vs Fed 7 → mais pago→grátis com IA; notícias de juros rendem pouco. 12:41: Telegram de volta (token recriado). Top 5 enviado; feitos 💰 swaps de apps do dia a dia (SwapList, Bit 3D para comparar com o 2D) e 🧠 checklist 2027 (formato novo, puxa comentários).",
-    "decisao_2026-12-19": "Swaps 3D (18/12): 10 views/8 alcance em 17h vs IA local 2D 108/102 → 1.º dado a favor do 2D (ou do tema IA); próximo reel em 2D para confirmar. Top 5 puxa 🤖 e 📈 (atrasados); 🧠 sai hoje.",
-    "decisao_2026-12-20": "2D continua à frente: checklist 2D 23 views/22 alcance em 17h vs mapa IA 3D 13/12 e swaps 3D 15/13; IA local 2D (108) segue o melhor → próximos reels em 2D e formato pago→grátis com IA. Carrosséis rendem quase nada (1–7 views) → prioridade a reels. Top 5 recomenda 5 (💰/🤖 swaps de IA) e 1 (📈 primeiros 100k).",
-    "decisao_2026-12-21": "2D vs 3D ainda sem conclusão: mapa IA 3D subiu para 33 views/32 alcance e checklist 2D para 29/28 (parecidos); a vantagem do 2D vinha só do reel IA local (108/102), que pode ser do tema. Swaps IA 2D 16/15 em 12h, Alex vs Sam 2D 17/17 em 17h. Carrosséis quase a zero (0-7 views) → reels primeiro. Equilíbrio: 7 dias com 3 reels 🤖 e só 1 💰 e 1 🧠 → recomendados 1 (💰 desafio de poupança) e 4 (🧠 rendimento por idade).",
-    "decisao_2026-12-22": "Reel 'primeiros 100k' (📈, 3D, PriceThen barras) chegou a 326 views/287 alcance em 17h — 3x o melhor anterior → mais barras/comparações de números e 3D nos ganchos de investir. Carrosséis continuam 0–7 → reels primeiro. 🤖 acima do alvo (4/10 em 7 dias) → recomendados 4 (🧠/📈 $1.000 de 5 maneiras) e 1 (💰 calendário de compras)."
+  {
+   "id": "2026-12-03-3",
+   "data": "2026-12-03",
+   "n": 2,
+   "top5_n": 2,
+   "pasta": "posts/2026-12-03-3-kid-console-deal",
+   "tipo": "video+carrossel",
+   "titulo": "My son tried to get me to buy him a $300 console",
+   "pilar": "mentalidade",
+   "inspiracao": "reel marktilbury DfXQut_u1Ow (Son Tries To Trick Millionaire Dad, 1,2M views)",
+   "estado": "publicada (IG reel 03/12, IG carrossel 08/12; Metricool 03/12)",
+   "aprovada_por": "David no chat (03/12 ~07h48: «Opção 2»); Telegram «Opção 2 tudo» + «Gosto siga.»",
+   "formatos": [
+    "reel",
+    "carrossel",
+    "imagem",
+    "x"
+   ],
+   "carrossel": [
+    "posts/2026-12-03-3-kid-console-deal/slide_1.jpg",
+    "posts/2026-12-03-3-kid-console-deal/slide_2.jpg",
+    "posts/2026-12-03-3-kid-console-deal/slide_3.jpg",
+    "posts/2026-12-03-3-kid-console-deal/slide_4.jpg",
+    "posts/2026-12-03-3-kid-console-deal/slide_5.jpg"
+   ]
   },
-  "top5": [
-    {
-      "data": "2026-12-18",
-      "n": 1,
-      "pilar": "💰 poupar",
-      "link": "https://www.instagram.com/reel/Dg0WlNuxJiG/",
-      "conta": "@augustoiago.js",
-      "numeros": "32,9k views, 1,2k gostos, 379 coment.",
-      "porque": "pago→grátis",
-      "como_melhorar": "apps do dia a dia com preços oficiais verificados"
-    },
-    {
-      "data": "2026-12-18",
-      "n": 2,
-      "pilar": "🧠 mentalidade",
-      "link": "https://www.instagram.com/reel/Dg0mvVeuf_N/",
-      "conta": "@humphreytalks",
-      "numeros": "124,7k views, 2,4k gostos, 199 coment.",
-      "porque": "checklist + diz a tua pontuação",
-      "como_melhorar": "pontuação animada + carrossel"
-    },
-    {
-      "data": "2026-12-18",
-      "n": 3,
-      "pilar": "📈 investir/números",
-      "link": "https://www.instagram.com/reel/Dg8U17FNs6y/",
-      "conta": "@humphreytalks",
-      "numeros": "120,6k views, 1,3k gostos",
-      "porque": "rendimento por idade",
-      "como_melhorar": "dados BLS"
-    },
-    {
-      "data": "2026-12-18",
-      "n": 4,
-      "pilar": "💰 poupar/dívidas",
-      "link": "https://www.instagram.com/reel/DhBW90whh0S/",
-      "conta": "@humphreytalks",
-      "numeros": "115k views, 3,2k gostos",
-      "porque": "usava vs não tocava",
-      "como_melhorar": "características em vez de marcas"
-    },
-    {
-      "data": "2026-12-18",
-      "n": 5,
-      "pilar": "🤖 IA",
-      "link": "https://www.instagram.com/reel/Dg4GwupvqeP/",
-      "conta": "@nick_saraev",
-      "numeros": "263,6k views, 7,1k coment.",
-      "porque": "grátis + comenta X",
-      "como_melhorar": "só ferramentas legítimas + poupança"
-    },
-    {
-      "data": "2026-12-19",
-      "n": 1,
-      "pilar": "🤖 IA",
-      "link": "https://www.instagram.com/reel/DhBEhTHhtTX/",
-      "conta": "@dini_inabottle",
-      "numeros": "16,6k views, 416 gostos, 473 coment.",
-      "porque": "metas 2027 → mapa do dinheiro com IA + comenta MONEY",
-      "como_melhorar": "prompt inteiro no ecrã + exemplo em dólares"
-    },
-    {
-      "data": "2026-12-19",
-      "n": 2,
-      "pilar": "📈 investir",
-      "link": "https://www.instagram.com/reel/DgilETdSA-c/",
-      "conta": "@humphreytalks",
-      "numeros": "49k views, 933 gostos",
-      "porque": "2 amigos, começos diferentes",
-      "como_melhorar": "contas verificadas + gráfico animado"
-    },
-    {
-      "data": "2026-12-19",
-      "n": 3,
-      "pilar": "🧠 mentalidade",
-      "link": "https://www.instagram.com/reel/DgliKEPPOB9/",
-      "conta": "@dreamnowfinancials",
-      "numeros": "908k views, 60k gostos, 4,7k coment.",
-      "porque": "4 níveis + em qual estás?",
-      "como_melhorar": "60 s + passo seguinte por nível"
-    },
-    {
-      "data": "2026-12-19",
-      "n": 4,
-      "pilar": "🤖 IA",
-      "link": "https://www.instagram.com/reel/DhHhPTyh-hP/",
-      "conta": "@mavgpt",
-      "numeros": "18,9k views, 134 gostos",
-      "porque": "pago→grátis em IA",
-      "como_melhorar": "limites oficiais dos planos grátis"
-    },
-    {
-      "data": "2026-12-19",
-      "n": 5,
-      "pilar": "📈 investir",
-      "link": "https://www.instagram.com/reel/Dgn7qpkhbAg/",
-      "conta": "@humphreytalks",
-      "numeros": "158k views, 2,2k gostos",
-      "porque": "notícia: bolsa 23h/dia",
-      "como_melhorar": "o que muda a longo prazo"
-    },
-    {
-      "data": "2026-12-20",
-      "n": 1,
-      "pilar": "📈 investir",
-      "link": "https://www.instagram.com/reel/Dg6e_9YRk9S/",
-      "conta": "@themarkethustle",
-      "numeros": "96,3k views, 963 gostos, 35 coment.",
-      "porque": "os primeiros 100k são os mais difíceis (gráfico)",
-      "como_melhorar": "contas verificadas + barras animadas 100k→1M"
-    },
-    {
-      "data": "2026-12-20",
-      "n": 2,
-      "pilar": "🤖💰 IA/poupar",
-      "link": "https://www.instagram.com/reel/Dg7JP01BY8v/",
-      "conta": "@mindhermoney_",
-      "numeros": "3k views, 59 coment.",
-      "porque": "5 coisas que a IA faz grátis + comenta KEEP",
-      "como_melhorar": "prompts no ecrã + poupança/ano"
-    },
-    {
-      "data": "2026-12-20",
-      "n": 3,
-      "pilar": "🧠 mentalidade",
-      "link": "https://www.tiktok.com/@tipsywealth/video/7721056619907271942",
-      "conta": "@tipsywealth",
-      "numeros": "8,4k views, 664 gostos, 219 guardados",
-      "porque": "5 hábitos para 2027",
-      "como_melhorar": "número concreto por hábito"
-    },
-    {
-      "data": "2026-12-20",
-      "n": 4,
-      "pilar": "🧠 mentalidade",
-      "link": "https://www.tiktok.com/@pwkglobal/video/7719143372895620372",
-      "conta": "@pwkglobal",
-      "numeros": "8,8k views, 89 partilhas, 172 guardados",
-      "porque": "7 decisões antes de 2027",
-      "como_melhorar": "60 s, 1 decisão por cena"
-    },
-    {
-      "data": "2026-12-20",
-      "n": 5,
-      "pilar": "🤖💰 IA/poupar",
-      "link": "https://www.instagram.com/reel/DhIZgTtvzju/",
-      "conta": "@editorsinventory",
-      "numeros": "3,3k views, 34 gostos",
-      "porque": "$114/mês em IA → alternativas grátis",
-      "como_melhorar": "SwapList 2D, só planos grátis oficiais"
-    },
-    {
-      "data": "2026-12-21",
-      "n": 1,
-      "pilar": "💰 poupar",
-      "link": "https://www.tiktok.com/@money_mindset_you/video/7719892085553466645",
-      "conta": "@money_mindset_you",
-      "numeros": "531,6k views, 9,6k gostos, 6,4k partilhas, 8,9k guardados (7 s)",
-      "porque": "desafio de poupança para guardar e enviar ao parceiro",
-      "como_melhorar": "$20/semana = $1.040 até ao Natal de 2027, contador animado"
-    },
-    {
-      "data": "2026-12-21",
-      "n": 2,
-      "pilar": "💰 poupar",
-      "link": "https://www.instagram.com/reel/DhEIa1dhgPN/",
-      "conta": "@marktilbury",
-      "numeros": "240,4k views, 5,6k gostos, 74 coment.",
-      "porque": "custo vs preço de um produto conhecido",
-      "como_melhorar": "4 coisas do dia a dia com fontes + poupança a fazer em casa"
-    },
-    {
-      "data": "2026-12-21",
-      "n": 3,
-      "pilar": "🤖 IA",
-      "link": "https://www.tiktok.com/@olegxyz/video/7719948679527812373",
-      "conta": "@olegxyz",
-      "numeros": "36k views, 1,6k gostos, 2,2k guardados (46 s)",
-      "porque": "cancela as subscrições + lista grátis",
-      "como_melhorar": "menos ferramentas, limites reais, poupança/ano"
-    },
-    {
-      "data": "2026-12-21",
-      "n": 4,
-      "pilar": "🧠 mentalidade",
-      "link": "https://www.instagram.com/reel/Dg8U17FNs6y/",
-      "conta": "@humphreytalks",
-      "numeros": "130,3k views, 1,4k gostos, 90 coment.",
-      "porque": "rendimento por idade: comparação",
-      "como_melhorar": "dados oficiais dos EUA em barras + passo seguinte"
-    },
-    {
-      "data": "2026-12-21",
-      "n": 5,
-      "pilar": "🧠 mentalidade",
-      "link": "https://www.tiktok.com/@carrr_uhhh/video/7721020586264235295",
-      "conta": "@carrr_uhhh",
-      "numeros": "47,2k views, 3,3k gostos, 461 guardados (102 s)",
-      "porque": "regras simples de low buy 2027",
-      "como_melhorar": "5 regras em 60 s, cada uma com um número"
-    },
-    {
-      "data": "2026-12-22",
-      "n": 1,
-      "pilar": "💰 poupar",
-      "link": "https://www.tiktok.com/@mrwalterchao/video/7721114090936044813",
-      "conta": "@mrwalterchao",
-      "numeros": "398k views, 35,6k gostos, 11,6k partilhas, 21,3k guardados (85 s)",
-      "porque": "melhor altura para comprar carro/TV/iPhone — lista para guardar",
-      "como_melhorar": "calendário 2027 mês a mês com fontes, Bit a apontar"
-    },
-    {
-      "data": "2026-12-22",
-      "n": 2,
-      "pilar": "💰 poupar",
-      "link": "https://www.tiktok.com/@businesswithnoah/video/7721014536270073101",
-      "conta": "@businesswithnoah",
-      "numeros": "490k views, 69,1k gostos, 8,9k partilhas, 22,3k guardados (64 s)",
-      "porque": "códigos secretos nos preços da Costco",
-      "como_melhorar": "códigos explicados: verdade vs mito"
-    },
-    {
-      "data": "2026-12-22",
-      "n": 3,
-      "pilar": "📈 investir",
-      "link": "https://www.tiktok.com/@tradionlabs/video/7720867654570970381",
-      "conta": "@tradionlabs",
-      "numeros": "127k views, 9,9k gostos, 4,9k guardados (52 s)",
-      "porque": "matemática de $1.000/mês em dividendos",
-      "como_melhorar": "quanto é preciso a 2/4/6% em barras + anos a $500/mês"
-    },
-    {
-      "data": "2026-12-22",
-      "n": 4,
-      "pilar": "🧠 mentalidade",
-      "link": "https://www.tiktok.com/@steven/video/7721684787919850774",
-      "conta": "@steven",
-      "numeros": "1,95M views, 124k gostos, 9,7k partilhas, 50,1k guardados (125 s)",
-      "porque": "o que farias com $1.000? (debate)",
-      "como_melhorar": "$1.000 de 5 maneiras ao fim de 10 anos, barras com fontes"
-    },
-    {
-      "data": "2026-12-22",
-      "n": 5,
-      "pilar": "🤖 IA",
-      "link": "https://www.tiktok.com/@beautyofanaquarius/video/7720009645288410382",
-      "conta": "@beautyofanaquarius",
-      "numeros": "35,9k views, 2,9k gostos, 1,6k guardados (13 s)",
-      "porque": "painel de dinheiro 2027 feito com ChatGPT",
-      "como_melhorar": "1 prompt grátis → painel, gravação real de ecrã"
-    }
-  ],
-  "top5_enviado": {
-    "data": "2026-12-22",
-    "telegram_msg_id": 120,
-    "recomendados": [
-      4,
-      1
-    ],
-    "prazo": "12:41"
+  {
+   "id": "2026-12-03-4",
+   "data": "2026-12-03",
+   "n": 1,
+   "top5_n": 1,
+   "pasta": "posts/2026-12-03-4-inflation-1990",
+   "tipo": "video+carrossel",
+   "titulo": "$10 in 1990 vs $10 today",
+   "pilar": "investir",
+   "inspiracao": "reel marktilbury Deru4c2ujg- (16,7M views)",
+   "estado": "publicada (IG reel 21:19; Metricool 21:40–21:50); IG carrossel pendente 6/12",
+   "pedido": "David no chat (03/12 ~21h): fazer post novo agora, escolheu Inflação; manter carrosséis repetidos 4/12 e 5/12",
+   "formatos": [
+    "reel",
+    "carrossel",
+    "imagem",
+    "x"
+   ],
+   "carrossel": [
+    "posts/2026-12-03-4-inflation-1990/slide_1.jpg",
+    "posts/2026-12-03-4-inflation-1990/slide_2.jpg",
+    "posts/2026-12-03-4-inflation-1990/slide_3.jpg",
+    "posts/2026-12-03-4-inflation-1990/slide_4.jpg",
+    "posts/2026-12-03-4-inflation-1990/slide_5.jpg"
+   ],
+   "aprovada_por": "David no chat (03/12 ~21h20: «sim a tudo, manda para todas as redes»)"
   },
-  "voz": "kokoro",
-  "testes_estilo": [
-    {
-      "post": "2026-12-14-1",
-      "estilo": "2d"
-    },
-    {
-      "post": "2026-12-18-1",
-      "estilo": "3d"
-    },
-    {
-      "post": "2026-12-18-2",
-      "estilo": "2d"
-    },
-    {
-      "post": "2026-12-19-1",
-      "estilo": "3d"
-    },
-    {
-      "post": "2026-12-19-2",
-      "estilo": "2d"
-    },
-    {
-      "post": "2026-12-20-1",
-      "estilo": "2d"
-    },
-    {
-      "post": "2026-12-20-2",
-      "estilo": "3d"
-    },
-    {
-      "post": "2026-12-21-1",
-      "estilo": "2d"
-    },
-    {
-      "post": "2026-12-22-1",
-      "estilo": "3d"
-    },
-    {
-      "post": "2026-12-22-2",
-      "estilo": "2d"
-    }
-  ]
+  {
+   "id": "2026-12-07-1",
+   "data": "2026-12-07",
+   "n": 1,
+   "top5_n": 1,
+   "pasta": "posts/2026-12-07-1-netflix-price",
+   "tipo": "video+carrossel",
+   "titulo": "Netflix was $7.99. Now it's $19.99.",
+   "pilar": "poupar",
+   "inspiracao": "reel marktilbury Dgf5TMoBPax (A Warning to ALL NETFLIX USERS, 191k views)",
+   "estado": "publicada: IG reel + FB reel (07/12 16:45); IG carrossel noutro dia; X enviado ao David; IG carrossel publicado 10/12 16:44",
+   "aprovada_por": "David no Telegram 07/12 10:31 UTC: «1 tudo»",
+   "formatos": [
+    "reel",
+    "carrossel",
+    "imagem",
+    "x"
+   ],
+   "carrossel": [
+    "posts/2026-12-07-1-netflix-price/slide_1.jpg",
+    "posts/2026-12-07-1-netflix-price/slide_2.jpg",
+    "posts/2026-12-07-1-netflix-price/slide_3.jpg",
+    "posts/2026-12-07-1-netflix-price/slide_4.jpg",
+    "posts/2026-12-07-1-netflix-price/slide_5.jpg"
+   ],
+   "fontes": "help.netflix.com/en/node/24926 ($19.99/$8.99 US), cabletv.com histórico ($7.99 em 2011), BLS CPI (fator ~1,49 2011→2026)"
+  },
+  {
+   "id": "2026-12-14-1",
+   "data": "2026-12-14",
+   "n": 1,
+   "top5_n": 1,
+   "pasta": "posts/2026-12-14-1-free-local-ai",
+   "tipo": "video",
+   "titulo": "Stop paying $47 a month for AI tools",
+   "pilar": "IA e apps",
+   "inspiracao": "reel nick_saraev DgxiQ39hp06 (286k views)",
+   "estado": "publicada: IG reel + FB reel (17/12 16:43)",
+   "aprovada_por": "David na conversa do Claude 16/12 ~13:55: «Tudo aprovado siga» (Fed hoje, IA local amanhã; IG + FB)",
+   "formatos": [
+    "reel"
+   ],
+   "caption": "You can run AI on your own computer for free. 3 swaps:\n\n1) ChatGPT Plus ($20/mo) → Ollama\n2) Otter Pro ($16.99/mo) → Whisper\n3) GitHub Copilot Pro ($10/mo) → Continue + Ollama\n\n≈$564 a year back. Honest note: local models are smaller than the top paid ones, but for drafts, notes and code help they do the job. 16 GB RAM recommended.\n\nSave this for later 💾\n\n#ai #freeai #ollama #moneytips #personalfinance #savemoney #productivity"
+  },
+  {
+   "id": "2026-12-14-2",
+   "data": "2026-12-14",
+   "n": 2,
+   "top5_n": 2,
+   "pasta": "posts/2026-12-14-2-fed-rate-hike",
+   "tipo": "video",
+   "titulo": "The Fed just raised rates. Here's what it costs you.",
+   "pilar": "investir",
+   "inspiracao": "reel humphreytalks DgvWHrjBMLo (212k views)",
+   "estado": "publicada: IG reel + FB reel (16/12 13:55)",
+   "aprovada_por": "David na conversa do Claude 16/12 ~13:55: «Tudo aprovado siga» (Fed hoje, IA local amanhã; IG + FB)",
+   "formatos": [
+    "reel"
+   ],
+   "fontes": [
+    "federalreserve.gov monetary20261209a (+0,25 → 4–4,25%)",
+    "FRED DPRIME (6,75 jan → 7,00 out)",
+    "FRED TERMCBCCINTNS 22,36% (ago 2026)"
+   ],
+   "caption": "The Fed raised rates again on Dec 9: 4.00–4.25%, the second hike of 2026.\n\nWhat it means in dollars:\n• Prime rate (what most cards follow): 6.75% → ~7.25% this year\n• $6,000 on a card at the average 22.36% APR ≈ $1,342/yr in interest\n• This year's hikes add only ~$30 of that\n\nThe hike is small. The APR isn't.\n\n3 moves: pay the highest APR first, check 0% balance transfers (watch the fee), move idle cash to high-yield savings.\n\nEducation, not financial advice. Sources: Federal Reserve, FRED.\n\n#fed #interestrates #creditcard #personalfinance #moneytips #debtfree"
+  },
+  {
+   "id": "2026-12-18-1",
+   "data": "2026-12-18",
+   "n": 1,
+   "top5_n": 1,
+   "pasta": "posts/2026-12-18-1-everyday-free-swaps",
+   "tipo": "video+carrossel",
+   "titulo": "4 subscriptions I'd swap for free ones",
+   "pilar": "poupar",
+   "inspiracao": "reel augustoiago.js Dg0WlNuxJiG (32,9k views)",
+   "estado": "publicada: IG reel + FB reel (18/12), IG carrossel (19/12 16:45)",
+   "aprovada_por": "David no Telegram 18/12 15:22: «Opção 1»",
+   "formatos": [
+    "reel",
+    "carrossel"
+   ],
+   "estilo": "3d",
+   "fontes": [
+    "adobe.com Photoshop US$22.99/mo",
+    "microsoft.com M365 Personal US$9.99/mo",
+    "headspace.com US$12.99/mo",
+    "Audible Premium Plus US$14.95/mo",
+    "meditofoundation.org"
+   ],
+   "caption": "4 subscriptions I'd swap for free ones 👇\n\n• Photoshop $22.99/mo → Photopea (free in your browser, opens PSD files; has ads) or GIMP\n• Audible Premium Plus $14.95/mo → Libby (free audiobooks with a library card; popular titles can have a waitlist)\n• Headspace $12.99/mo → Medito (nonprofit, 100% free, no ads)\n• Microsoft 365 Personal $9.99/mo → LibreOffice (free, open source, opens Word/Excel files)\n\n$60.92 a month ≈ $731 a year back in your pocket.\n\nUS prices from the official sites. Not sponsored.\n\nSave this for later 💾\n\n#savemoney #freeapps #subscriptions #moneytips #personalfinance #frugalliving #opensource"
+  },
+  {
+   "id": "2026-12-18-2",
+   "data": "2026-12-18",
+   "n": 2,
+   "top5_n": 2,
+   "pasta": "posts/2026-12-18-2-money-checklist-2027",
+   "tipo": "video+carrossel",
+   "titulo": "Do 3 of these 5 in 2027?",
+   "pilar": "mentalidade",
+   "inspiracao": "reel humphreytalks Dg0mvVeuf_N (124,7k views)",
+   "estado": "publicada: IG reel + FB reel (19/12 16:44); IG carrossel (20/12 16:46)",
+   "aprovada_por": "recomendada; autorização permanente do David (18/12) para publicar as 2 recomendadas se não responder; David «Siga» no Telegram 19/12 13:28",
+   "formatos": [
+    "reel",
+    "carrossel"
+   ],
+   "estilo": "2d",
+   "caption": "Do 3 of these 5 in 2027? Then you're doing great with money ✅\n\n1. 3+ months of expenses saved\n2. Credit card paid in full every month\n3. Full employer 401(k) match\n4. Investing ~15% for retirement\n5. You know where every dollar goes\n\nWhat's your score? Comment it below 👇\n\nEducation, not financial advice.\n\n#personalfinance #moneytips #financialfreedom #budgeting #emergencyfund #investing #2027goals"
+  },
+  {
+   "id": "2026-12-19-1",
+   "data": "2026-12-19",
+   "n": 1,
+   "top5_n": 1,
+   "pasta": "posts/2026-12-19-1-ai-money-map-2027",
+   "tipo": "video+carrossel",
+   "titulo": "Plan your 2027 money with 1 AI prompt",
+   "pilar": "ia",
+   "inspiracao": "reel dini_inabottle DhBEhTHhtTX (16,6k views)",
+   "estado": "publicada: reel 19/12 21:44 (IG+FB) e carrossel 21/12 16:44 (IG DhN741FBbx_)",
+   "aprovada_por": "recomendada; sem resposta até 12:41; autorização permanente do David (18/12) para publicar as 2 recomendadas; David «Siga» no Telegram 19/12 13:28",
+   "formatos": [
+    "reel",
+    "carrossel"
+   ],
+   "estilo": "3d",
+   "composicao": "ChatLesson (contact AI assistant, cards no carrossel)",
+   "caption": "Plan your 2027 money with 1 AI prompt 👇\n\nCopy this into the free version of ChatGPT, Gemini or Claude:\n\n\"Act as my money coach. My take-home pay is $4,000 a month. Build my 2027 money map: a monthly budget, an emergency fund goal, a debt payoff order and one savings goal. Ask me questions first if anything is missing.\"\n\n(Swap $4,000 for your own number.)\n\nExample it gives you:\n• Needs $2,000 · Wants $1,200 · Savings & debt $800 (50/30/20)\n• Emergency fund: 3 months of needs = $6,000 → $500/mo = 12 months\n• The other $300 → highest-APR debt first\n\n⚠️ Never paste passwords, logins or account numbers into any AI.\n\nSave this prompt 💾 Education, not financial advice.\n\n#ai #chatgpt #budgeting #personalfinance #moneytips #2027goals #aitools"
+  },
+  {
+   "id": "2026-12-19-2",
+   "data": "2026-12-19",
+   "n": 2,
+   "top5_n": 2,
+   "pasta": "posts/2026-12-19-2-two-friends-compound",
+   "tipo": "video+carrossel",
+   "titulo": "Alex put in $36,000. Sam put in $108,000. Who has more at 65?",
+   "pilar": "investir",
+   "inspiracao": "reel humphreytalks DgilETdSA-c (49k views)",
+   "estado": "publicada: IG reel + FB reel (20/12 16:44); IG carrossel (22/12 16:45)",
+   "aprovada_por": "recomendada; sem resposta até 12:41; autorização permanente do David (18/12); David «Siga» no Telegram 19/12 13:28",
+   "formatos": [
+    "reel",
+    "carrossel"
+   ],
+   "estilo": "2d",
+   "composicao": "TwoFriends (nova)",
+   "fontes": [
+    "cálculo próprio: 7%/ano capitalização mensal, $300/mês"
+   ],
+   "caption": "Alex put in $36,000. Sam put in $108,000. Who has more at 65? 👇\n\n• Alex: $300/month from 25 to 35, then stops → ~$421,000 at 65\n• Sam: $300/month from 35 to 65 → ~$366,000 at 65\n\nAlex put in a third of the money and still ends up with more. That's compound interest: time beats amount.\n\nStarted late? That's fine. The next best day is today.\n\nExample: 7% average yearly return, compounded monthly. Returns are not guaranteed. Education, not financial advice.\n\nSend this to a friend who keeps saying \"later\" 📩\n\n#compoundinterest #investing #personalfinance #moneytips #financialfreedom #retirement"
+  },
+  {
+   "id": "2026-12-20-1",
+   "data": "2026-12-20",
+   "n": 1,
+   "top5_n": 5,
+   "pasta": "posts/2026-12-20-1-ai-tools-free-swaps",
+   "tipo": "video+carrossel",
+   "titulo": "Stop paying $75/mo for AI tools",
+   "pilar": "ia/poupar",
+   "inspiracao": "reel editorsinventory DhIZgTtvzju (3,3k views)",
+   "estado": "reel publicado 20/12 21:44 (IG DhL5WDoA2po + FB); carrossel 23/12",
+   "aprovada_por": "recomendada; sem resposta do David até 12:41 (msg 91); autorização permanente do David (18/12) para publicar as 2 recomendadas",
+   "formatos": [
+    "reel",
+    "carrossel"
+   ],
+   "estilo": "2d",
+   "composicao": "SwapList + SwapCarousel (4 slides)",
+   "fontes": [
+    "grammarly.com/plans + support.grammarly.com: Pro $30/mês mensal",
+    "pricingsaas/allable: Midjourney Basic $10/mês mensal",
+    "centriweb: ElevenLabs Starter $6/mês",
+    "compareaisubscriptions/timtis: Speechify Premium $29/mês mensal"
+   ],
+   "caption": "Stop paying $75/mo for AI tools 👇\n\n• Grammarly Pro ($30/mo) → LanguageTool: free plan checks grammar + spelling in your browser\n• Speechify Premium ($29/mo) → Edge Read Aloud: built into Microsoft Edge, natural voices, free\n• Midjourney Basic ($10/mo) → Microsoft Designer: free with a Microsoft account (slower after daily boosts)\n• ElevenLabs Starter ($6/mo) → Kokoro: free, open-source voice that runs on a normal laptop (it's the voice in this video)\n\n$75 a month = $900 a year.\nHonest note: free plans have limits. For everyday use, they do the job.\n\nPrices: official monthly plans, Dec 2026. Not sponsored.\nSave this 💾 and send it to a friend paying for all four.\n\n#aitools #freetools #savemoney #personalfinance #productivity #moneytips"
+  },
+  {
+   "id": "2026-12-20-2",
+   "data": "2026-12-20",
+   "n": 2,
+   "top5_n": 1,
+   "pasta": "posts/2026-12-20-2-first-100k",
+   "tipo": "video+carrossel",
+   "titulo": "Why the first $100k is the hardest",
+   "pilar": "investir",
+   "inspiracao": "reel themarkethustle Dg6e_9YRk9S (96,3k views)",
+   "estado": "reel publicado 21/12 16:44 (IG DhN7ycoNJTn + FB); carrossel 24/12",
+   "aprovada_por": "recomendada; sem resposta do David até 12:41 (msg 91); autorização permanente do David (18/12) para publicar as 2 recomendadas",
+   "formatos": [
+    "reel",
+    "carrossel"
+   ],
+   "estilo": "3d",
+   "composicao": "PriceThen (barras fmt 'yrs' novo) + SubCarousel (5 slides)",
+   "fontes": [
+    "cálculo próprio: $1.000/mês, 7%/ano, capitalização mensal"
+   ],
+   "caption": "Why the first $100k is the hardest 👇\n\nInvest $1,000 a month at 7% a year:\n• 1st $100k → 6.7 years\n• 2nd $100k → 4.4 years\n• 10th $100k → 1.3 years\n\nWhy? At $100k your money earns ~$590 a month on its own. At $1M, ~$5,860 — almost 6x what you put in.\n\nGet there faster:\n1. Automate it on payday\n2. Invest 1% more with every raise\n3. Kill high-interest debt first (a 22% card cancels out a 7% return)\n\nExample: 7% average yearly return, compounded monthly. Returns are not guaranteed. Education, not financial advice.\n\nSave this 💾 for the slow years.\n\n#investing #compoundinterest #personalfinance #moneytips #financialfreedom #first100k"
+  },
+  {
+   "id": "2026-12-21-1",
+   "data": "2026-12-21",
+   "n": 1,
+   "top5_n": 1,
+   "pasta": "posts/2026-12-21-1-52-week-christmas",
+   "tipo": "video+carrossel",
+   "titulo": "$20 a week = $1,040 by next Christmas",
+   "pilar": "poupar",
+   "inspiracao": "tiktok money_mindset_you 7719892085553466645 (531,6k views)",
+   "estado": "publicada: IG reel + FB reel (22/12 16:44); carrossel 25/12",
+   "aprovada_por": "David no Telegram 21/12 10:55: «Opção 1»",
+   "formatos": [
+    "reel",
+    "carrossel"
+   ],
+   "estilo": "2d",
+   "composicao": "PriceThen + cena tracker (grelha 52 semanas, nova) + SubCarousel (6 slides)",
+   "fontes": [
+    "https://www.federalreserve.gov/releases/g19/current/ (22,36% APR, Q3 2026)",
+    "cálculo próprio: 52 sextas 01/01–24/12/2027; $1.040 a 22,36%/12 com $50/mês = 27 meses, $288 de juros"
+   ],
+   "caption": "$20 a week = $1,040 by next Christmas 👇\n\n2027 has 52 Fridays between Jan 1 and Christmas Eve. One Friday, one box, $20:\n• End of March: $260\n• End of June: $520\n• End of September: $780\n• Dec 24: $1,040\n\nToo much? $10 a week = $520. Can do more? $50 a week = $2,600.\n\nPut the same $1,040 on a card at 22.36% APR and pay $50 a month: 27 months and about $288 in interest.\n\n3 rules:\n1. Automate it on payday\n2. Keep it in a separate savings account\n3. Missed a week? Do two the next one\n\nSave this 💾 and send it to whoever is doing it with you.\n\nTotals are before any interest. Card APR: Federal Reserve G.19, Q3 2026, accounts assessed interest. Education, not financial advice.\n\n#savingschallenge #savemoney #52weekchallenge #moneytips #personalfinance #budgeting #christmas2027"
+  },
+  {
+   "id": "2026-12-22-1",
+   "data": "2026-12-22",
+   "n": 1,
+   "top5_n": 4,
+   "pasta": "posts/2026-12-22-1-1000-five-ways",
+   "tipo": "video+carrossel",
+   "titulo": "$1,000, 5 ways, 10 years later",
+   "pilar": "mentalidade/investir",
+   "inspiracao": "tiktok @steven 7721684787919850774 (1,95M views)",
+   "estado": "criada 22/12 13:06; reel sai 23/12 16:41 (IG+FB), carrossel 26/12",
+   "aprovada_por": "recomendada; sem resposta do David até 12:41 (Top 5 msg 120); autorização permanente do David (18/12)",
+   "formatos": [
+    "reel",
+    "carrossel"
+   ],
+   "estilo": "3d",
+   "composicao": "PriceThen (barras) + SubCarousel (5 slides)",
+   "duracao_s": 68.7,
+   "fontes": [
+    "FDIC média poupança 0,38% APY (maio 2026, via financebuzz)",
+    "HYSA até ~4–4,4% APY (thecollegeinvestor 9/11/2026)",
+    "S&P 500 ~10% média longo prazo (exemplo)",
+    "cálculo próprio, inflação de exemplo 3%"
+   ],
+   "caption": "$1,000. 5 choices. 10 years later 👇\n\n• Spend it → $0\n• Under the mattress → still $1,000, but at 3% inflation it buys ~$744 of today's stuff\n• Big-bank savings (0.38% avg) → ~$1,039\n• High-yield savings (4%) → ~$1,480\n• S&P 500 index fund (10% long-run avg) → ~$2,594\n\nBefore you invest it:\n1. Keep a small emergency fund\n2. Pay off any card above 20% (a guaranteed return)\n3. Then invest and give it years, not weeks\n\nExamples only: rates change and index funds can drop 20%+ in a bad year. Returns are not guaranteed. Education, not financial advice.\n\nWhich one are you? Comment below 👇\n\n#personalfinance #investing #compoundinterest #savingmoney #moneytips #financialliteracy",
+   "texto_x": "$1,000 after 10 years:\nSpend it → $0\nMattress → buys ~$744 (3% inflation)\nBig-bank savings 0.38% → $1,039\nHigh-yield 4% → $1,480\nS&P 500 index (10% avg) → $2,594\nSame money. Different place. (Not advice.)"
+  },
+  {
+   "id": "2026-12-22-2",
+   "data": "2026-12-22",
+   "n": 2,
+   "top5_n": 1,
+   "pasta": "posts/2026-12-22-2-best-month-to-buy",
+   "tipo": "video+carrossel",
+   "titulo": "Stop paying full price in 2027: the best month to buy 6 big things",
+   "pilar": "poupar",
+   "inspiracao": "tiktok @mrwalterchao 7721114090936044813 (398k views)",
+   "estado": "criada 22/12 13:06; reel sai 24/12 16:41 (IG+FB), carrossel 27/12",
+   "aprovada_por": "recomendada; sem resposta do David até 12:41 (Top 5 msg 120); autorização permanente do David (18/12)",
+   "formatos": [
+    "reel",
+    "carrossel"
+   ],
+   "estilo": "2d",
+   "composicao": "PriceThen (tipsList, 2 cenas de dicas — novo) + SubCarousel (4 slides)",
+   "duracao_s": 56.0,
+   "fontes": [
+    "Consumer Reports best time to buy (via Yahoo Finance)",
+    "Edmunds: fim de ano para carros",
+    "padrões, não garantias"
+   ],
+   "caption": "Stop paying full price in 2027 📅 The best month to buy 6 big things:\n\n1. January: TVs & treadmills\n2. February: furniture & mattresses (Presidents' Day)\n3. July: outdoor furniture\n4. August: laptops & backpacks (back-to-school)\n5. September: last year's iPhone & grills\n6. Nov–Dec: TVs, toys & cars (Black Friday + year-end dealer goals)\n\nThese are typical sale patterns (Consumer Reports buying calendar, Edmunds), not promises. Always compare prices before you buy.\n\nScreenshot this 📸 and send it to someone about to buy a TV.\n\n#savemoney #moneytips #personalfinance #shoppingtips #frugalliving #2027goals",
+   "texto_x": "Best month to buy in 2027:\nJan: TVs, treadmills\nFeb: furniture, mattresses\nJul: outdoor furniture\nAug: laptops\nSep: last year's iPhone, grills\nNov–Dec: TVs, toys, cars\nPatterns, not promises. Screenshot it."
+  }
+ ],
+ "publicacoes": [
+  {
+   "proposta": "2026-12-03-1",
+   "rede": "instagram",
+   "via": "composio",
+   "link": "https://www.instagram.com/reel/Dgd1_RbBOHf/",
+   "quando": "2026-12-03T00:30"
+  },
+  {
+   "proposta": "2026-12-03-1",
+   "rede": "tiktok",
+   "via": "metricool",
+   "id": 451835216,
+   "quando": "2026-12-03T00:40"
+  },
+  {
+   "proposta": "2026-12-03-1",
+   "rede": "youtube_short",
+   "via": "metricool",
+   "id": 451835216,
+   "quando": "2026-12-03T00:40"
+  },
+  {
+   "proposta": "2026-12-03-2",
+   "rede": "instagram reel",
+   "via": "composio",
+   "link": "https://www.instagram.com/reel/Dgd54iChQGq/",
+   "quando": "2026-12-03T01:05"
+  },
+  {
+   "proposta": "2026-12-03-2",
+   "rede": "tiktok+youtube_short",
+   "via": "metricool",
+   "id": 451860054,
+   "quando": "2026-12-03T01:08"
+  },
+  {
+   "proposta": "2026-12-03-2",
+   "rede": "threads (carrossel)",
+   "via": "metricool",
+   "id": 451860068,
+   "quando": "2026-12-03T01:08"
+  },
+  {
+   "proposta": "2026-12-03-2",
+   "rede": "pinterest (slide 1)",
+   "via": "metricool",
+   "id": 451860073,
+   "quando": "2026-12-03T01:09"
+  },
+  {
+   "proposta": "2026-12-03-2",
+   "rede": "facebook reel",
+   "via": "metricool",
+   "id": 451860087,
+   "quando": "2026-12-03T01:09"
+  },
+  {
+   "proposta": "2026-12-03-2",
+   "rede": "x (texto)",
+   "via": "browser",
+   "quando": "2026-12-03T01:06"
+  },
+  {
+   "proposta": "2026-12-03-3",
+   "rede": "tiktok+youtube_short+facebook reel",
+   "via": "metricool",
+   "id": 452137868,
+   "quando": "2026-12-03T15:00 (agendado)"
+  },
+  {
+   "proposta": "2026-12-03-3",
+   "rede": "threads (carrossel)",
+   "via": "metricool",
+   "id": 452137895,
+   "quando": "2026-12-03T15:05 (agendado)"
+  },
+  {
+   "proposta": "2026-12-03-3",
+   "rede": "pinterest (slide 1)",
+   "via": "metricool",
+   "id": 452137912,
+   "quando": "2026-12-03T15:10 (agendado)"
+  },
+  {
+   "proposta": "2026-12-03-3",
+   "rede": "x (texto)",
+   "via": "telegram ao David",
+   "quando": "2026-12-03T07:54"
+  },
+  {
+   "proposta": "2026-12-03-3",
+   "rede": "instagram reel",
+   "via": "composio",
+   "id": "17995722450119683",
+   "link": "https://www.instagram.com/reel/DgflauvxpZm/",
+   "quando": "2026-12-03T16:43"
+  },
+  {
+   "proposta": "2026-12-03-4",
+   "rede": "instagram reel",
+   "via": "composio",
+   "id": "18475861966139910",
+   "link": "https://www.instagram.com/reel/DggE-gLtxcY/",
+   "quando": "2026-12-03T21:19"
+  },
+  {
+   "proposta": "2026-12-03-4",
+   "rede": "tiktok+youtube_short+facebook reel",
+   "via": "metricool",
+   "id": 453226744,
+   "quando": "2026-12-03T21:40 (agendado)"
+  },
+  {
+   "proposta": "2026-12-03-4",
+   "rede": "threads (carrossel)",
+   "via": "metricool",
+   "id": 453226563,
+   "quando": "2026-12-03T21:45 (agendado)"
+  },
+  {
+   "proposta": "2026-12-03-4",
+   "rede": "pinterest (slide 1)",
+   "via": "metricool",
+   "id": 453226585,
+   "quando": "2026-12-03T21:50 (agendado)"
+  },
+  {
+   "proposta": "2026-12-03-4",
+   "rede": "x (texto)",
+   "via": "telegram ao David",
+   "quando": "2026-12-03T21:20"
+  },
+  {
+   "proposta": "2026-12-07-1",
+   "rede": "instagram reel",
+   "via": "composio",
+   "id": "18105066230071652",
+   "link": "https://www.instagram.com/reel/Dgp4myvKQWO/",
+   "quando": "2026-12-07T16:45"
+  },
+  {
+   "proposta": "2026-12-07-1",
+   "rede": "facebook reel (página Lifeconomics)",
+   "via": "composio",
+   "id": "1154828167524027",
+   "quando": "2026-12-07T16:46"
+  },
+  {
+   "proposta": "2026-12-07-1",
+   "rede": "x (texto)",
+   "via": "telegram ao David",
+   "quando": "2026-12-07T16:47"
+  },
+  {
+   "proposta": "2026-12-03-2",
+   "rede": "instagram carrossel",
+   "via": "composio",
+   "id": "18652062865039923",
+   "link": "https://www.instagram.com/p/Dgqa6pinTID/",
+   "quando": "2026-12-07T21:43"
+  },
+  {
+   "proposta": "2026-12-03-3",
+   "rede": "instagram carrossel",
+   "via": "composio",
+   "id": "17873384868662887",
+   "link": "https://www.instagram.com/p/DgsdYdQFGAY/",
+   "quando": "2026-12-08T16:42"
+  },
+  {
+   "proposta": "2026-12-03-4",
+   "rede": "instagram carrossel",
+   "via": "composio",
+   "id": "18133389046875200",
+   "link": "https://www.instagram.com/p/DgvCKqUoa9c/",
+   "quando": "2026-12-09T16:42"
+  },
+  {
+   "proposta": "2026-12-07-1",
+   "rede": "instagram carrossel",
+   "via": "composio",
+   "id": "18122673721772617",
+   "link": "https://www.instagram.com/p/Dgxm-58odiz/",
+   "quando": "2026-12-10T16:44"
+  },
+  {
+   "proposta": "2026-12-14-2",
+   "rede": "instagram reel",
+   "via": "composio",
+   "id": "18076588277602131",
+   "link": "https://www.instagram.com/reel/DhAwf6FTsNx/",
+   "quando": "2026-12-16T13:55"
+  },
+  {
+   "proposta": "2026-12-14-2",
+   "rede": "facebook reel (página Lifeconomics)",
+   "via": "composio",
+   "id": "1142859985286800",
+   "link": "https://www.facebook.com/reel/1142859985286800/",
+   "quando": "2026-12-16T13:56"
+  },
+  {
+   "proposta": "2026-12-14-1",
+   "rede": "instagram reel",
+   "via": "composio",
+   "id": "17930700228432373",
+   "link": "https://www.instagram.com/reel/DhDokTDhVwW/",
+   "quando": "2026-12-17T16:43"
+  },
+  {
+   "proposta": "2026-12-14-1",
+   "rede": "facebook reel (página Lifeconomics)",
+   "via": "composio",
+   "id": "4596335757302967",
+   "link": "https://www.facebook.com/reel/4596335757302967/",
+   "quando": "2026-12-17T16:44"
+  },
+  {
+   "proposta": "2026-12-18-1",
+   "rede": "instagram reel",
+   "via": "composio",
+   "id": "18185718457441273",
+   "link": "https://www.instagram.com/reel/DhGNVcphDHx/",
+   "quando": "2026-12-18T16:43"
+  },
+  {
+   "proposta": "2026-12-18-1",
+   "rede": "facebook reel (página Lifeconomics)",
+   "via": "composio",
+   "id": "1149934531374252",
+   "link": "https://www.facebook.com/reel/1149934531374252/",
+   "quando": "2026-12-18T16:44"
+  },
+  {
+   "proposta": "2026-12-18-2",
+   "rede": "instagram reel",
+   "via": "composio",
+   "id": "18120471722161372",
+   "link": "https://www.instagram.com/reel/DhIyRO6hKe4/",
+   "quando": "2026-12-19T16:44"
+  },
+  {
+   "proposta": "2026-12-18-2",
+   "rede": "facebook reel (página Lifeconomics)",
+   "via": "composio",
+   "id": "1512943084099701",
+   "link": "https://www.facebook.com/reel/1512943084099701/",
+   "quando": "2026-12-19T16:44"
+  },
+  {
+   "proposta": "2026-12-18-1",
+   "rede": "instagram carrossel",
+   "via": "composio",
+   "id": "18113338823624086",
+   "link": "https://www.instagram.com/p/DhIyLVTByul/",
+   "quando": "2026-12-19T16:45"
+  },
+  {
+   "proposta": "2026-12-19-1",
+   "rede": "instagram reel",
+   "via": "composio",
+   "id": "17936042178425169",
+   "link": "https://www.instagram.com/reel/DhJUgqQx2X2/",
+   "quando": "2026-12-19T21:44"
+  },
+  {
+   "proposta": "2026-12-19-1",
+   "rede": "facebook reel (página Lifeconomics)",
+   "via": "composio",
+   "id": "1129781783376135",
+   "link": "https://www.facebook.com/reel/1129781783376135/",
+   "quando": "2026-12-19T21:45"
+  },
+  {
+   "proposta": "2026-12-19-2",
+   "rede": "instagram reel",
+   "via": "composio",
+   "id": "18145670368738818",
+   "link": "https://www.instagram.com/reel/DhLW5yPhGMK/",
+   "quando": "2026-12-20T16:44"
+  },
+  {
+   "proposta": "2026-12-19-2",
+   "rede": "facebook reel (página Lifeconomics)",
+   "via": "composio",
+   "id": "1712707730588969",
+   "link": "https://www.facebook.com/reel/1712707730588969/",
+   "quando": "2026-12-20T16:45"
+  },
+  {
+   "proposta": "2026-12-18-2",
+   "rede": "instagram carrossel",
+   "via": "composio",
+   "id": "18032206157869011",
+   "link": "https://www.instagram.com/p/DhLXDtTBMy1/",
+   "quando": "2026-12-20T16:46"
+  },
+  {
+   "proposta": "2026-12-20-1",
+   "rede": "instagram reel",
+   "via": "composio",
+   "id": "18021276368978105",
+   "link": "https://www.instagram.com/reel/DhL5WDoA2po/",
+   "quando": "2026-12-20T21:44"
+  },
+  {
+   "proposta": "2026-12-20-1",
+   "rede": "facebook reel (página Lifeconomics)",
+   "via": "composio",
+   "id": "2421081238429042",
+   "link": "https://www.facebook.com/reel/2421081238429042/",
+   "quando": "2026-12-20T21:45"
+  },
+  {
+   "proposta": "2026-12-20-2",
+   "rede": "instagram reel",
+   "via": "composio",
+   "id": "17906986014379005",
+   "link": "https://www.instagram.com/reel/DhN7ycoNJTn/",
+   "quando": "2026-12-21T16:44"
+  },
+  {
+   "proposta": "2026-12-20-2",
+   "rede": "facebook reel (página Lifeconomics)",
+   "via": "composio",
+   "id": "994608733489714",
+   "link": "https://www.facebook.com/reel/994608733489714/",
+   "quando": "2026-12-21T16:44"
+  },
+  {
+   "proposta": "2026-12-19-1",
+   "rede": "instagram carrossel",
+   "via": "composio",
+   "id": "18107962958361287",
+   "link": "https://www.instagram.com/p/DhN741FBbx_/",
+   "quando": "2026-12-21T16:44"
+  },
+  {
+   "proposta": "2026-12-21-1",
+   "rede": "instagram reel",
+   "via": "composio",
+   "id": "17920056861594288",
+   "link": "https://www.instagram.com/reel/DhQgnW1Sw0-/",
+   "quando": "2026-12-22T16:44"
+  },
+  {
+   "proposta": "2026-12-21-1",
+   "rede": "facebook reel (página Lifeconomics)",
+   "via": "composio",
+   "id": "1180474454690091",
+   "link": "https://www.facebook.com/reel/1180474454690091/",
+   "quando": "2026-12-22T16:45"
+  },
+  {
+   "proposta": "2026-12-19-2",
+   "rede": "instagram carrossel",
+   "via": "composio",
+   "id": "18355630468265699",
+   "link": "https://www.instagram.com/p/DhQgxnXhX93/",
+   "quando": "2026-12-22T16:45"
+  }
+ ],
+ "metricool_mes": {
+  "2026-12": 18
+ },
+ "ultimo_link_instagram": "2026-12-02",
+ "log": [
+  {
+   "data": "2026-12-02",
+   "nota": "Post 001 (apresentação do Bit) publicado em IG, TikTok, FB, Threads, Pinterest via Metricool e X à mão."
+  },
+  {
+   "data": "2026-12-03",
+   "nota": "David: vídeo fraco mas publicar o que der e melhorar com o tempo. Próxima melhoria: gravações de ecrã reais (Playwright), Remotion, Bit a falar, voz Kokoro."
+  },
+  {
+   "data": "2026-12-03",
+   "nota": "07:35 Lisboa: token do @lifeconomicshq_bot em falta no workbench do Composio (/mnt/files vazio, nem o ficheiro principal nem a reserva). Sem Telegram: não enviei o Top 5 nem fiz a pesquisa (regra do AGENT.md). Guardei só as métricas do IG. O David tem de voltar a dar o token numa conversa."
+  },
+  {
+   "data": "2026-12-03",
+   "nota": "07:45: David deu de novo o token do bot (validado: @lifeconomicshq_bot) e guardei-o nos 2 caminhos do workbench. Top 5 enviado no Telegram (recomendados 1 e 2: 📈 e 🧠 a zero). Melhoria diária (Kokoro TTS) adiada para a próxima execução."
+  },
+  {
+   "data": "2026-12-03",
+   "nota": "07:50: David escolheu «Opção 2» no chat. Criado reel ChatLesson (57 s) + carrossel 5 slides; pré-visualização enviada no Telegram. Publicar na execução das 16h41."
+  },
+  {
+   "data": "2026-12-03",
+   "nota": "07:54: aprovado no Telegram («Opção 2 tudo», «Gosto siga.»). Agendado Metricool 15:00–15:10 (3 posts, 15/20 no mês). Texto X enviado. IG reel na execução das 16h41; IG carrossel a 5/12."
+  },
+  {
+   "data": "2026-12-03",
+   "nota": "09:41: sem mensagens novas no Telegram. Top 5 e criação já feitos hoje; publicação IG fica para as 16h41. Melhoria do dia: Kokoro TTS (teste enviado ao David)."
+  },
+  {
+   "data": "2026-12-03",
+   "nota": "09:55: teste da voz Kokoro enviado no Telegram (msg 22); aguarda «voz sim/não»."
+  },
+  {
+   "data": "2026-12-03",
+   "nota": "12:43: David «Voz sim» → Kokoro fica padrão (confirmado no Telegram, msg 24). Escolha do dia já feita (Opção 2, criada e aprovada); nada novo a criar. IG reel do 2026-12-03-3 fica para a execução das 16h41."
+  },
+  {
+   "data": "2026-12-03",
+   "nota": "16:42: sem mensagens novas no Telegram. Publicado o reel do post 3 no IG (Composio, lifeconomicshq): https://www.instagram.com/reel/DgflauvxpZm/. David avisado."
+  },
+  {
+   "data": "2026-12-03",
+   "nota": "21:15: token do @lifeconomicshq_bot desapareceu outra vez do workbench (sandbox nova só tem o token do outro robô). Sem Telegram. David pediu no chat post novo: criado 2026-12-03-4 (inflação 1990 vs hoje, 84 s + carrossel 5). Pré-visualização enviada no chat; publica depois da aprovação."
+  },
+  {
+   "data": "2026-12-03",
+   "nota": "21:25: David deu de novo o token (validado @lifeconomicshq_bot), guardado nos 2 caminhos do workbench (sandbox c1d8; atenção: o workbench às vezes abre outra sandbox sem estes ficheiros). Pré-visualização do post 4 enviada no Telegram; aguarda «4 sim»."
+  },
+  {
+   "data": "2026-12-03",
+   "nota": "21:20: David aprovou no chat o post 4 para todas as redes. IG reel publicado; Metricool agendado (18/20, ficam 2 de reserva → resto do mês só IG pelo Composio salvo emergência). Texto X enviado no Telegram."
+  },
+  {
+   "data": "2026-12-03",
+   "nota": "21:22: David pediu alternativas ao limite do Metricool. Facebook: a ligação Composio gere a Página Lifeconomics → passa a publicar por lá. Links Composio gerados para YouTube e Pinterest (alias lifeconomics, expiram em 10 min). Threads e TikTok exigem app de programador → Metricool fica para TikTok."
+  },
+  {
+   "data": "2026-12-03",
+   "nota": "21:25: David prefere ligar YouTube/Pinterest amanhã. Lição: antes de usar orçamento pago/limitado, verificar SEMPRE primeiro as ligações grátis já existentes (ex.: FB pelo Composio já gerla a Página)."
+  },
+  {
+   "data": "2026-12-03",
+   "nota": "21:41: token OK nos 2 caminhos; sem mensagens novas no Telegram. Tudo de hoje já publicado/agendado; pendentes são para 4–6/12. Nada a fazer."
+  },
+  {
+   "data": "2026-12-07",
+   "nota": "09:41: token do @lifeconomicshq_bot em falta nos 2 caminhos do workbench (sandbox nova só tem ficheiros de outros projetos). Sem Telegram: não fiz pesquisa nem Top 5 nem publiquei (regra do AGENT.md). Só guardei métricas do IG. Atenção: nada publicado desde 03/12; carrosséis IG de 4–6/12 continuam pendentes. O David tem de voltar a dar o token numa conversa (e convém guardá-lo num sítio que persista)."
+  },
+  {
+   "data": "2026-12-07",
+   "nota": "~09:50: David deu de novo o token na conversa (validado @lifeconomicshq_bot), guardado nos 2 caminhos do workbench (sandbox xym1). Pesquisa feita e Top 5 enviado no Telegram (msg 32; recomendados 4 e 2). Melhoria diária adiada. Carrosséis IG atrasados (4–6/12) publicam a partir das 15h, 1 por dia."
+  },
+  {
+   "data": "2026-12-07",
+   "nota": "12:43: David escolheu «1 tudo» (Netflix). Criado reel PriceThen 74 s + carrossel 5 (SubCarousel), dados verificados (Netflix Help Center, CableTV, BLS). Pré-visualização enviada no Telegram. Metricool 18/20 → TikTok/YT não; publica IG+FB pelo Composio na execução das 16h41 (+ carrossel IG atrasado 1/dia)."
+  },
+  {
+   "data": "2026-12-07",
+   "nota": "16:41: Telegram: David «Tudo» (13:51 UTC) = confirma Netflix. Publicado reel Netflix no IG (Dgp4myvKQWO) e FB (página Lifeconomics) pelo Composio; X enviado ao David (msg 42). TikTok/YT não (Metricool 18/20, reserva). 21h41: publicar carrossel IG atrasado 2026-12-03-2."
+  },
+  {
+   "data": "2026-12-07",
+   "nota": "~16:50: David lembrou: quando estiver no PC, ligar todas as redes grátis e sem limite. Tarefa em 'pendente' atualizada como prioridade."
+  },
+  {
+   "data": "2026-12-07",
+   "nota": "21:41: sem mensagens novas no Telegram. Publicado no IG (Composio, lifeconomicshq) o carrossel atrasado 2026-12-03-2: https://www.instagram.com/p/Dgqa6pinTID/. David avisado (msg 43). Próximos carrosséis: 03-3 a 8/12, 03-4 a 9/12, 07-1 depois."
+  },
+  {
+   "data": "2026-12-08",
+   "nota": "09:41: token do @lifeconomicshq_bot outra vez em falta nos 2 caminhos do workbench (sandbox nova o8sg, /mnt/files/.secrets vazio). Sem Telegram: não fiz pesquisa nem Top 5 (regra do AGENT.md). Só guardei métricas do IG. O David tem de voltar a dar o token numa conversa — e é preciso um sítio que persista (o workbench do Composio é apagado entre sandboxes)."
+  },
+  {
+   "data": "2026-12-08",
+   "nota": "12:42: token do @lifeconomicshq_bot continua em falta no workbench (sandbox o8sg). Sem Telegram e sem Top 5 de hoje → nada a criar. Carrossel IG 2026-12-03-3 fica para a execução das 16h41 (já aprovado, Composio lifeconomicshq)."
+  },
+  {
+   "data": "2026-12-08",
+   "nota": "16:41: token do @lifeconomicshq_bot continua em falta no workbench (sandbox o8sg) → sem Telegram (não deu para avisar o David). Publicado no IG (Composio, lifeconomicshq) o carrossel já aprovado 2026-12-03-3: https://www.instagram.com/p/DgsdYdQFGAY/. Próximo: carrossel 03-4 a 9/12."
+  },
+  {
+   "data": "2026-12-09",
+   "nota": "09:41: token do @lifeconomicshq_bot outra vez em falta nos 2 caminhos do workbench (sandbox nova ybo3). Sem Telegram: sem pesquisa nem Top 5 (regra do AGENT.md). Métricas IG lidas. Carrossel IG 2026-12-03-4 (já aprovado) fica para a execução das 16h41. O David tem de dar o token de novo numa conversa e guardá-lo num sítio que persista."
+  },
+  {
+   "data": "2026-12-09",
+   "nota": "12:42: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox ybo3). Sem Telegram e sem Top 5 de hoje → nada a criar. Carrossel IG 2026-12-03-4 (já aprovado) fica para a execução das 16h41."
+  },
+  {
+   "data": "2026-12-09",
+   "nota": "16:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox ybo3) → sem Telegram (não deu para avisar o David). Publicado no IG (Composio, lifeconomicshq) o carrossel já aprovado 2026-12-03-4: https://www.instagram.com/p/DgvCKqUoa9c/. Próximo: carrossel 07-1 a 10/12."
+  },
+  {
+   "data": "2026-12-09",
+   "nota": "21:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox ybo3) → sem Telegram. Nada pendente para hoje (IG já teve 1 post hoje). Próximo: carrossel IG 2026-12-07-1 a 10/12 depois das 15h."
+  },
+  {
+   "data": "2026-12-10",
+   "nota": "09:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox 09h1) → sem Telegram: sem pesquisa nem Top 5 (regra do AGENT.md). Métricas IG lidas (2 seguidores; carrosséis 0–3 views). Carrossel IG 2026-12-07-1 (já aprovado) fica para a execução das 16h41. O David tem de dar o token de novo numa conversa."
+  },
+  {
+   "data": "2026-12-10",
+   "nota": "12:42: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox lqhl) → sem Telegram e sem Top 5 de hoje → nada a criar. Carrossel IG 2026-12-07-1 (já aprovado) fica para a execução das 16h41."
+  },
+  {
+   "data": "2026-12-10",
+   "nota": "16:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox lqhl) → sem Telegram (não deu para avisar o David). Publicado no IG (Composio, lifeconomicshq) o carrossel já aprovado 2026-12-07-1: https://www.instagram.com/p/Dgxm-58odiz/. Não há mais propostas aprovadas por publicar."
+  },
+  {
+   "data": "2026-12-10",
+   "nota": "21:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox jrof) → sem Telegram. Nada aprovado por publicar (IG já teve 1 post hoje). O David tem de dar o token de novo numa conversa."
+  },
+  {
+   "data": "2026-12-11",
+   "nota": "09:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox u6qk) → sem Telegram: sem pesquisa nem Top 5. Métricas IG atualizadas (reels 8–38 views; carrosséis 2–6). Nada aprovado por publicar. O David tem de dar o token de novo numa conversa."
+  },
+  {
+   "data": "2026-12-11",
+   "nota": "12:42: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox u6qk) → sem Telegram e sem Top 5 de hoje → nada a criar nem a publicar. O David tem de dar o token de novo numa conversa."
+  },
+  {
+   "data": "2026-12-11",
+   "nota": "16:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox u6qk) → sem Telegram. Nada aprovado por publicar. O David tem de dar o token de novo numa conversa."
+  },
+  {
+   "data": "2026-12-11",
+   "nota": "21:42: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox u6qk) → sem Telegram. Nada aprovado por publicar. O David tem de dar o token de novo numa conversa."
+  },
+  {
+   "data": "2026-12-12",
+   "nota": "09:42: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox hczz) → sem Telegram: sem pesquisa nem Top 5. Métricas IG atualizadas (reels 8–38 views; carrosséis 2–7). Nada aprovado por publicar. O David tem de dar o token de novo numa conversa."
+  },
+  {
+   "data": "2026-12-12",
+   "nota": "12:42: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox hczz) → sem Telegram e sem Top 5 de hoje → nada a criar nem a publicar. O David tem de dar o token de novo numa conversa."
+  },
+  {
+   "data": "2026-12-12",
+   "nota": "16:42: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox hczz) → sem Telegram. Nada aprovado por publicar. O David tem de dar o token de novo numa conversa."
+  },
+  {
+   "data": "2026-12-12",
+   "nota": "21:42: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox hczz) → sem Telegram. Nada aprovado por publicar. O David tem de dar o token de novo numa conversa."
+  },
+  {
+   "data": "2026-12-13",
+   "nota": "09:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox 8r2u) → sem Telegram: sem pesquisa nem Top 5 (regra do AGENT.md). Métricas IG lidas (sem alterações: reels 8–38 views; carrosséis 2–7). Nada aprovado por publicar. O David tem de dar o token de novo numa conversa."
+  },
+  {
+   "data": "2026-12-13",
+   "nota": "12:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox 8r2u) → sem Telegram e sem Top 5 de hoje → nada a criar nem a publicar. O David tem de dar o token de novo numa conversa."
+  },
+  {
+   "data": "2026-12-13",
+   "nota": "16:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox 8r2u) → sem Telegram. Nada aprovado por publicar. O David tem de dar o token de novo numa conversa."
+  },
+  {
+   "data": "2026-12-14",
+   "nota": "09:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox gywq) → sem Telegram: sem pesquisa nem Top 5 (regra do AGENT.md). Métricas IG lidas (sem alterações: reels 8–38 views; carrosséis 2–7). Nada aprovado por publicar. O David tem de dar o token de novo numa conversa."
+  },
+  {
+   "data": "2026-12-14",
+   "nota": "12:42: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox gywq) → sem Telegram e sem Top 5 de hoje → nada a criar nem a publicar. O David tem de dar o token de novo numa conversa."
+  },
+  {
+   "data": "2026-12-14",
+   "nota": "~12:55: David deu de novo o token na conversa (validado @lifeconomicshq_bot), guardado nos 2 caminhos do workbench (sandbox gywq). Sem mensagens novas no Telegram. Pesquisa feita e Top 5 enviado (msg 47; recomendados 1 🤖 e 2 📈). Se não responder até às 16h41, criar 1 e 2."
+  },
+  {
+   "data": "2026-12-14",
+   "nota": "16:41: sem resposta do David ao Top 5 → criados os 2 recomendados (reels): 1 IA local grátis (SwapList, 53 s) e 2 subida de juros da Fed (PriceThen, 62 s; dados verificados Fed/FRED). Pré-visualizações enviadas; só publico depois de ele aprovar. Telegram: 2 vídeos + msg 50 enviados 17:0x."
+  },
+  {
+   "data": "2026-12-14",
+   "nota": "21:41: sem mensagens novas no Telegram (token OK) → as 2 propostas de hoje (IA local grátis; subida da Fed) continuam à espera de aprovação; nada aprovado por publicar. Sem mensagens enviadas."
+  },
+  {
+   "data": "2026-12-15",
+   "nota": "09:41: token do @lifeconomicshq_bot em falta nos 2 caminhos do workbench (sandbox nxnr) → sem Telegram: mensagens do David por ler, sem pesquisa nem Top 5 (regra do AGENT.md). Todas as pastas de /mnt/files têm data de hoje 08:14 e a pasta lifeconomics não existe: o armazenamento parece ter sido recriado, o que explicaria o token desaparecer. Métricas IG lidas (sem alterações). As 2 propostas de 14/12 continuam sem aprovação → nada publicado. O David tem de dar o token de novo numa conversa."
+  },
+  {
+   "data": "2026-12-15",
+   "nota": "12:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox nxnr; /mnt/files recriado hoje 08:14) → sem Telegram: mensagens do David por ler e sem Top 5 de hoje → nada a criar. As 2 propostas de 14/12 continuam sem aprovação conhecida → nada publicado. O David tem de dar o token de novo numa conversa."
+  },
+  {
+   "data": "2026-12-15",
+   "nota": "16:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox nxnr) → sem Telegram: mensagens do David por ler. As 2 propostas de 14/12 (IA local grátis; subida da Fed) continuam sem aprovação conhecida → nada publicado. O David tem de dar o token de novo numa conversa."
+  },
+  {
+   "data": "2026-12-15",
+   "nota": "21:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox nxnr; .secrets vazia) → sem Telegram: mensagens do David por ler. As 2 propostas de 14/12 (IA local grátis; subida da Fed) continuam sem aprovação conhecida → nada publicado. O David tem de dar o token de novo numa conversa."
+  },
+  {
+   "data": "2026-12-16",
+   "nota": "09:41: token do @lifeconomicshq_bot em falta nos 2 caminhos do workbench (sandbox v3fl; /mnt/files com data de hoje 08:04, sem .secrets nem pasta lifeconomics) → sem Telegram: mensagens do David por ler, sem pesquisa nem Top 5 (regra do AGENT.md). Métricas IG lidas (sem alterações). As 2 propostas de 14/12 (IA local grátis; subida da Fed) continuam sem aprovação conhecida → nada publicado. O David tem de dar o token de novo numa conversa."
+  },
+  {
+   "data": "2026-12-16",
+   "nota": "12:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox v3fl; sem .secrets nem pasta lifeconomics) → sem Telegram: mensagens do David por ler e sem Top 5 de hoje → nada a criar. As 2 propostas de 14/12 (IA local grátis; subida da Fed) continuam sem aprovação conhecida → nada publicado. O David tem de dar o token de novo numa conversa."
+  },
+  {
+   "data": "2026-12-16",
+   "nota": "~13:55: David aprovou na conversa do Claude as 2 propostas de 14/12 → Fed publicada no IG e FB; IA local grátis marcada para 17/12 a partir das 15h (ver pendente). Token do Telegram ainda em falta."
+  },
+  {
+   "data": "2026-12-16",
+   "nota": "16:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox v3fl) → sem Telegram: mensagens do David por ler. Reel da Fed confirmado no IG (13:55); já saiu o post do dia e a IA local grátis (aprovada) só sai a 17/12 a partir das 15h → nada a publicar agora. O David tem de dar o token de novo numa conversa."
+  },
+  {
+   "data": "2026-12-16",
+   "nota": "21:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox v3fl) → sem Telegram: mensagens do David por ler. O post do dia (Fed) já saiu no IG e FB; a IA local grátis (aprovada) só sai a 17/12 a partir das 15h → nada a publicar agora. O David tem de dar o token de novo numa conversa."
+  },
+  {
+   "data": "2026-12-17",
+   "nota": "09:41: token do @lifeconomicshq_bot em falta nos 2 caminhos do workbench (sandbox p1rr; sem .secrets nem pasta lifeconomics) → sem Telegram: mensagens do David por ler, sem pesquisa nem Top 5 (regra do AGENT.md). Métricas IG lidas (Fed: 6 views). IA local grátis (aprovada) sai hoje a partir das 15h → publicar na execução das 16h41, mesmo sem token. O David tem de dar o token de novo numa conversa."
+  },
+  {
+   "data": "2026-12-17",
+   "nota": "12:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox g3rb; sem .secrets nem pasta lifeconomics) → sem Telegram: mensagens do David por ler; sem Top 5 de hoje → nada a criar. IA local grátis (aprovada) ainda não saiu no IG (confirmado) e só sai a partir das 15h → publicar na execução das 16h41, mesmo sem token. O David tem de dar o token de novo numa conversa."
+  },
+  {
+   "data": "2026-12-17",
+   "nota": "16:41: IA local grátis (2026-12-14-1, aprovada a 16/12) publicada como reel no IG e no FB. Token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox g3rb) → sem Telegram: David não avisado por lá e mensagens dele por ler. Não há mais nada aprovado em fila. O David tem de dar o token de novo numa conversa."
+  },
+  {
+   "data": "2026-12-17",
+   "nota": "21:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox g3rb) → sem Telegram: mensagens do David por ler. Reel da IA local grátis confirmado no IG (54 views, 45 de alcance, 1 guardado em 5h; melhor alcance até agora); o post do dia já saiu e não há mais nada aprovado em fila → nada a publicar. O David tem de dar o token de novo numa conversa."
+  },
+  {
+   "data": "2026-12-18",
+   "nota": "09:41: token do @lifeconomicshq_bot continua em falta nos 2 caminhos do workbench (sandbox e8fm; só .secrets/loja) → sem Telegram: mensagens do David por ler, sem pesquisa nem Top 5 (regra do AGENT.md). Métricas IG atualizadas (IA local: 108 views, 102 alcance). Nada aprovado em fila → nada a publicar. O David tem de dar o token de novo numa conversa."
+  },
+  {
+   "data": "2026-12-18",
+   "nota": "12:41: token do @lifeconomicshq_bot recriado no workbench (2 caminhos) e Telegram a funcionar; sem mensagens novas do David. Top 5 enviado (msg 56) + pré-visualizações (carrosséis e reels) das propostas 1 (💰 swaps grátis, 3D) e 2 (🧠 checklist 2027, 2D). Reel 1 sai às 16:41, reel 2 às 21:41 (IG + FB). Metricool 18/20 (2 de reserva) → não usar."
+  },
+  {
+   "data": "2026-12-18",
+   "nota": "12:41 (2.º disparo): token presente no workbench, Telegram OK, sem mensagens novas do David. Etapa B já feita → nada a criar; reel 1 sai às 16:41 e reel 2 às 21:41 (IG + FB)."
+  },
+  {
+   "data": "2026-12-18",
+   "nota": "16:41: Telegram OK (token presente, sandbox eakh). David respondeu «Opção 1» às 15:22 → reel 1 (swaps grátis, 3D) publicado no IG (DhGNVcphDHx) e FB (página Lifeconomics). Proposta 2 (checklist 2027) em espera: perguntado ao David (msg 71) se quer «2 sim» para 21:41. Metricool 18/20 → não usado."
+  },
+  {
+   "data": "2026-12-18",
+   "nota": "21:41: Telegram OK (token presente, sandbox fwap), sem mensagens novas do David. Reel 2 (checklist 2027) não publicado hoje (já saiu o reel 1; David só escolheu «Opção 1») → adiado para 19/12 16:41 salvo «2 não» (avisado, msg 72). Metricool 18/20 → não usado."
+  },
+  {
+   "data": "2026-12-19",
+   "nota": "09:41: token presente/recriado no workbench (sandbox x3bi), Telegram OK, sem mensagens novas do David. Métricas IG lidas. Pesquisa feita e Top 5 enviado (msg 73), recomendados 1 (🤖 mapa 2027 com IA) e 2 (📈 2 amigos/juros compostos). 16:41: publicar reel 2 (checklist) + carrossel 1 (swaps) no IG/FB. Sem melhoria do pipeline hoje (próxima: gravações de ecrã com Playwright). Metricool 18/20 → não usado."
+  },
+  {
+   "data": "2026-12-19",
+   "nota": "12:41: token presente no workbench (sandbox idz2), Telegram OK, sem mensagens novas do David → criadas as 2 recomendadas: 1 (🤖 mapa 2027 com 1 prompt de IA, ChatLesson + Bit 3D, 68 s, carrossel 6) e 2 (📈 2 amigos/juros compostos, nova composição TwoFriends, Bit 2D, 61 s, carrossel 5). Pré-visualizações enviadas (msgs 74–87) + texto X. Calendário: hoje 16:41 reel checklist + carrossel swaps; 21:41 reel 1; 20/12 16:41 reel 2 + carrossel checklist; 21–22/12 carrosséis 1 e 2. Metricool 18/20 → não usado."
+  },
+  {
+   "data": "2026-12-19",
+   "nota": "16:41: token presente (sandbox 6jw3), Telegram OK. David respondeu «Siga» (13:28) às propostas de hoje. Publicados reel checklist 2027 (IG DhIyRO6hKe4 + FB) e carrossel swaps (IG DhIyLVTByul). Aviso enviado (msg 89). 21:41: reel 2026-12-19-1 (IG+FB). Metricool 18/20 → não usado."
+  },
+  {
+   "data": "2026-12-19",
+   "nota": "21:41: token presente (sandbox 6jw3), Telegram OK, sem mensagens novas do David. Reel 2026-12-19-1 (mapa 2027 com IA, Bit 3D) publicado no IG (DhJUgqQx2X2) e FB. Aviso enviado (msg 90). Próximo: 20/12 16:41 reel 2 + carrossel checklist. Metricool 18/20 → não usado."
+  },
+  {
+   "data": "2026-12-20",
+   "nota": "09:41: token recriado no workbench (sandbox 95yp; faltava), Telegram OK, sem mensagens novas do David. Métricas IG lidas (2D > 3D). Pesquisa feita e Top 5 enviado (msg 91), recomendados 5 (🤖💰 $114/mês em IA → grátis, SwapList 2D) e 1 (📈 primeiros 100k). Hoje 16:41: reel 2026-12-19-2 (IG+FB) + carrossel 2026-12-18-2 (IG). Sem melhoria do pipeline nesta execução (próxima: gravações de ecrã com Playwright). Metricool 18/20 → não usado."
+  },
+  {
+   "data": "2026-12-20",
+   "nota": "12:41: token presente no workbench (sandbox 2yy7), Telegram OK, sem resposta do David ao Top 5 → criadas as 2 recomendadas: 1 (🤖💰 $75/mês em IA → grátis, SwapList 2D, 60 s, carrossel 4) e 2 (📈 primeiros 100k, PriceThen 3D com barras em anos, 59 s, carrossel 5). Renders em paralelo deram frames corrompidos → refeitos um a um e frames isolados corrigidos. Pré-visualizações enviadas (msgs 92–104) + texto X. Calendário: hoje 16:41 reel 2026-12-19-2 + carrossel 2026-12-18-2; 21:41 reel 2026-12-20-1; 21/12 16:41 reel 2026-12-20-2 + carrossel 2026-12-19-1; 22–24/12 carrosséis. Metricool 18/20 → não usado."
+  },
+  {
+   "data": "2026-12-20",
+   "nota": "16:41: token presente no workbench (sandbox 2yy7), Telegram OK, sem mensagens novas do David. Publicados reel 2026-12-19-2 (Alex vs Sam, IG DhLW5yPhGMK + FB) e carrossel 2026-12-18-2 (checklist 2027, IG DhLXDtTBMy1). Aviso enviado (msg 105). Próximo: 21:41 reel 2026-12-20-1 (IG+FB). Metricool 18/20 → não usado."
+  },
+  {
+   "data": "2026-12-20",
+   "nota": "21:41: token presente no workbench (sandbox 2yy7), Telegram OK, sem mensagens novas do David. Reel 2026-12-20-1 ($75/mês em IA → grátis, SwapList 2D) publicado no IG (DhL5WDoA2po) e FB (2421081238429042). Aviso enviado (msg 106). Próximo: 21/12 16:41 reel 2026-12-20-2 + carrossel 2026-12-19-1. Metricool 18/20 → não usado."
+  },
+  {
+   "data": "2026-12-21",
+   "nota": "09:41: token recriado no workbench (sandbox s0j0; faltava nos 2 caminhos), Telegram OK, sem mensagens novas do David. Métricas IG lidas. Pesquisa feita e Top 5 enviado (msg 107), recomendados 1 (💰) e 4 (🧠). Melhoria: gravações reais de ecrã. Hoje 16:41: reel 2026-12-20-2 (IG+FB) + carrossel 2026-12-19-1 (IG). Metricool 18/20 → não usado. Nota: o workbench devolve 403 (firewall) a células com comandos de shell (curl/subprocess) → usar só Python com requests."
+  },
+  {
+   "data": "2026-12-21",
+   "nota": "12:41: token presente (sandbox s0j0), Telegram OK. David respondeu «Opção 1» → criada só a 1 (💰 desafio 52 semanas, 67 s, 2D, carrossel 6); a 4 não foi feita. Frames 117 e 870 corrompidos no render → corrigidos com freezeframes. Pré-visualizações enviadas (msgs 110–118) + texto X. ATENÇÃO: «1 …» refere-se a 2026-12-21-1; «100k não» cancela o reel 2026-12-20-2. Calendário: hoje 16:41 reel 2026-12-20-2 + carrossel 2026-12-19-1; 22/12 reel 2026-12-21-1 + carrossel 2026-12-19-2; 23–25/12 carrosséis. NRF não publicou valor por pessoa em 2026 (não usar). Metricool 18/20 → não usado."
+  },
+  {
+   "data": "2026-12-21",
+   "nota": "16:41: token presente (sandbox s0j0), Telegram OK, sem mensagens novas do David. Publicados reel 2026-12-20-2 (primeiros 100k, IG DhN7ycoNJTn + FB 994608733489714) e carrossel 2026-12-19-1 (mapa 2027 com IA, IG DhN741FBbx_). Sem comentários por responder no IG. Aviso enviado no Telegram. Nada para as 21:41 além de ler mensagens. Próximo: 22/12 16:41 reel 2026-12-21-1 + carrossel 2026-12-19-2. Metricool 18/20 → não usado."
+  },
+  {
+   "data": "2026-12-21",
+   "nota": "21:41: token presente (sandbox s0j0), Telegram OK, sem mensagens novas do David. IG: 0 comentários nos últimos 12 posts; reel 2026-12-20-2 com 3 gostos em 5h. Nada por publicar hoje; nenhuma mensagem enviada. Próximo: 22/12 09:41 Top 5; 16:41 reel 2026-12-21-1 (IG+FB) + carrossel 2026-12-19-2 (IG). Metricool 18/20 → não usado."
+  },
+  {
+   "data": "2026-12-22",
+   "nota": "09:41: token recriado no workbench (sandbox facq; faltava nos 2 caminhos), Telegram OK, sem mensagens novas do David. Métricas IG lidas (reel primeiros 100k 3D: 326 views/287 alcance, o melhor de sempre). Pesquisa feita e Top 5 enviado (msg 120), recomendados 4 (🧠 $1.000 de 5 maneiras) e 1 (💰 calendário de compras). Melhoria: cena de gravação de ecrã no PriceThen. Hoje 16:41: reel 2026-12-21-1 (IG+FB) + carrossel 2026-12-19-2 (IG). Metricool 18/20 → não usado. Melhoria enviada ao David (msg 121, pede «ecrã sim/não»)."
+  },
+  {
+   "data": "2026-12-22",
+   "nota": "12:41: token presente (sandbox facq), Telegram OK, sem resposta do David ao Top 5 → criados os 2 recomendados: 2026-12-22-1 ($1.000 de 5 maneiras, 3D, 69 s, carrossel 5) e 2026-12-22-2 (melhor mês para comprar, 2D, 56 s, carrossel 4; PriceThen ganhou tipsList). Frames e slides verificados (badge sobreposto à nota corrigido com novo render). Pré-visualizações enviadas (msgs 122–133) + texto X. Calendário: hoje 16:41 reel 2026-12-21-1 + carrossel 2026-12-19-2; 23/12 reel 22-1 + carrossel 20-1; 24/12 reel 22-2 + carrossel 20-2; 25/12 carrossel 21-1; 26/12 carrossel 22-1; 27/12 carrossel 22-2. Metricool 18/20 → não usado."
+  },
+  {
+   "data": "2026-12-22",
+   "nota": "16:41: token recriado no workbench (sandbox q1l4; faltava nos 2 caminhos; 1.º pedido ao Telegram deu SSLError, repetido OK). Mensagem nova do David: «Siga» (tomada como OK geral; perguntei se era «ecrã sim»). Publicados reel 2026-12-21-1 (52 semanas, IG DhQgnW1Sw0- + FB 1180474454690091) e carrossel 2026-12-19-2 (2 amigos, IG DhQgxnXhX93). 0 comentários por responder no IG. Aviso enviado (msg 135). Próximo: 23/12 16:41 reel 2026-12-22-1 (IG+FB) + carrossel 2026-12-20-1. Metricool 18/20 → não usado."
+  }
+ ],
+ "melhorias": [
+  {
+   "data": "2026-12-03",
+   "feito": "Remotion: composição SwapList (cartões animados, contador, Bit no canto com anel que reage à voz, legendas)"
+  },
+  {
+   "data": "2026-12-03",
+   "feito": "Remotion: composição ChatLesson (conversa de telemóvel + conta + juros compostos) e ChatCarousel (5 slides)"
+  },
+  {
+   "data": "2026-12-03",
+   "feito": "Voz Kokoro TTS (am_michael, Apache-2.0, int8 CPU) é agora a voz por defeito em render_video.py/video_prep.py; Piper fica como reserva (LC_TTS=piper ou se o Kokoro falhar). Teste: posts/teste-kokoro (ChatLesson do post 3, 66 s). Enviado ao David para aprovar."
+  },
+  {
+   "data": "2026-12-03",
+   "feito": "David respondeu «Voz sim» no Telegram: Kokoro aprovado como voz por defeito."
+  },
+  {
+   "data": "2026-12-03",
+   "feito": "Remotion: composição PriceThen (preços então vs agora, barras, recibo, nota de $10 a encolher, curva de inflação) e PriceCarousel (5 slides)"
+  },
+  {
+   "data": "2026-12-07",
+   "feito": "PriceThen: cenas novas 'bars*' (barras horizontais) e 'tips' (dicas numeradas) + hookLimit; Still SubCarousel (carrossel com barras/dicas)"
+  },
+  {
+   "data": "2026-12-14",
+   "feito": "PriceThen: barras aceitam fmt 'pct' e o gancho funciona sem itens (para notícias de juros)."
+  },
+  {
+   "data": "2026-12-18",
+   "feito": "Remotion: composição Checklist (lista tapada → marca ponto a ponto, contador SCORE x/N, «comenta a tua pontuação») e Still ChecklistCarousel (capa + 1 ponto por slide + pontuação)."
+  },
+  {
+   "data": "2026-12-20",
+   "feito": "PriceThen/SubCarousel: barras com fmt 'yrs' (anos) e capa do SubCarousel sem itens (usa hookTag). Detetor de frames corrompidos (renders em paralelo geram ~100 frames partidos): renderizar SEMPRE um vídeo de cada vez e verificar; frames isolados corrigidos com ffmpeg freezeframes."
+  },
+  {
+   "data": "2026-12-21",
+   "feito": "Gravações reais de ecrã (melhoria 2): agente/gravar_ecra.py grava um site público em mp4 1080x1920 (scroll, destaque, zoom) a partir de um spec.json. Teste: posts/teste-gravacao-ecra (6 s, 30 s a gravar). Enviado ao David; falta aprovação dele e integrar como cena nas composições Remotion."
+  },
+  {
+   "data": "2026-12-21",
+   "feito": "PriceThen: cena 'tracker' (grelha de 52 semanas a encher, src/Tracker.tsx; keys = sincronizar com a voz), barras fmt 'usd0' (dólares sem cêntimos), gancho visível logo no 1.º frame quando há tracker; SubCarousel com slide de grelha em branco para guardar."
+  },
+  {
+   "data": "2026-12-22",
+   "feito": "Gravação real de ecrã integrada no Remotion: PriceThen aceita cenas 'screen*' com props screens [{file, title, label}] (telemóvel com mola, zoom lento, etiqueta REAL SCREEN); video_prep.py copia os mp4 para public/<id>/screenN.mp4. Teste: posts/teste-gravacao-ecra/cena_remotion.png. Enviado ao David."
+  },
+  {
+   "data": "2026-12-22",
+   "feito": "PriceThen/SubCarousel: tipsList (várias cenas de dicas 'tips','tips2'… com numeração contínua) para listas maiores (ex.: calendário de compras de 6 meses)."
+  }
+ ],
+ "testes_canto": [
+  {
+   "post": "2026-12-03-2",
+   "cantos": [
+    "br",
+    "bl"
+   ],
+   "nota": "alterna por cena"
+  },
+  {
+   "post": "2026-12-03-3",
+   "cantos": [
+    "br",
+    "bl"
+   ],
+   "nota": "alterna por cena; Bit a falar (catálogo novo)"
+  },
+  {
+   "post": "2026-12-03-4",
+   "cantos": [
+    "bl",
+    "br"
+   ],
+   "nota": "alterna por cena; começa à esquerda"
+  },
+  {
+   "post": "2026-12-07-1",
+   "cantos": [
+    "br",
+    "bl"
+   ],
+   "nota": "alterna por cena; PriceThen com barras+dicas"
+  },
+  {
+   "post": "2026-12-14-1",
+   "cantos": [
+    "bl",
+    "br"
+   ],
+   "nota": "SwapList IA local"
+  },
+  {
+   "post": "2026-12-14-2",
+   "cantos": [
+    "br",
+    "bl"
+   ],
+   "nota": "PriceThen só barras (formato % novo)"
+  },
+  {
+   "post": "2026-12-18-1",
+   "cantos": [
+    "br",
+    "bl"
+   ],
+   "nota": "SwapList com Bit 3D"
+  },
+  {
+   "post": "2026-12-18-2",
+   "cantos": [
+    "bl"
+   ],
+   "nota": "Checklist, só canto esquerdo"
+  },
+  {
+   "post": "2026-12-19-1",
+   "cantos": [
+    "bl",
+    "br"
+   ],
+   "nota": "ChatLesson com IA, Bit 3D"
+  },
+  {
+   "post": "2026-12-19-2",
+   "cantos": [
+    "br",
+    "bl"
+   ],
+   "nota": "TwoFriends corrida de 2 linhas"
+  },
+  {
+   "post": "2026-12-20-1",
+   "cantos": [
+    "bl",
+    "br"
+   ],
+   "nota": "SwapList IA 2D"
+  },
+  {
+   "post": "2026-12-20-2",
+   "cantos": [
+    "br",
+    "bl"
+   ],
+   "nota": "PriceThen anos até cada 100k, 3D"
+  },
+  {
+   "post": "2026-12-21-1",
+   "cantos": [
+    "bl",
+    "br"
+   ],
+   "nota": "PriceThen com grelha de 52 semanas, 2D"
+  },
+  {
+   "post": "2026-12-22-1",
+   "cantos": [
+    "br",
+    "bl"
+   ],
+   "nota": "PriceThen barras $1.000 de 5 maneiras, 3D"
+  },
+  {
+   "post": "2026-12-22-2",
+   "cantos": [
+    "bl"
+   ],
+   "nota": "PriceThen 2 cenas de dicas (calendário de compras), 2D"
+  }
+ ],
+ "pendente": [
+  {
+   "tarefa": "PRIORIDADE (David, 07/12): quando ele estiver no PC, pôr TODAS as redes a publicar de graça e sem limite, para deixar de depender do Metricool (20/mês). Lista: YouTube e Pinterest no Composio (alias lifeconomics, canal/conta da Lifeconomics); Threads pela API grátis da Meta (app de programador); TikTok pela Content Posting API (app de programador; sem auditoria da TikTok os posts saem só privados → pedir auditoria ou usar rascunho/inbox). Na 1.ª conversa com ele ao PC, lembrar-lhe isto logo no início.",
+   "quando": "próxima vez que o David estiver ao PC"
+  },
+  {
+   "tarefa": "publicar carrossel 2026-12-20-1 no IG (slide_1..4.jpg)",
+   "quando": "2026-12-23 16:41",
+   "nota": "com reel 2026-12-22-1"
+  },
+  {
+   "tarefa": "publicar carrossel 2026-12-20-2 no IG (slide_1..5.jpg)",
+   "quando": "2026-12-24 16:41",
+   "nota": "com reel 2026-12-22-2"
+  },
+  {
+   "tarefa": "publicar carrossel 2026-12-21-1 no IG (slide_1..6.jpg)",
+   "quando": "2026-12-25 16:41"
+  },
+  {
+   "tarefa": "publicar reel 2026-12-22-1 (IG+FB)",
+   "quando": "2026-12-23 16:41"
+  },
+  {
+   "tarefa": "publicar reel 2026-12-22-2 (IG+FB)",
+   "quando": "2026-12-24 16:41"
+  },
+  {
+   "tarefa": "publicar carrossel 2026-12-22-1 no IG (slide_1..5.jpg)",
+   "quando": "2026-12-26 16:41"
+  },
+  {
+   "tarefa": "publicar carrossel 2026-12-22-2 no IG (slide_1..4.jpg)",
+   "quando": "2026-12-27 16:41"
+  }
+ ],
+ "temas_publicados": [
+  {
+   "data": "2026-12-02",
+   "pilar": "apresentação",
+   "formato": "imagem",
+   "proposta": "001"
+  },
+  {
+   "data": "2026-12-03",
+   "pilar": "IA e apps",
+   "formato": "reel",
+   "proposta": "2026-12-03-1"
+  },
+  {
+   "data": "2026-12-03",
+   "pilar": "poupar",
+   "formato": "reel+carrossel",
+   "proposta": "2026-12-03-2"
+  },
+  {
+   "data": "2026-12-03",
+   "pilar": "mentalidade",
+   "formato": "reel+carrossel+pin",
+   "proposta": "2026-12-03-3"
+  },
+  {
+   "data": "2026-12-03",
+   "pilar": "investir",
+   "formato": "reel+carrossel+pin",
+   "proposta": "2026-12-03-4"
+  },
+  {
+   "data": "2026-12-07",
+   "pilar": "poupar",
+   "formato": "reel",
+   "proposta": "2026-12-07-1"
+  },
+  {
+   "data": "2026-12-10",
+   "pilar": "poupar",
+   "formato": "carrossel",
+   "proposta": "2026-12-07-1"
+  },
+  {
+   "data": "2026-12-16",
+   "pilar": "investir",
+   "formato": "reel",
+   "proposta": "2026-12-14-2"
+  },
+  {
+   "data": "2026-12-17",
+   "pilar": "IA e apps",
+   "formato": "reel",
+   "proposta": "2026-12-14-1"
+  },
+  {
+   "data": "2026-12-18",
+   "pilar": "poupar",
+   "formato": "reel",
+   "proposta": "2026-12-18-1"
+  },
+  {
+   "data": "2026-12-19",
+   "pilar": "mentalidade",
+   "formato": "reel",
+   "proposta": "2026-12-18-2"
+  },
+  {
+   "data": "2026-12-19",
+   "pilar": "poupar",
+   "formato": "carrossel",
+   "proposta": "2026-12-18-1"
+  },
+  {
+   "data": "2026-12-19",
+   "pilar": "ia",
+   "formato": "reel",
+   "proposta": "2026-12-19-1"
+  },
+  {
+   "data": "2026-12-20",
+   "pilar": "investir",
+   "formato": "reel",
+   "proposta": "2026-12-19-2"
+  },
+  {
+   "data": "2026-12-20",
+   "pilar": "mentalidade",
+   "formato": "carrossel",
+   "proposta": "2026-12-18-2"
+  },
+  {
+   "data": "2026-12-20",
+   "pilar": "ia/poupar",
+   "formato": "reel",
+   "proposta": "2026-12-20-1"
+  },
+  {
+   "data": "2026-12-21",
+   "pilar": "investir",
+   "formato": "reel",
+   "proposta": "2026-12-20-2"
+  },
+  {
+   "data": "2026-12-21",
+   "pilar": "ia",
+   "formato": "carrossel",
+   "proposta": "2026-12-19-1"
+  },
+  {
+   "data": "2026-12-22",
+   "pilar": "investir",
+   "formato": "carrossel",
+   "proposta": "2026-12-19-2"
+  },
+  {
+   "data": "2026-12-22",
+   "pilar": "poupar",
+   "formato": "reel",
+   "proposta": "2026-12-21-1"
+  }
+ ],
+ "desempenho": {
+  "atualizado": "2026-12-22",
+  "instagram": [
+   {
+    "link": "https://www.instagram.com/reel/DhDokTDhVwW/",
+    "tipo": "reel",
+    "views": 108,
+    "reach": 102,
+    "saved": 1,
+    "shares": 0
+   },
+   {
+    "link": "https://www.instagram.com/reel/DhAwf6FTsNx/",
+    "tipo": "reel",
+    "views": 7,
+    "reach": 7,
+    "saved": 0,
+    "shares": 0
+   },
+   {
+    "link": "https://www.instagram.com/p/Dgxm-58odiz/",
+    "tipo": "carrossel",
+    "views": 7,
+    "reach": 2,
+    "saved": 0,
+    "shares": 0,
+    "likes": 1
+   },
+   {
+    "link": "https://www.instagram.com/p/DgvCKqUoa9c/",
+    "tipo": "carrossel",
+    "views": 6,
+    "reach": 3,
+    "saved": 0,
+    "shares": 0
+   },
+   {
+    "link": "https://www.instagram.com/p/DgsdYdQFGAY/",
+    "tipo": "carrossel",
+    "views": 2,
+    "reach": 2,
+    "saved": 0,
+    "shares": 0
+   },
+   {
+    "link": "https://www.instagram.com/p/Dgqa6pinTID/",
+    "tipo": "carrossel",
+    "views": 4,
+    "reach": 3,
+    "saved": 0,
+    "shares": 0
+   },
+   {
+    "link": "https://www.instagram.com/reel/Dgp4myvKQWO/",
+    "tipo": "reel",
+    "views": 27,
+    "reach": 24,
+    "saved": 0,
+    "shares": 0
+   },
+   {
+    "link": "https://www.instagram.com/reel/DggE-gLtxcY/",
+    "tipo": "reel",
+    "views": 38,
+    "reach": 35,
+    "saved": 0,
+    "shares": 0
+   },
+   {
+    "link": "https://www.instagram.com/reel/DgflauvxpZm/",
+    "tipo": "reel",
+    "views": 11,
+    "reach": 9,
+    "saved": 0,
+    "shares": 0
+   },
+   {
+    "link": "https://www.instagram.com/reel/Dgd54iChQGq/",
+    "tipo": "reel",
+    "views": 26,
+    "reach": 10,
+    "saved": 3,
+    "shares": 0
+   },
+   {
+    "link": "https://www.instagram.com/reel/Dgd1_RbBOHf/",
+    "tipo": "reel",
+    "views": 8,
+    "reach": 5,
+    "saved": 0,
+    "shares": 0
+   },
+   {
+    "link": "https://www.instagram.com/p/DgdyInRCPOi/",
+    "tipo": "imagem",
+    "views": 10,
+    "reach": 3,
+    "saved": 0,
+    "shares": 0
+   }
+  ],
+  "resumo": "07/12: conta parada desde 03/12 (2 seguidores). Inflação (PriceThen, 📈) é o reel com mais alcance (35); SwapList (💰) o único com guardados (3). Ajuste: mais comparações de preços/números chocantes e listas pago→grátis.",
+  "seguidores_ig": 2,
+  "decisao_2026-12-07": "Mais comparação de preços (PriceThen, melhor alcance) e números chocantes no 1.º frame; 🤖 sem referência forte esta semana → não forçar.",
+  "decisao_2026-12-08": "Reel Netflix (PriceThen) 23 de alcance em 17h, 2.º melhor; carrossel quase sem alcance (1). Manter reels de comparação de preços; carrosséis só como complemento. Sem Top 5 hoje (sem token do Telegram).",
+  "decisao_2026-12-09": "IG: 0 gostos/coment. em todos os posts (8); carrosséis 07/12 e 08/12 sem interação. Manter reels de comparação de preços. Sem Top 5 hoje (sem token do Telegram).",
+  "decisao_2026-12-10": "Sem dados novos relevantes (carrosséis IG 0–3 views, 2 seguidores); reels continuam muito acima dos carrosséis → priorizar reels quando o Telegram voltar.",
+  "decisao_2026-12-13": "Sem dados novos (métricas IG iguais a 12/12; conta parada desde 10/12). Manter prioridade a reels de comparação de preços quando o Telegram voltar. Sem Top 5 (sem token).",
+  "decisao_2026-12-14": "Sem dados novos (métricas IG iguais; conta parada desde 10/12). Manter prioridade a reels de comparação de preços quando o Telegram voltar. Sem Top 5 (sem token). 12:55: token de volta; Top 5 puxa 🤖 e 📈 (sem posts desde 03/12; últimos 3 foram 💰).",
+  "decisao_2026-12-15": "Sem dados novos (métricas IG iguais a 13/12; nada publicado desde 10/12). Manter prioridade a reels. Sem Top 5 (sem token do Telegram).",
+  "decisao_2026-12-16": "Sem dados novos (métricas IG iguais a 15/12; nada publicado desde 10/12). Manter prioridade a reels. Sem Top 5 (sem token do Telegram).",
+  "decisao_2026-12-17": "Reel da Fed (📈, PriceThen) com 6 views/6 de alcance em ~20h, abaixo dos outros reels de preços (24–35 de alcance); cedo para concluir. Restantes posts iguais. Hoje sai 🤖 (IA local), pilar sem posts desde 03/12. Sem Top 5 (sem token do Telegram).",
+  "decisao_2026-12-18": "IA local grátis (SwapList, 2D, Bit bl/br) é o melhor reel: 108 views/102 alcance em 17h vs Fed 7 → mais pago→grátis com IA; notícias de juros rendem pouco. 12:41: Telegram de volta (token recriado). Top 5 enviado; feitos 💰 swaps de apps do dia a dia (SwapList, Bit 3D para comparar com o 2D) e 🧠 checklist 2027 (formato novo, puxa comentários).",
+  "decisao_2026-12-19": "Swaps 3D (18/12): 10 views/8 alcance em 17h vs IA local 2D 108/102 → 1.º dado a favor do 2D (ou do tema IA); próximo reel em 2D para confirmar. Top 5 puxa 🤖 e 📈 (atrasados); 🧠 sai hoje.",
+  "decisao_2026-12-20": "2D continua à frente: checklist 2D 23 views/22 alcance em 17h vs mapa IA 3D 13/12 e swaps 3D 15/13; IA local 2D (108) segue o melhor → próximos reels em 2D e formato pago→grátis com IA. Carrosséis rendem quase nada (1–7 views) → prioridade a reels. Top 5 recomenda 5 (💰/🤖 swaps de IA) e 1 (📈 primeiros 100k).",
+  "decisao_2026-12-21": "2D vs 3D ainda sem conclusão: mapa IA 3D subiu para 33 views/32 alcance e checklist 2D para 29/28 (parecidos); a vantagem do 2D vinha só do reel IA local (108/102), que pode ser do tema. Swaps IA 2D 16/15 em 12h, Alex vs Sam 2D 17/17 em 17h. Carrosséis quase a zero (0-7 views) → reels primeiro. Equilíbrio: 7 dias com 3 reels 🤖 e só 1 💰 e 1 🧠 → recomendados 1 (💰 desafio de poupança) e 4 (🧠 rendimento por idade).",
+  "decisao_2026-12-22": "Reel 'primeiros 100k' (📈, 3D, PriceThen barras) chegou a 326 views/287 alcance em 17h — 3x o melhor anterior → mais barras/comparações de números e 3D nos ganchos de investir. Carrosséis continuam 0–7 → reels primeiro. 🤖 acima do alvo (4/10 em 7 dias) → recomendados 4 (🧠/📈 $1.000 de 5 maneiras) e 1 (💰 calendário de compras)."
+ },
+ "top5": [
+  {
+   "data": "2026-12-18",
+   "n": 1,
+   "pilar": "💰 poupar",
+   "link": "https://www.instagram.com/reel/Dg0WlNuxJiG/",
+   "conta": "@augustoiago.js",
+   "numeros": "32,9k views, 1,2k gostos, 379 coment.",
+   "porque": "pago→grátis",
+   "como_melhorar": "apps do dia a dia com preços oficiais verificados"
+  },
+  {
+   "data": "2026-12-18",
+   "n": 2,
+   "pilar": "🧠 mentalidade",
+   "link": "https://www.instagram.com/reel/Dg0mvVeuf_N/",
+   "conta": "@humphreytalks",
+   "numeros": "124,7k views, 2,4k gostos, 199 coment.",
+   "porque": "checklist + diz a tua pontuação",
+   "como_melhorar": "pontuação animada + carrossel"
+  },
+  {
+   "data": "2026-12-18",
+   "n": 3,
+   "pilar": "📈 investir/números",
+   "link": "https://www.instagram.com/reel/Dg8U17FNs6y/",
+   "conta": "@humphreytalks",
+   "numeros": "120,6k views, 1,3k gostos",
+   "porque": "rendimento por idade",
+   "como_melhorar": "dados BLS"
+  },
+  {
+   "data": "2026-12-18",
+   "n": 4,
+   "pilar": "💰 poupar/dívidas",
+   "link": "https://www.instagram.com/reel/DhBW90whh0S/",
+   "conta": "@humphreytalks",
+   "numeros": "115k views, 3,2k gostos",
+   "porque": "usava vs não tocava",
+   "como_melhorar": "características em vez de marcas"
+  },
+  {
+   "data": "2026-12-18",
+   "n": 5,
+   "pilar": "🤖 IA",
+   "link": "https://www.instagram.com/reel/Dg4GwupvqeP/",
+   "conta": "@nick_saraev",
+   "numeros": "263,6k views, 7,1k coment.",
+   "porque": "grátis + comenta X",
+   "como_melhorar": "só ferramentas legítimas + poupança"
+  },
+  {
+   "data": "2026-12-19",
+   "n": 1,
+   "pilar": "🤖 IA",
+   "link": "https://www.instagram.com/reel/DhBEhTHhtTX/",
+   "conta": "@dini_inabottle",
+   "numeros": "16,6k views, 416 gostos, 473 coment.",
+   "porque": "metas 2027 → mapa do dinheiro com IA + comenta MONEY",
+   "como_melhorar": "prompt inteiro no ecrã + exemplo em dólares"
+  },
+  {
+   "data": "2026-12-19",
+   "n": 2,
+   "pilar": "📈 investir",
+   "link": "https://www.instagram.com/reel/DgilETdSA-c/",
+   "conta": "@humphreytalks",
+   "numeros": "49k views, 933 gostos",
+   "porque": "2 amigos, começos diferentes",
+   "como_melhorar": "contas verificadas + gráfico animado"
+  },
+  {
+   "data": "2026-12-19",
+   "n": 3,
+   "pilar": "🧠 mentalidade",
+   "link": "https://www.instagram.com/reel/DgliKEPPOB9/",
+   "conta": "@dreamnowfinancials",
+   "numeros": "908k views, 60k gostos, 4,7k coment.",
+   "porque": "4 níveis + em qual estás?",
+   "como_melhorar": "60 s + passo seguinte por nível"
+  },
+  {
+   "data": "2026-12-19",
+   "n": 4,
+   "pilar": "🤖 IA",
+   "link": "https://www.instagram.com/reel/DhHhPTyh-hP/",
+   "conta": "@mavgpt",
+   "numeros": "18,9k views, 134 gostos",
+   "porque": "pago→grátis em IA",
+   "como_melhorar": "limites oficiais dos planos grátis"
+  },
+  {
+   "data": "2026-12-19",
+   "n": 5,
+   "pilar": "📈 investir",
+   "link": "https://www.instagram.com/reel/Dgn7qpkhbAg/",
+   "conta": "@humphreytalks",
+   "numeros": "158k views, 2,2k gostos",
+   "porque": "notícia: bolsa 23h/dia",
+   "como_melhorar": "o que muda a longo prazo"
+  },
+  {
+   "data": "2026-12-20",
+   "n": 1,
+   "pilar": "📈 investir",
+   "link": "https://www.instagram.com/reel/Dg6e_9YRk9S/",
+   "conta": "@themarkethustle",
+   "numeros": "96,3k views, 963 gostos, 35 coment.",
+   "porque": "os primeiros 100k são os mais difíceis (gráfico)",
+   "como_melhorar": "contas verificadas + barras animadas 100k→1M"
+  },
+  {
+   "data": "2026-12-20",
+   "n": 2,
+   "pilar": "🤖💰 IA/poupar",
+   "link": "https://www.instagram.com/reel/Dg7JP01BY8v/",
+   "conta": "@mindhermoney_",
+   "numeros": "3k views, 59 coment.",
+   "porque": "5 coisas que a IA faz grátis + comenta KEEP",
+   "como_melhorar": "prompts no ecrã + poupança/ano"
+  },
+  {
+   "data": "2026-12-20",
+   "n": 3,
+   "pilar": "🧠 mentalidade",
+   "link": "https://www.tiktok.com/@tipsywealth/video/7721056619907271942",
+   "conta": "@tipsywealth",
+   "numeros": "8,4k views, 664 gostos, 219 guardados",
+   "porque": "5 hábitos para 2027",
+   "como_melhorar": "número concreto por hábito"
+  },
+  {
+   "data": "2026-12-20",
+   "n": 4,
+   "pilar": "🧠 mentalidade",
+   "link": "https://www.tiktok.com/@pwkglobal/video/7719143372895620372",
+   "conta": "@pwkglobal",
+   "numeros": "8,8k views, 89 partilhas, 172 guardados",
+   "porque": "7 decisões antes de 2027",
+   "como_melhorar": "60 s, 1 decisão por cena"
+  },
+  {
+   "data": "2026-12-20",
+   "n": 5,
+   "pilar": "🤖💰 IA/poupar",
+   "link": "https://www.instagram.com/reel/DhIZgTtvzju/",
+   "conta": "@editorsinventory",
+   "numeros": "3,3k views, 34 gostos",
+   "porque": "$114/mês em IA → alternativas grátis",
+   "como_melhorar": "SwapList 2D, só planos grátis oficiais"
+  },
+  {
+   "data": "2026-12-21",
+   "n": 1,
+   "pilar": "💰 poupar",
+   "link": "https://www.tiktok.com/@money_mindset_you/video/7719892085553466645",
+   "conta": "@money_mindset_you",
+   "numeros": "531,6k views, 9,6k gostos, 6,4k partilhas, 8,9k guardados (7 s)",
+   "porque": "desafio de poupança para guardar e enviar ao parceiro",
+   "como_melhorar": "$20/semana = $1.040 até ao Natal de 2027, contador animado"
+  },
+  {
+   "data": "2026-12-21",
+   "n": 2,
+   "pilar": "💰 poupar",
+   "link": "https://www.instagram.com/reel/DhEIa1dhgPN/",
+   "conta": "@marktilbury",
+   "numeros": "240,4k views, 5,6k gostos, 74 coment.",
+   "porque": "custo vs preço de um produto conhecido",
+   "como_melhorar": "4 coisas do dia a dia com fontes + poupança a fazer em casa"
+  },
+  {
+   "data": "2026-12-21",
+   "n": 3,
+   "pilar": "🤖 IA",
+   "link": "https://www.tiktok.com/@olegxyz/video/7719948679527812373",
+   "conta": "@olegxyz",
+   "numeros": "36k views, 1,6k gostos, 2,2k guardados (46 s)",
+   "porque": "cancela as subscrições + lista grátis",
+   "como_melhorar": "menos ferramentas, limites reais, poupança/ano"
+  },
+  {
+   "data": "2026-12-21",
+   "n": 4,
+   "pilar": "🧠 mentalidade",
+   "link": "https://www.instagram.com/reel/Dg8U17FNs6y/",
+   "conta": "@humphreytalks",
+   "numeros": "130,3k views, 1,4k gostos, 90 coment.",
+   "porque": "rendimento por idade: comparação",
+   "como_melhorar": "dados oficiais dos EUA em barras + passo seguinte"
+  },
+  {
+   "data": "2026-12-21",
+   "n": 5,
+   "pilar": "🧠 mentalidade",
+   "link": "https://www.tiktok.com/@carrr_uhhh/video/7721020586264235295",
+   "conta": "@carrr_uhhh",
+   "numeros": "47,2k views, 3,3k gostos, 461 guardados (102 s)",
+   "porque": "regras simples de low buy 2027",
+   "como_melhorar": "5 regras em 60 s, cada uma com um número"
+  },
+  {
+   "data": "2026-12-22",
+   "n": 1,
+   "pilar": "💰 poupar",
+   "link": "https://www.tiktok.com/@mrwalterchao/video/7721114090936044813",
+   "conta": "@mrwalterchao",
+   "numeros": "398k views, 35,6k gostos, 11,6k partilhas, 21,3k guardados (85 s)",
+   "porque": "melhor altura para comprar carro/TV/iPhone — lista para guardar",
+   "como_melhorar": "calendário 2027 mês a mês com fontes, Bit a apontar"
+  },
+  {
+   "data": "2026-12-22",
+   "n": 2,
+   "pilar": "💰 poupar",
+   "link": "https://www.tiktok.com/@businesswithnoah/video/7721014536270073101",
+   "conta": "@businesswithnoah",
+   "numeros": "490k views, 69,1k gostos, 8,9k partilhas, 22,3k guardados (64 s)",
+   "porque": "códigos secretos nos preços da Costco",
+   "como_melhorar": "códigos explicados: verdade vs mito"
+  },
+  {
+   "data": "2026-12-22",
+   "n": 3,
+   "pilar": "📈 investir",
+   "link": "https://www.tiktok.com/@tradionlabs/video/7720867654570970381",
+   "conta": "@tradionlabs",
+   "numeros": "127k views, 9,9k gostos, 4,9k guardados (52 s)",
+   "porque": "matemática de $1.000/mês em dividendos",
+   "como_melhorar": "quanto é preciso a 2/4/6% em barras + anos a $500/mês"
+  },
+  {
+   "data": "2026-12-22",
+   "n": 4,
+   "pilar": "🧠 mentalidade",
+   "link": "https://www.tiktok.com/@steven/video/7721684787919850774",
+   "conta": "@steven",
+   "numeros": "1,95M views, 124k gostos, 9,7k partilhas, 50,1k guardados (125 s)",
+   "porque": "o que farias com $1.000? (debate)",
+   "como_melhorar": "$1.000 de 5 maneiras ao fim de 10 anos, barras com fontes"
+  },
+  {
+   "data": "2026-12-22",
+   "n": 5,
+   "pilar": "🤖 IA",
+   "link": "https://www.tiktok.com/@beautyofanaquarius/video/7720009645288410382",
+   "conta": "@beautyofanaquarius",
+   "numeros": "35,9k views, 2,9k gostos, 1,6k guardados (13 s)",
+   "porque": "painel de dinheiro 2027 feito com ChatGPT",
+   "como_melhorar": "1 prompt grátis → painel, gravação real de ecrã"
+  }
+ ],
+ "top5_enviado": {
+  "data": "2026-12-22",
+  "telegram_msg_id": 120,
+  "recomendados": [
+   4,
+   1
+  ],
+  "prazo": "12:41"
+ },
+ "voz": "kokoro",
+ "testes_estilo": [
+  {
+   "post": "2026-12-14-1",
+   "estilo": "2d"
+  },
+  {
+   "post": "2026-12-18-1",
+   "estilo": "3d"
+  },
+  {
+   "post": "2026-12-18-2",
+   "estilo": "2d"
+  },
+  {
+   "post": "2026-12-19-1",
+   "estilo": "3d"
+  },
+  {
+   "post": "2026-12-19-2",
+   "estilo": "2d"
+  },
+  {
+   "post": "2026-12-20-1",
+   "estilo": "2d"
+  },
+  {
+   "post": "2026-12-20-2",
+   "estilo": "3d"
+  },
+  {
+   "post": "2026-12-21-1",
+   "estilo": "2d"
+  },
+  {
+   "post": "2026-12-22-1",
+   "estilo": "3d"
+  },
+  {
+   "post": "2026-12-22-2",
+   "estilo": "2d"
+  }
+ ]
 }
