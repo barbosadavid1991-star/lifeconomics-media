@@ -24,6 +24,8 @@ export type PriceThenProps = Omit<SwapListProps, "swaps" | "scenes"> & {
   bars?: BarsBlock[];
   tracker?: TrackerData;
   tips?: { title: string; items: { head: string; sub: string; save?: string }[] };
+  /* várias cenas de dicas: cenas 'tips', 'tips2'… usam tipsList[0], [1]… */
+  tipsList?: { title: string; items: { head: string; sub: string; save?: string }[] }[];
   /* gravações reais de ecrã (gravar_ecra.py → video_prep copia para public/<id>/screenN.mp4); cenas "screen*" */
   screens?: { src: string; title?: string; label?: string }[];
 };
@@ -354,10 +356,10 @@ const TrackerScene: React.FC<{ p: PriceThenProps; dur: number }> = ({ p, dur }) 
 };
 
 /* ---------- dicas (cartões numerados que entram um a um) ---------- */
-const TipsScene: React.FC<{ p: PriceThenProps; dur: number }> = ({ p, dur }) => {
+const TipsScene: React.FC<{ p: PriceThenProps; dur: number; tips?: PriceThenProps["tips"]; off?: number }> = ({ p, dur, tips: tb, off = 0 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const tips = p.tips!;
+  const tips = tb ?? p.tips!;
   const step = (dur * 0.8) / tips.items.length;
   return (
     <AbsoluteFill>
@@ -368,7 +370,7 @@ const TipsScene: React.FC<{ p: PriceThenProps; dur: number }> = ({ p, dur }) => 
           const active = frame >= i * step && frame < (i + 1) * step;
           return (
             <div key={i} style={{ display: "flex", gap: 26, alignItems: "center", background: "rgba(15,23,42,0.9)", border: `3px solid ${active ? YELLOW : "rgba(255,255,255,0.15)"}`, borderRadius: 34, padding: "26px 30px", opacity: t, translate: `${(1 - t) * 120}px 0px` }}>
-              <div style={{ width: 90, height: 90, borderRadius: 45, background: YELLOW, color: NAVY, fontSize: 56, fontWeight: 900, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>{i + 1}</div>
+              <div style={{ width: 90, height: 90, borderRadius: 45, background: YELLOW, color: NAVY, fontSize: 56, fontWeight: 900, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>{off + i + 1}</div>
               <div style={{ flex: 1 }}>
                 <div style={{ color: "white", fontSize: 44, fontWeight: 900, lineHeight: 1.1 }}>{it.head}</div>
                 <div style={{ color: "#cbd5e1", fontSize: 30, fontWeight: 700, marginTop: 6 }}>{it.sub}</div>
@@ -427,6 +429,7 @@ export const PriceThen: React.FC<PriceThenProps> = (p) => {
   const itemScenes = p.scenes.filter((s) => s.key.startsWith("item"));
   const barScenes = p.scenes.filter((s) => s.key.startsWith("bars"));
   const screenScenes = p.scenes.filter((s) => s.key.startsWith("screen"));
+  const tipScenes = p.scenes.filter((s) => s.key.startsWith("tips"));
   return (
     <AbsoluteFill style={{ fontFamily: "Inter", backgroundColor: NAVY }}>
       <Background />
@@ -451,8 +454,8 @@ export const PriceThen: React.FC<PriceThenProps> = (p) => {
               <TrackerScene p={p} dur={sc.dur} />
             ) : sc.key.startsWith("screen") && p.screens ? (
               <ScreenScene p={p} s={p.screens[screenScenes.indexOf(sc)]} dur={sc.dur} />
-            ) : sc.key === "tips" && p.tips ? (
-              <TipsScene p={p} dur={sc.dur} />
+            ) : sc.key.startsWith("tips") && (p.tipsList || p.tips) ? (
+              <TipsScene p={p} dur={sc.dur} tips={(p.tipsList ?? [p.tips!])[tipScenes.indexOf(sc)]} off={(p.tipsList ?? []).slice(0, tipScenes.indexOf(sc)).reduce((a, x) => a + x.items.length, 0)} />
             ) : (
               <ItemScene p={p} it={p.items[i]} n={i + 1} dur={sc.dur} />
             )}

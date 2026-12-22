@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-22-2-best-month-to-buy",
+ "composition": "PriceThen",
+ "music_seed": 62,
+ "title": "Stop paying full price in 2027: the best month to buy 6 big things",
+ "hookTag": "Buy it in the right month",
+ "pill": "2027 BUYING CALENDAR",
+ "bitCorners": [
+  "bl"
+ ],
+ "estilo": "2d",
+ "yearThen": 2026,
+ "yearNow": 2027,
+ "items": [],
+ "cpi": {
+  "amount": 1,
+  "factor": 1,
+  "avgRate": 0.0
+ },
+ "source": "Typical patterns: Consumer Reports, Edmunds",
+ "slideBits": [
+  "calendario",
+  "apontar_dir",
+  "explicar",
+  "polegar_cima"
+ ],
+ "tipsList": [
+  {
+   "title": "January → July",
+   "items": [
+    {
+     "head": "January: TVs & treadmills",
+     "sub": "Last year's TVs clear out before the big game"
+    },
+    {
+     "head": "February: furniture & mattresses",
+     "sub": "Presidents' Day sales"
+    },
+    {
+     "head": "July: outdoor furniture",
+     "sub": "Summer clearance + big online sale events"
+    }
+   ]
+  },
+  {
+   "title": "August → December",
+   "items": [
+    {
+     "head": "August: laptops & backpacks",
+     "sub": "Back-to-school deals"
+    },
+    {
+     "head": "September: last year's iPhone & grills",
+     "sub": "New models launch, old ones drop"
+    },
+    {
+     "head": "Nov–Dec: TVs, toys & cars",
+     "sub": "Black Friday + dealers chasing year-end goals"
+    }
+   ]
+  }
+ ],
+ "outroBig": "Wait for the month.",
+ "outroSmall": "Screenshot this calendar for 2027 📅",
+ "scenes": [
+  {
+   "key": "hook",
+   "say": "Stop paying full price in twenty twenty seven. Most big things go on sale in the same months every year. Here's the calendar.",
+   "gesto": "calendario"
+  },
+  {
+   "key": "tips",
+   "say": "January: TVs and treadmills. Stores clear out last year's TVs before the big game, and fitness gear goes on sale for New Year's goals. February: furniture and mattresses, with the Presidents' Day sales. July: outdoor furniture, as summer clearance starts.",
+   "gesto": "apontar_dir"
+  },
+  {
+   "key": "tips2",
+   "say": "August: laptops and backpacks, with back to school deals. September: last year's iPhone and gas grills, because new models come out and old ones drop. And November to December: TVs, toys and cars. Black Friday, plus dealers trying to hit their year end goals.",
+   "gesto": "explicar"
+  },
+  {
+   "key": "outro",
+   "say": "These are patterns, not promises, so always compare prices. Screenshot this calendar for twenty twenty seven, and send it to someone who's about to buy a TV.",
+   "gesto": "polegar_cima",
+   "pause": 0.8
+  }
+ ],
+ "swipe": "Swipe for the calendar →"
+}

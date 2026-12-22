@@ -1,0 +1,128 @@
+{
+ "id": "2026-12-22-1-1000-five-ways",
+ "composition": "PriceThen",
+ "music_seed": 61,
+ "title": "$1,000, 5 ways, 10 years later",
+ "hookTag": "$0 → $2,594",
+ "pill": "SAME $1,000",
+ "bitCorners": [
+  "br",
+  "bl"
+ ],
+ "estilo": "3d",
+ "yearThen": 2027,
+ "yearNow": 2037,
+ "items": [],
+ "cpi": {
+  "amount": 1,
+  "factor": 1,
+  "avgRate": 0.0
+ },
+ "source": "3% inflation · FDIC 0.38% · 4% HYSA · 10% S&P avg",
+ "slideBits": [
+  "choque",
+  "desconfiado",
+  "grafico_subir",
+  "explicar",
+  "polegar_cima"
+ ],
+ "bars": [
+  {
+   "title": "$1,000 after 10 years",
+   "sub": "The 3 \"safe\" ways",
+   "fmt": "usd0",
+   "rows": [
+    {
+     "label": "Spend it",
+     "value": 0.01,
+     "color": "#ef4444",
+     "note": "Gone. $0"
+    },
+    {
+     "label": "Under the mattress",
+     "value": 744,
+     "color": "#f59e0b",
+     "note": "Still $1,000, but buys only ~$744 of today's stuff"
+    },
+    {
+     "label": "Big-bank savings (0.38%)",
+     "value": 1039,
+     "color": "#94a3b8"
+    }
+   ],
+   "badge": "\"Safe\" still loses"
+  },
+  {
+   "title": "$1,000 after 10 years",
+   "sub": "The 2 ways that grow",
+   "fmt": "usd0",
+   "rows": [
+    {
+     "label": "Big-bank savings (0.38%)",
+     "value": 1039,
+     "color": "#94a3b8"
+    },
+    {
+     "label": "High-yield savings (4%)",
+     "value": 1480,
+     "color": "#38bdf8"
+    },
+    {
+     "label": "S&P 500 index fund (10% avg)",
+     "value": 2594,
+     "color": "#22c55e",
+     "note": "Long-run average. Some years drop 20%+"
+    }
+   ],
+   "badge": "Same $1,000. 2.5x."
+  }
+ ],
+ "tips": {
+  "title": "Before you invest it",
+  "items": [
+   {
+    "head": "Cover a surprise bill first",
+    "sub": "Keep a small emergency fund in high-yield savings"
+   },
+   {
+    "head": "Kill 20%+ card debt next",
+    "sub": "Paying off a 22% card is a 22% return, guaranteed"
+   },
+   {
+    "head": "Then invest and wait",
+    "sub": "Low-cost index fund, years not weeks"
+   }
+  ]
+ },
+ "outroBig": "Same $1,000.",
+ "outroSmall": "The only difference is where you put it. (Education, not advice.)",
+ "scenes": [
+  {
+   "key": "hook",
+   "say": "Same one thousand dollars. Five different choices. Ten years later, one is worth zero, and one is worth over twenty five hundred.",
+   "pose3d": "surpreso"
+  },
+  {
+   "key": "bars1",
+   "say": "Spend it, and it's gone. Hide it under the mattress, and it's still a thousand dollars, but with three percent inflation, it only buys about seven hundred and forty dollars of stuff. Leave it in a big bank savings account at the average rate, and you make thirty nine dollars. In ten years.",
+   "pose3d": "facepalm"
+  },
+  {
+   "key": "bars2",
+   "say": "A high yield savings account at four percent turns it into about fourteen hundred and eighty. And an S and P five hundred index fund, at its long run average of ten percent, gets you about twenty five hundred and ninety. Not guaranteed. Some years it drops twenty percent or more.",
+   "pose3d": "grafico_subir"
+  },
+  {
+   "key": "tips",
+   "say": "So before you invest it: one, keep a small emergency fund. Two, pay off any credit card above twenty percent. That's a guaranteed return. Three, then invest, and give it years, not weeks.",
+   "pose3d": "explicar"
+  },
+  {
+   "key": "outro",
+   "say": "Same thousand dollars. The only difference is where you put it. This is education, not advice. Which one are you? Comment below.",
+   "pose3d": "polegar_cima",
+   "pause": 0.8
+  }
+ ],
+ "swipe": "Swipe: which one are you? →"
+}

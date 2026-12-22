@@ -37,7 +37,8 @@ type SubProps = PriceThenProps & { slide: number; slideBits?: string[]; swipe?: 
 export const SubCarousel: React.FC<SubProps> = (props) => {
   const extra = props.tracker ? 1 : 0;
   const bars = props.bars ?? [];
-  const of = bars.length + 3 + extra;
+  const tl = props.tipsList ?? (props.tips ? [props.tips] : []);
+  const of = bars.length + tl.length + 2 + extra;
   const num = props.slide + 1;
   if (extra && props.slide === 1) {
     const t = props.tracker!;
@@ -110,14 +111,17 @@ export const SubCarousel: React.FC<SubProps> = (props) => {
       </Frame>
     );
   }
-  if (p.slide === bars.length + 1 && p.tips)
+  const tk = p.slide - bars.length - 1;
+  if (tk >= 0 && tk < tl.length) {
+    const tp = tl[tk];
+    const off = tl.slice(0, tk).reduce((a, x) => a + x.items.length, 0);
     return (
       <Frame n={num} of={of} src={p.source}>
-        <div style={{ position: "absolute", top: 100, left: 70, right: 70, fontSize: 70, fontWeight: 900, color: YELLOW }}>{p.tips.title}</div>
+        <div style={{ position: "absolute", top: 100, left: 70, right: 70, fontSize: 70, fontWeight: 900, color: YELLOW }}>{tp.title}</div>
         <div style={{ position: "absolute", top: 230, left: 60, right: 60, display: "flex", flexDirection: "column", gap: 24 }}>
-          {p.tips.items.map((t, i) => (
+          {tp.items.map((t, i) => (
             <div key={i} style={{ display: "flex", gap: 22, alignItems: "center", background: "rgba(15,23,42,0.9)", borderRadius: 30, padding: "22px 26px" }}>
-              <div style={{ width: 76, height: 76, borderRadius: 38, background: YELLOW, color: NAVY, fontSize: 46, fontWeight: 900, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>{i + 1}</div>
+              <div style={{ width: 76, height: 76, borderRadius: 38, background: YELLOW, color: NAVY, fontSize: 46, fontWeight: 900, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>{off + i + 1}</div>
               <div style={{ flex: 1 }}>
                 <div style={{ color: "white", fontSize: 38, fontWeight: 900, lineHeight: 1.1 }}>{t.head}</div>
                 <div style={{ color: "#cbd5e1", fontSize: 27, fontWeight: 700, marginTop: 4 }}>{t.sub}</div>
@@ -129,6 +133,7 @@ export const SubCarousel: React.FC<SubProps> = (props) => {
         <Bit name={bit(num - 1, "explicar")} />
       </Frame>
     );
+  }
   return (
     <Frame n={of} of={of}>
       <div style={{ position: "absolute", top: 160, left: 70, right: 70, color: "white", fontSize: 92, fontWeight: 900, lineHeight: 1.05 }}>{p.outroBig}</div>
