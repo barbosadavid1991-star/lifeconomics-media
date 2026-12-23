@@ -1,7 +1,7 @@
 {
   "telegram": {
     "chat_id": 1588121253,
-    "last_update_id": 104064380
+    "last_update_id": 104064381
   },
   "pausa": false,
   "propostas": [
@@ -251,7 +251,7 @@
       "titulo": "Stop paying $75/mo for AI tools",
       "pilar": "ia/poupar",
       "inspiracao": "reel editorsinventory DhIZgTtvzju (3,3k views)",
-      "estado": "reel publicado 20/12 21:44 (IG DhL5WDoA2po + FB); carrossel 23/12",
+      "estado": "reel publicado 20/12 21:44 (IG DhL5WDoA2po + FB); carrossel publicado 23/12 16:47 (IG DhTFmOShAp8)",
       "aprovada_por": "recomendada; sem resposta do David até 12:41 (msg 91); autorização permanente do David (18/12) para publicar as 2 recomendadas",
       "formatos": [
         "reel",
@@ -324,7 +324,7 @@
       "titulo": "$1,000, 5 ways, 10 years later",
       "pilar": "mentalidade/investir",
       "inspiracao": "tiktok @steven 7721684787919850774 (1,95M views)",
-      "estado": "criada 22/12 13:06; reel sai 23/12 16:41 (IG+FB), carrossel 26/12",
+      "estado": "reel publicado 23/12 16:46 (IG DhTFc2tsaGN + FB 1652570036550849); carrossel 26/12",
       "aprovada_por": "recomendada; sem resposta do David até 12:41 (Top 5 msg 120); autorização permanente do David (18/12)",
       "formatos": [
         "reel",
@@ -380,7 +380,7 @@
       "pilar": "ia",
       "inspiracao": "tiktok @reds_lashess 7721510756847553823 (40,8k views)",
       "estado": "criada 23/12; reel sai 25/12 16:41 (IG+FB), carrossel 28/12",
-      "aprovada_por": "recomendada; sem resposta do David à escolha até 12:41 (Top 5 msg 139); autorização permanente do David (18/12)",
+      "aprovada_por": "recomendada; sem resposta do David à escolha até 12:41 (Top 5 msg 139); autorização permanente do David (18/12); David escolheu «Quero o 2» (13:07) = Top 5 nº 2 = esta",
       "formatos": [
         "reel",
         "carrossel"
@@ -782,6 +782,30 @@
       "id": "18355630468265699",
       "link": "https://www.instagram.com/p/DhQgxnXhX93/",
       "quando": "2026-12-22T16:45"
+    },
+    {
+      "proposta": "2026-12-22-1",
+      "rede": "instagram reel",
+      "via": "composio",
+      "id": "17920032081597301",
+      "link": "https://www.instagram.com/reel/DhTFc2tsaGN/",
+      "quando": "2026-12-23T16:46"
+    },
+    {
+      "proposta": "2026-12-22-1",
+      "rede": "facebook reel (página Lifeconomics)",
+      "via": "composio",
+      "id": "1652570036550849",
+      "link": "https://www.facebook.com/reel/1652570036550849/",
+      "quando": "2026-12-23T16:45"
+    },
+    {
+      "proposta": "2026-12-20-1",
+      "rede": "instagram carrossel",
+      "via": "composio",
+      "id": "18152268022603059",
+      "link": "https://www.instagram.com/p/DhTFmOShAp8/",
+      "quando": "2026-12-23T16:47"
     }
   ],
   "metricool_mes": {
@@ -1128,6 +1152,10 @@
     {
       "data": "2026-12-23",
       "nota": "12:41: token presente (sandbox ov2f), Telegram OK. Mensagens do David: o token do robô (09:08; não registado; pedi-lhe para apagar a mensagem, msg 157) e «Montagem sim» (09:52, registado em melhorias). Sem escolha do Top 5 → criados os 2 recomendados: 2026-12-23-1 (dívidas com ChatGPT, 2D, 69 s, gravação real calculator.net, punch+cortes, carrossel 5) e 2026-12-23-2 (ganhaste $1M, 3D, 73 s, punch+cortes, carrossel 5; slides corrigidos: título a sobrepor e badge sobre a barra). Pré-visualizações enviadas (msgs 142–156) + texto X. Calendário: hoje 16:41 reel 2026-12-22-1 + carrossel 2026-12-20-1; 24/12 reel 2026-12-22-2 + carrossel 2026-12-20-2; 25/12 reel 2026-12-23-1 + carrossel 2026-12-21-1; 26/12 reel 2026-12-23-2 + carrossel 2026-12-22-1. Metricool 18/20 → não usado. Nota: só 2 núcleos de CPU (concurrency 2)."
+    },
+    {
+      "data": "2026-12-23",
+      "nota": "16:41: token presente (sandbox ov2f), Telegram OK. Mensagem do David: «Quero o 2» (13:07) = Top 5 nº 2 (dívidas com ChatGPT, 2026-12-23-1, já criado, sai 25/12); lotaria (2026-12-23-2) mantém-se para 26/12 salvo «lotaria não». Publicados reel 2026-12-22-1 ($1.000 de 5 maneiras, 3D; IG DhTFc2tsaGN + FB 1652570036550849) e carrossel 2026-12-20-1 (IA $75/mês; IG DhTFmOShAp8). Aviso enviado (msg 159). Próximo: 24/12 16:41 reel 2026-12-22-2 + carrossel 2026-12-20-2. Metricool 18/20 → não usado."
     }
   ],
   "melhorias": [
@@ -1338,11 +1366,6 @@
       "quando": "próxima vez que o David estiver ao PC"
     },
     {
-      "tarefa": "publicar carrossel 2026-12-20-1 no IG (slide_1..4.jpg)",
-      "quando": "2026-12-23 16:41",
-      "nota": "com reel 2026-12-22-1"
-    },
-    {
       "tarefa": "publicar carrossel 2026-12-20-2 no IG (slide_1..5.jpg)",
       "quando": "2026-12-24 16:41",
       "nota": "com reel 2026-12-22-2"
@@ -1504,6 +1527,18 @@
       "pilar": "poupar",
       "formato": "reel",
       "proposta": "2026-12-21-1"
+    },
+    {
+      "data": "2026-12-23",
+      "pilar": "mentalidade/investir",
+      "formato": "reel",
+      "proposta": "2026-12-22-1"
+    },
+    {
+      "data": "2026-12-23",
+      "pilar": "ia/poupar",
+      "formato": "carrossel",
+      "proposta": "2026-12-20-1"
     }
   ],
   "desempenho": {
