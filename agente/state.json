@@ -1124,6 +1124,10 @@
     {
       "data": "2026-12-23",
       "nota": "09:41: token recriado no workbench (sandbox yzji; faltava nos 2 caminhos), Telegram OK, sem mensagens novas do David. Métricas IG lidas (primeiros 100k 3D 372/330, carrosséis 0 alcance). Pesquisa feita (ScrapeCreators TikTok) e Top 5 enviado (msg 139), recomendados 2 (🤖 dívida com ChatGPT + gravação de ecrã) e 1 (🧠 lotaria, 3D). Melhoria 3: palavra-soco + zoom nos cortes no PriceThen. Hoje 16:41: reel 2026-12-22-1 (IG+FB) + carrossel 2026-12-20-1 (IG). Metricool 18/20 → não usado. Exemplo da melhoria enviado (msg 140)."
+    },
+    {
+      "data": "2026-12-23",
+      "nota": "12:41: token presente (sandbox ov2f), Telegram OK. Mensagens do David: o token do robô (09:08; não registado; pedi-lhe para apagar a mensagem, msg 157) e «Montagem sim» (09:52, registado em melhorias). Sem escolha do Top 5 → criados os 2 recomendados: 2026-12-23-1 (dívidas com ChatGPT, 2D, 69 s, gravação real calculator.net, punch+cortes, carrossel 5) e 2026-12-23-2 (ganhaste $1M, 3D, 73 s, punch+cortes, carrossel 5; slides corrigidos: título a sobrepor e badge sobre a barra). Pré-visualizações enviadas (msgs 142–156) + texto X. Calendário: hoje 16:41 reel 2026-12-22-1 + carrossel 2026-12-20-1; 24/12 reel 2026-12-22-2 + carrossel 2026-12-20-2; 25/12 reel 2026-12-23-1 + carrossel 2026-12-21-1; 26/12 reel 2026-12-23-2 + carrossel 2026-12-22-1. Metricool 18/20 → não usado. Nota: só 2 núcleos de CPU (concurrency 2)."
     }
   ],
   "melhorias": [
