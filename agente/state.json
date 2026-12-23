@@ -1,7 +1,7 @@
 {
   "telegram": {
     "chat_id": 1588121253,
-    "last_update_id": 104064378
+    "last_update_id": 104064380
   },
   "pausa": false,
   "propostas": [
@@ -368,6 +368,57 @@
       ],
       "caption": "Stop paying full price in 2027 📅 The best month to buy 6 big things:\n\n1. January: TVs & treadmills\n2. February: furniture & mattresses (Presidents' Day)\n3. July: outdoor furniture\n4. August: laptops & backpacks (back-to-school)\n5. September: last year's iPhone & grills\n6. Nov–Dec: TVs, toys & cars (Black Friday + year-end dealer goals)\n\nThese are typical sale patterns (Consumer Reports buying calendar, Edmunds), not promises. Always compare prices before you buy.\n\nScreenshot this 📸 and send it to someone about to buy a TV.\n\n#savemoney #moneytips #personalfinance #shoppingtips #frugalliving #2027goals",
       "texto_x": "Best month to buy in 2027:\nJan: TVs, treadmills\nFeb: furniture, mattresses\nJul: outdoor furniture\nAug: laptops\nSep: last year's iPhone, grills\nNov–Dec: TVs, toys, cars\nPatterns, not promises. Screenshot it."
+    },
+    {
+      "id": "2026-12-23-1",
+      "data": "2026-12-23",
+      "n": 1,
+      "top5_n": 2,
+      "pasta": "posts/2026-12-23-1-chatgpt-debt-plan",
+      "tipo": "video+carrossel",
+      "titulo": "1 free ChatGPT prompt that plans your debt payoff",
+      "pilar": "ia",
+      "inspiracao": "tiktok @reds_lashess 7721510756847553823 (40,8k views)",
+      "estado": "criada 23/12; reel sai 25/12 16:41 (IG+FB), carrossel 28/12",
+      "aprovada_por": "recomendada; sem resposta do David à escolha até 12:41 (Top 5 msg 139); autorização permanente do David (18/12)",
+      "formatos": [
+        "reel",
+        "carrossel"
+      ],
+      "estilo": "2d",
+      "composicao": "PriceThen (barras + tipsList + gravação real de ecrã calculator.net + punch + dynamicCuts) + SubCarousel (5 slides)",
+      "fontes": [
+        "cálculo próprio (simulação mês a mês, mínimos fixos $75/$45/$30)",
+        "calculator.net debt payoff calculator (gravação de ecrã)"
+      ],
+      "caption": "$4,800 on 3 credit cards. Minimums only = 58 months and ~$3,053 in interest 😬\n\nWith one free ChatGPT prompt and $300/month:\n• Avalanche (highest APR first) → 20 months, ~$990 interest\n• Snowball (smallest balance first) → 20 months, ~$1,043 interest, first card gone in month 5\n\n📋 Copy this prompt:\n\"Here are my debts: name, balance, APR, minimum payment. I can pay $___ a month in total. Make a month-by-month avalanche AND snowball payoff plan, with total interest for each.\"\n\n⚠️ Never paste account numbers. AI can get math wrong: double-check with a free debt payoff calculator.\n\nExample numbers ($2,500 @ 25%, $1,500 @ 20%, $800 @ 30%). Education, not financial advice.\n\nSave this for later 🔖\n\n#debtfree #chatgpt #personalfinance #moneytips #creditcarddebt #aitools",
+      "texto_x": "$4,800 on 3 cards:\nMinimums only → 58 months, ~$3,053 interest\n$300/mo avalanche plan → 20 months, ~$990\nPrompt: \"Here are my debts (name, balance, APR, min). I can pay $X/mo. Make an avalanche AND snowball plan with total interest.\"\nNo account numbers. Check the math."
+    },
+    {
+      "id": "2026-12-23-2",
+      "data": "2026-12-23",
+      "n": 2,
+      "top5_n": 1,
+      "pasta": "posts/2026-12-23-2-won-1-million",
+      "tipo": "video+carrossel",
+      "titulo": "You won $1 million. Here's what you actually keep.",
+      "pilar": "mentalidade",
+      "inspiracao": "tiktok @lawyerforworkers 7711497257857666318 (2,53M views)",
+      "estado": "criada 23/12; reel sai 26/12 16:41 (IG+FB), carrossel 29/12",
+      "aprovada_por": "recomendada; sem resposta do David à escolha até 12:41 (Top 5 msg 139); autorização permanente do David (18/12)",
+      "formatos": [
+        "reel",
+        "carrossel"
+      ],
+      "estilo": "3d",
+      "composicao": "PriceThen (barras + tipsList + punch + dynamicCuts) + SubCarousel (5 slides)",
+      "fontes": [
+        "IRS: 24% de retenção sobre prémios > $5.000",
+        "escalões federais 2025 (solteiro), cálculo próprio ~$326,7k",
+        "Powerball/Mega Millions anuidade: 30 pagamentos em 29 anos"
+      ],
+      "caption": "You won $1,000,000 🎉 Here's roughly what you keep:\n\n• Ticket says → $1,000,000\n• 24% is withheld when you claim, but the top federal bracket is 37% → ~$673,000 after full federal tax\n• In a ~10% tax state → ~$575,000 (some states charge 0%)\n\n5 steps before you tell anyone:\n1. Sign it, photograph both sides, lock it away\n2. Check if your state lets you stay anonymous (or claim through a trust)\n3. Hire a CPA, a fee-only advisor and a lawyer before you claim\n4. Decide lump sum vs annuity (big jackpots: 30 payments over 29 years)\n5. Park it somewhere boring (Treasuries, high-yield savings) and wait 6 months before big buys\n\nEstimates only (single filer, 2025 federal brackets). Education, not financial or tax advice.\n\nSend this to the friend who buys tickets every week 👇\n\n#lottery #moneymindset #personalfinance #taxes #financialliteracy #wealth",
+      "texto_x": "Won $1M? You keep less:\n24% withheld at claim\n~$673k after full federal tax (37% top bracket)\n~$575k in a ~10% tax state\nBefore telling anyone: lock the ticket, check anonymity, hire a CPA + lawyer, wait 6 months. (Estimates, not advice.)"
     }
   ],
   "publicacoes": [
@@ -1135,6 +1186,10 @@
     {
       "data": "2026-12-23",
       "feito": "Montagem dinâmica (melhoria 3): PriceThen aceita por cena 'punch' (palavra/número gigante com flash branco e zoom de 2,2x→1 nos primeiros 26 frames; 'punchColor' opcional) e a prop 'dynamicCuts' (zoom 1,06→1 em cada corte). Teste: posts/teste-montagem-dinamica (exemplo_punch.mp4, props do 2026-12-22-1). Enviado ao David para aprovar («montagem sim/não»)."
+    },
+    {
+      "data": "2026-12-23",
+      "feito": "David respondeu «Montagem sim» (09:52): palavra-soco + zoom nos cortes aprovados; a usar por defeito (punch nas cenas fortes, dynamicCuts true). Primeiros posts: 2026-12-23-1 e 2026-12-23-2."
     }
   ],
   "testes_canto": [
@@ -1255,6 +1310,22 @@
         "bl"
       ],
       "nota": "PriceThen 2 cenas de dicas (calendário de compras), 2D"
+    },
+    {
+      "post": "2026-12-23-1",
+      "cantos": [
+        "bl",
+        "br"
+      ],
+      "nota": "alterna por cena; com punch+cortes"
+    },
+    {
+      "post": "2026-12-23-2",
+      "cantos": [
+        "br",
+        "bl"
+      ],
+      "nota": "alterna por cena; com punch+cortes"
     }
   ],
   "pendente": [
@@ -1291,6 +1362,22 @@
     {
       "tarefa": "publicar carrossel 2026-12-22-2 no IG (slide_1..4.jpg)",
       "quando": "2026-12-27 16:41"
+    },
+    {
+      "tarefa": "publicar reel 2026-12-23-1 (IG+FB)",
+      "quando": "2026-12-25 16:41"
+    },
+    {
+      "tarefa": "publicar reel 2026-12-23-2 (IG+FB)",
+      "quando": "2026-12-26 16:41"
+    },
+    {
+      "tarefa": "publicar carrossel 2026-12-23-1 no IG (slide_1..5.jpg)",
+      "quando": "2026-12-28 16:41"
+    },
+    {
+      "tarefa": "publicar carrossel 2026-12-23-2 no IG (slide_1..5.jpg)",
+      "quando": "2026-12-29 16:41"
     }
   ],
   "temas_publicados": [
@@ -1879,6 +1966,14 @@
     {
       "post": "2026-12-22-2",
       "estilo": "2d"
+    },
+    {
+      "post": "2026-12-23-1",
+      "estilo": "2d"
+    },
+    {
+      "post": "2026-12-23-2",
+      "estilo": "3d"
     }
   ]
 }

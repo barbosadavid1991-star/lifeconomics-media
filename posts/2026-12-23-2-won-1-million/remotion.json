@@ -1,0 +1,127 @@
+{
+ "id": "2026-12-23-2-won-1-million",
+ "composition": "PriceThen",
+ "music_seed": 64,
+ "title": "You won $1 million. Here's what you actually keep.",
+ "hookTag": "$1,000,000 → ~$575k",
+ "pill": "BEFORE YOU TELL ANYONE",
+ "bitCorners": [
+  "br",
+  "bl"
+ ],
+ "estilo": "3d",
+ "dynamicCuts": true,
+ "yearThen": 2026,
+ "yearNow": 2027,
+ "items": [],
+ "cpi": {
+  "amount": 1,
+  "factor": 1,
+  "avgRate": 0.0
+ },
+ "source": "Estimate: single filer, 2025 federal brackets",
+ "slideBits": [
+  "choque",
+  "lupa",
+  "explicar",
+  "a_pensar",
+  "polegar_cima"
+ ],
+ "bars": [
+  {
+   "title": "A $1,000,000 prize",
+   "sub": "What actually lands in your bank",
+   "fmt": "usd0",
+   "rows": [
+    {
+     "label": "The ticket says",
+     "value": 1000000,
+     "color": "#facc15"
+    },
+    {
+     "label": "After full federal tax",
+     "value": 673000,
+     "color": "#f59e0b",
+     "note": "24% withheld at claim, top bracket 37%"
+    },
+    {
+     "label": "In a ~10% tax state",
+     "value": 575000,
+     "color": "#ef4444",
+     "note": "Some states charge 0%"
+    }
+   ],
+   "badge": "~42% gone"
+  }
+ ],
+ "tipsList": [
+  {
+   "title": "Before you tell anyone",
+   "items": [
+    {
+     "head": "Sign it and lock it away",
+     "sub": "Photo of both sides. Then say nothing"
+    },
+    {
+     "head": "Check if you can stay anonymous",
+     "sub": "Some states allow it, or a trust can claim"
+    },
+    {
+     "head": "Hire a CPA + fee-only advisor + lawyer",
+     "sub": "Before you claim, not after"
+    }
+   ]
+  },
+  {
+   "title": "Then do this",
+   "items": [
+    {
+     "head": "Lump sum or annuity?",
+     "sub": "Big jackpots: 30 payments over 29 years"
+    },
+    {
+     "head": "Park it and wait 6 months",
+     "sub": "Treasuries or high-yield savings. No big buys yet"
+    },
+    {
+     "head": "Set aside the tax you'll still owe",
+     "sub": "The 24% withheld is not the full bill"
+    }
+   ]
+  }
+ ],
+ "outroBig": "Wealth is what you keep.",
+ "outroSmall": "Estimates only. Education, not advice.",
+ "scenes": [
+  {
+   "key": "hook",
+   "say": "You just won a million dollars. Don't tell anyone yet. Because you won't keep a million. In some states you keep closer to five hundred and seventy five thousand.",
+   "pose3d": "surpreso",
+   "punch": "$1,000,000"
+  },
+  {
+   "key": "bars1",
+   "say": "When you claim, twenty four percent is withheld for federal tax. But the top bracket is thirty seven percent, so you'll owe more in April, leaving about six hundred and seventy three thousand. Live in a high tax state, and another hundred thousand can go. Some states charge zero.",
+   "pose3d": "facepalm",
+   "punch": "-42%",
+   "punchColor": "#ef4444"
+  },
+  {
+   "key": "tips",
+   "say": "So, before you tell anyone. One, sign the ticket, photograph both sides, and lock it away. Two, check if your state lets you stay anonymous, or claim through a trust. Three, hire a CPA, a fee only advisor, and a lawyer, before you claim.",
+   "pose3d": "explicar"
+  },
+  {
+   "key": "tips2",
+   "say": "Four, decide lump sum or annuity. Big jackpots pay thirty payments over twenty nine years. Five, park the money somewhere boring, like treasuries or high yield savings, and wait six months before any big purchase. And keep the extra tax you'll still owe.",
+   "pose3d": "a_pensar"
+  },
+  {
+   "key": "outro",
+   "say": "Wealth isn't what you win. It's what you keep. These are estimates, education, not advice. Send this to the friend who buys tickets every week.",
+   "pose3d": "polegar_cima",
+   "pause": 0.8
+  }
+ ],
+ "swipe": "Swipe for the 5 steps →"
+}

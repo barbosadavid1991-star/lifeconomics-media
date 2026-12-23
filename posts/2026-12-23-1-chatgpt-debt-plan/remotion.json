@@ -1,0 +1,50 @@
+{
+ "id": "2026-12-23-1-chatgpt-debt-plan",
+ "composition": "PriceThen",
+ "music_seed": 63,
+ "title": "1 free ChatGPT prompt that plans your debt payoff",
+ "hookTag": "58 months → 20",
+ "pill": "$4,800 ON 3 CARDS",
+ "bitCorners": ["bl", "br"],
+ "estilo": "2d",
+ "dynamicCuts": true,
+ "yearThen": 2026,
+ "yearNow": 2027,
+ "items": [],
+ "cpi": {"amount": 1, "factor": 1, "avgRate": 0.0},
+ "source": "Example: $2,500 @25% · $1,500 @20% · $800 @30%",
+ "slideBits": ["choque", "grafico_subir", "explicar", "portatil", "lupa", "polegar_cima"],
+ "screens": [{"file": "posts/2026-12-23-1-chatgpt-debt-plan/ecra.mp4", "title": "Then double-check it (free)", "label": "REAL SCREEN"}],
+ "bars": [
+  {"title": "$4,800 of card debt", "sub": "Interest you pay", "fmt": "usd0",
+   "rows": [
+    {"label": "Minimums only ($150/mo)", "value": 3053, "color": "#ef4444", "note": "58 months"},
+    {"label": "Snowball plan ($300/mo)", "value": 1043, "color": "#38bdf8", "note": "20 months · first card gone in 5"},
+    {"label": "Avalanche plan ($300/mo)", "value": 990, "color": "#22c55e", "note": "20 months · least interest"}
+   ],
+   "badge": "$2,000+ kept"}
+ ],
+ "tipsList": [
+  {"title": "Copy this prompt", "items": [
+   {"head": "\"Here are my debts: name, balance, APR, minimum.\"", "sub": "No account numbers. Ever."},
+   {"head": "\"I can pay $___ a month in total.\"", "sub": "Be honest. Leave room for groceries"},
+   {"head": "\"Make a month-by-month avalanche AND snowball plan, with total interest for each.\"", "sub": "Then pick the one you'll actually stick to"}
+  ]},
+  {"title": "Snowball or avalanche?", "items": [
+   {"head": "Avalanche: highest APR first", "sub": "Pays the least interest"},
+   {"head": "Snowball: smallest balance first", "sub": "Quick wins keep you going"},
+   {"head": "Both beat minimums by miles", "sub": "The plan matters more than the method"}
+  ]}
+ ],
+ "outroBig": "Debt-free in 20 months, not 58.",
+ "outroSmall": "Save this prompt. (Example numbers. Education, not advice.)",
+ "scenes": [
+  {"key": "hook", "say": "Four thousand eight hundred dollars on three credit cards. Paying the minimum takes almost five years. One free ChatGPT prompt cut it to twenty months.", "expr": "choque", "punch": "58 → 20"},
+  {"key": "bars1", "say": "Paying only the minimums, a hundred and fifty a month, costs about three thousand dollars in interest. Put three hundred a month into a real plan, and you pay around a thousand. That's two thousand dollars you keep.", "gesto": "grafico_subir", "punch": "$2,000", "punchColor": "#22c55e"},
+  {"key": "tips", "say": "Copy this prompt. Here are my debts: the name, the balance, the interest rate, and the minimum. Never your account numbers. I can pay this much a month in total. Make a month by month avalanche and snowball plan, with total interest for each.", "gesto": "portatil"},
+  {"key": "tips2", "say": "Avalanche pays the highest rate first, so you pay the least interest. Snowball pays the smallest balance first, so you get quick wins. Both destroy paying the minimum.", "gesto": "explicar"},
+  {"key": "screen1", "say": "AI can get math wrong, so plug the same numbers into a free debt payoff calculator, like this one, and check it matches.", "gesto": "lupa"},
+  {"key": "outro", "say": "Debt free in twenty months, not fifty eight. These are example numbers, education, not advice. Save this prompt for later.", "gesto": "polegar_cima", "pause": 0.8}
+ ],
+ "swipe": "Swipe for the prompt →"
+}
