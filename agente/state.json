@@ -1069,6 +1069,10 @@
     {
       "data": "2026-12-22",
       "nota": "21:41: token presente (sandbox q1l4), Telegram OK. Mensagem do David: «Sim» (17:15) = ecrã sim → gravações de ecrã aprovadas (registado em melhorias). Confirmação enviada (msg 137). IG: 0 comentários nos últimos 8 posts. Nada por publicar hoje. Próximo: 23/12 09:41 Top 5; 16:41 reel 2026-12-22-1 (IG+FB) + carrossel 2026-12-20-1 (IG). Metricool 18/20 → não usado."
+    },
+    {
+      "data": "2026-12-23",
+      "nota": "09:41: token recriado no workbench (sandbox yzji; faltava nos 2 caminhos), Telegram OK, sem mensagens novas do David. Métricas IG lidas (primeiros 100k 3D 372/330, carrosséis 0 alcance). Pesquisa feita (ScrapeCreators TikTok) e Top 5 enviado (msg 139), recomendados 2 (🤖 dívida com ChatGPT + gravação de ecrã) e 1 (🧠 lotaria, 3D). Melhoria 3: palavra-soco + zoom nos cortes no PriceThen. Hoje 16:41: reel 2026-12-22-1 (IG+FB) + carrossel 2026-12-20-1 (IG). Metricool 18/20 → não usado."
     }
   ],
   "melhorias": [
@@ -1127,6 +1131,10 @@
     {
       "data": "2026-12-22",
       "feito": "David respondeu «Sim» (17:15) à pergunta «ecrã sim?»: gravações de ecrã reais (cena screen* no PriceThen) aprovadas para usar quando o tema tiver site/app para mostrar."
+    },
+    {
+      "data": "2026-12-23",
+      "feito": "Montagem dinâmica (melhoria 3): PriceThen aceita por cena 'punch' (palavra/número gigante com flash branco e zoom de 2,2x→1 nos primeiros 26 frames; 'punchColor' opcional) e a prop 'dynamicCuts' (zoom 1,06→1 em cada corte). Teste: posts/teste-montagem-dinamica (exemplo_punch.mp4, props do 2026-12-22-1). Enviado ao David para aprovar («montagem sim/não»)."
     }
   ],
   "testes_canto": [
@@ -1408,8 +1416,17 @@
     }
   ],
   "desempenho": {
-    "atualizado": "2026-12-22",
+    "atualizado": "2026-12-23",
     "instagram": [
+      {
+        "link": "https://www.instagram.com/reel/DhN7ycoNJTn/",
+        "tipo": "reel",
+        "views": 372,
+        "reach": 330,
+        "saved": 0,
+        "shares": 1,
+        "likes": 4
+      },
       {
         "link": "https://www.instagram.com/reel/DhDokTDhVwW/",
         "tipo": "reel",
@@ -1419,93 +1436,73 @@
         "shares": 0
       },
       {
-        "link": "https://www.instagram.com/reel/DhAwf6FTsNx/",
+        "link": "https://www.instagram.com/reel/DhLW5yPhGMK/",
         "tipo": "reel",
-        "views": 7,
-        "reach": 7,
+        "views": 57,
+        "reach": 54,
         "saved": 0,
         "shares": 0
       },
       {
-        "link": "https://www.instagram.com/p/Dgxm-58odiz/",
-        "tipo": "carrossel",
-        "views": 7,
-        "reach": 2,
+        "link": "https://www.instagram.com/reel/DhQgnW1Sw0-/",
+        "tipo": "reel",
+        "views": 45,
+        "reach": 43,
+        "saved": 0,
+        "shares": 0
+      },
+      {
+        "link": "https://www.instagram.com/reel/DhJUgqQx2X2/",
+        "tipo": "reel",
+        "views": 33,
+        "reach": 32,
+        "saved": 0,
+        "shares": 0,
+        "likes": 2
+      },
+      {
+        "link": "https://www.instagram.com/reel/DhIyRO6hKe4/",
+        "tipo": "reel",
+        "views": 29,
+        "reach": 28,
+        "saved": 0,
+        "shares": 0,
+        "likes": 2
+      },
+      {
+        "link": "https://www.instagram.com/reel/DhL5WDoA2po/",
+        "tipo": "reel",
+        "views": 22,
+        "reach": 21,
         "saved": 0,
         "shares": 0,
         "likes": 1
       },
       {
-        "link": "https://www.instagram.com/p/DgvCKqUoa9c/",
+        "link": "https://www.instagram.com/reel/DhGNVcphDHx/",
+        "tipo": "reel",
+        "views": 15,
+        "reach": 13,
+        "saved": 0,
+        "shares": 0
+      },
+      {
+        "link": "https://www.instagram.com/p/DhQgxnXhX93/",
         "tipo": "carrossel",
-        "views": 6,
-        "reach": 3,
-        "saved": 0,
-        "shares": 0
+        "views": 0,
+        "reach": 0
       },
       {
-        "link": "https://www.instagram.com/p/DgsdYdQFGAY/",
+        "link": "https://www.instagram.com/p/DhN741FBbx_/",
         "tipo": "carrossel",
-        "views": 2,
-        "reach": 2,
-        "saved": 0,
-        "shares": 0
+        "views": 0,
+        "reach": 0
       },
       {
-        "link": "https://www.instagram.com/p/Dgqa6pinTID/",
+        "link": "https://www.instagram.com/p/DhLXDtTBMy1/",
         "tipo": "carrossel",
-        "views": 4,
-        "reach": 3,
-        "saved": 0,
-        "shares": 0
-      },
-      {
-        "link": "https://www.instagram.com/reel/Dgp4myvKQWO/",
-        "tipo": "reel",
-        "views": 27,
-        "reach": 24,
-        "saved": 0,
-        "shares": 0
-      },
-      {
-        "link": "https://www.instagram.com/reel/DggE-gLtxcY/",
-        "tipo": "reel",
-        "views": 38,
-        "reach": 35,
-        "saved": 0,
-        "shares": 0
-      },
-      {
-        "link": "https://www.instagram.com/reel/DgflauvxpZm/",
-        "tipo": "reel",
-        "views": 11,
-        "reach": 9,
-        "saved": 0,
-        "shares": 0
-      },
-      {
-        "link": "https://www.instagram.com/reel/Dgd54iChQGq/",
-        "tipo": "reel",
-        "views": 26,
-        "reach": 10,
-        "saved": 3,
-        "shares": 0
-      },
-      {
-        "link": "https://www.instagram.com/reel/Dgd1_RbBOHf/",
-        "tipo": "reel",
-        "views": 8,
-        "reach": 5,
-        "saved": 0,
-        "shares": 0
-      },
-      {
-        "link": "https://www.instagram.com/p/DgdyInRCPOi/",
-        "tipo": "imagem",
-        "views": 10,
-        "reach": 3,
-        "saved": 0,
-        "shares": 0
+        "views": 0,
+        "reach": 0
       }
     ],
     "resumo": "07/12: conta parada desde 03/12 (2 seguidores). Inflação (PriceThen, 📈) é o reel com mais alcance (35); SwapList (💰) o único com guardados (3). Ajuste: mais comparações de preços/números chocantes e listas pago→grátis.",
@@ -1523,7 +1520,8 @@
     "decisao_2026-12-19": "Swaps 3D (18/12): 10 views/8 alcance em 17h vs IA local 2D 108/102 → 1.º dado a favor do 2D (ou do tema IA); próximo reel em 2D para confirmar. Top 5 puxa 🤖 e 📈 (atrasados); 🧠 sai hoje.",
     "decisao_2026-12-20": "2D continua à frente: checklist 2D 23 views/22 alcance em 17h vs mapa IA 3D 13/12 e swaps 3D 15/13; IA local 2D (108) segue o melhor → próximos reels em 2D e formato pago→grátis com IA. Carrosséis rendem quase nada (1–7 views) → prioridade a reels. Top 5 recomenda 5 (💰/🤖 swaps de IA) e 1 (📈 primeiros 100k).",
     "decisao_2026-12-21": "2D vs 3D ainda sem conclusão: mapa IA 3D subiu para 33 views/32 alcance e checklist 2D para 29/28 (parecidos); a vantagem do 2D vinha só do reel IA local (108/102), que pode ser do tema. Swaps IA 2D 16/15 em 12h, Alex vs Sam 2D 17/17 em 17h. Carrosséis quase a zero (0-7 views) → reels primeiro. Equilíbrio: 7 dias com 3 reels 🤖 e só 1 💰 e 1 🧠 → recomendados 1 (💰 desafio de poupança) e 4 (🧠 rendimento por idade).",
-    "decisao_2026-12-22": "Reel 'primeiros 100k' (📈, 3D, PriceThen barras) chegou a 326 views/287 alcance em 17h — 3x o melhor anterior → mais barras/comparações de números e 3D nos ganchos de investir. Carrosséis continuam 0–7 → reels primeiro. 🤖 acima do alvo (4/10 em 7 dias) → recomendados 4 (🧠/📈 $1.000 de 5 maneiras) e 1 (💰 calendário de compras)."
+    "decisao_2026-12-22": "Reel 'primeiros 100k' (📈, 3D, PriceThen barras) chegou a 326 views/287 alcance em 17h — 3x o melhor anterior → mais barras/comparações de números e 3D nos ganchos de investir. Carrosséis continuam 0–7 → reels primeiro. 🤖 acima do alvo (4/10 em 7 dias) → recomendados 4 (🧠/📈 $1.000 de 5 maneiras) e 1 (💰 calendário de compras).",
+    "decisao_2026-12-23": "Primeiros 100k (3D, barras PriceThen) sobe para 372/330, o melhor de longe; 52 semanas (2D) 45 em 17h. Carrosséis IG com 0 alcance nos 4 últimos → manter carrosséis só como complemento (já agendados), sem criar mais por defeito. Mais 3D com número chocante no gancho; hoje puxar 🤖 (sem reel desde 20/12) e 🧠 (o mais viral)."
   },
   "top5": [
     {
@@ -1775,13 +1773,67 @@
       "numeros": "35,9k views, 2,9k gostos, 1,6k guardados (13 s)",
       "porque": "painel de dinheiro 2027 feito com ChatGPT",
       "como_melhorar": "1 prompt grátis → painel, gravação real de ecrã"
+    },
+    {
+      "data": "2026-12-23",
+      "n": 1,
+      "pilar": "🧠 mentalidade",
+      "link": "https://www.tiktok.com/@lawyerforworkers/video/7711497257857666318",
+      "conta": "@lawyerforworkers",
+      "numeros": "2,53M views, 254k gostos, 13,3k partilhas, 59k guardados (13 s)",
+      "formato_original": "vídeo curto falado",
+      "porque": "ganhaste a lotaria? protege-te antes de festejar",
+      "como_melhorar": "$1M: 5 passos antes de contar a alguém, com números reais (lump sum vs anuidade, impostos)"
+    },
+    {
+      "data": "2026-12-23",
+      "n": 2,
+      "pilar": "🤖 IA",
+      "link": "https://www.tiktok.com/@reds_lashess/video/7721510756847553823",
+      "conta": "@reds_lashess",
+      "numeros": "40,8k views, 2,6k gostos, 1,4k guardados (292 s)",
+      "formato_original": "vídeo falado longo",
+      "porque": "$1.000 de dívida paga em 13 dias com o ChatGPT",
+      "como_melhorar": "1 prompt grátis → plano de dívidas (avalanche vs bola de neve) com gravação real de ecrã"
+    },
+    {
+      "data": "2026-12-23",
+      "n": 3,
+      "pilar": "📈 investir",
+      "link": "https://www.tiktok.com/@tradingclarity_lab/video/7721356167049465110",
+      "conta": "@tradingclarity_lab",
+      "numeros": "66,4k views, 3k gostos, 824 guardados (79 s)",
+      "formato_original": "texto no ecrã",
+      "porque": "1% por dia: $1.000 → ~$37.000",
+      "como_melhorar": "barras 1%/dia vs semana vs mês vs ~10%/ano e porque 1%/dia é irrealista"
+    },
+    {
+      "data": "2026-12-23",
+      "n": 4,
+      "pilar": "💰 poupar",
+      "link": "https://www.tiktok.com/@ryahgirlmom/video/7721494706533715213",
+      "conta": "@ryahgirlmom",
+      "numeros": "48,2k views, 2,1k gostos, 757 partilhas, 1,8k guardados (39 s)",
+      "formato_original": "vídeo falado",
+      "porque": "podes ter dinheiro a receber do Target (ajuste de preço)",
+      "como_melhorar": "políticas de ajuste de preço das grandes lojas EUA verificadas, lista para guardar"
+    },
+    {
+      "data": "2026-12-23",
+      "n": 5,
+      "pilar": "🧠 mentalidade",
+      "link": "https://www.tiktok.com/@networthofficial/video/7720503887987281165",
+      "conta": "@networthofficial",
+      "numeros": "664k views, 148k gostos, 14,3k partilhas, 83k guardados (8 min)",
+      "formato_original": "vídeo longo motivacional",
+      "porque": "vais desperdiçar 2027 (motivação ano novo)",
+      "como_melhorar": "2027 em números: $5/dia = $1.825, 3 hábitos com contador"
     }
   ],
   "top5_enviado": {
-    "data": "2026-12-22",
-    "telegram_msg_id": 120,
+    "data": "2026-12-23",
     "recomendados": [
-      4,
+      2,
       1
     ],
     "prazo": "12:41"

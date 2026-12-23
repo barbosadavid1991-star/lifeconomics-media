@@ -8,7 +8,9 @@ import { TrackerData, TrackerGrid, money } from "./Tracker";
    poder de compra de uma nota de $10 a encolher e a lição. Dados verificados (BLS). Bit narra num canto. */
 
 export type PriceItem = { name: string; unit: string; tag: string; color: string; then: number; now: number };
-export type PriceScene = { key: string; say: string; expr?: string; gesto?: string; start: number; dur: number };
+export type PriceScene = { key: string; say: string; expr?: string; gesto?: string; start: number; dur: number;
+  /* montagem dinâmica: palavra gigante que "bate" no início da cena (ex.: "$2,594", "ZERO") */
+  punch?: string; punchColor?: string };
 export type PriceThenProps = Omit<SwapListProps, "swaps" | "scenes"> & {
   scenes: PriceScene[];
   pill?: string;
@@ -28,6 +30,8 @@ export type PriceThenProps = Omit<SwapListProps, "swaps" | "scenes"> & {
   tipsList?: { title: string; items: { head: string; sub: string; save?: string }[] }[];
   /* gravações reais de ecrã (gravar_ecra.py → video_prep copia para public/<id>/screenN.mp4); cenas "screen*" */
   screens?: { src: string; title?: string; label?: string }[];
+  /* zoom curto em cada corte de cena (montagem dinâmica) */
+  dynamicCuts?: boolean;
 };
 export type BarsBlock = { title: string; sub?: string; rows: { label: string; value: number; color?: string; note?: string }[]; badge?: string; suffix?: string; fmt?: "usd" | "usd0" | "pct" | "yrs" };
 
@@ -424,6 +428,33 @@ const Outro: React.FC<{ p: PriceThenProps }> = ({ p }) => {
   );
 };
 
+/* ---------- montagem dinâmica: palavra-soco + zoom de corte ---------- */
+const PUNCH_LEN = 26;
+const PunchWord: React.FC<{ text: string; color?: string }> = ({ text, color }) => {
+  const frame = useCurrentFrame();
+  if (frame > PUNCH_LEN) return null;
+  const sc = interpolate(frame, [0, 6, PUNCH_LEN], [2.2, 1, 0.92], { ...clamp, easing: ease });
+  const op = interpolate(frame, [0, 3, PUNCH_LEN - 7, PUNCH_LEN], [0, 1, 1, 0], clamp);
+  const flash = interpolate(frame, [0, 4], [0.55, 0], clamp);
+  const size = text.length > 9 ? 150 : text.length > 6 ? 190 : 240;
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none" }}>
+      <AbsoluteFill style={{ background: "white", opacity: flash }} />
+      <AbsoluteFill style={{ background: "rgba(5,12,40,0.78)", opacity: op }} />
+      <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", opacity: op }}>
+        <div style={{ fontSize: size, fontWeight: 900, color: color ?? YELLOW, scale: String(sc), rotate: "-3deg", textAlign: "center", padding: "0 40px", lineHeight: 1, textShadow: "0 14px 0 rgba(0,0,0,0.35)", letterSpacing: -4 }}>
+          {text}
+        </div>
+      </AbsoluteFill>
+    </AbsoluteFill>
+  );
+};
+const CutZoom: React.FC<{ on: boolean; children: React.ReactNode }> = ({ on, children }) => {
+  const frame = useCurrentFrame();
+  const z = on ? interpolate(frame, [0, 14], [1.06, 1], { ...clamp, easing: ease }) : 1;
+  return <AbsoluteFill style={{ scale: String(z) }}>{children}</AbsoluteFill>;
+};
+
 export const PriceThen: React.FC<PriceThenProps> = (p) => {
   const sp = p as unknown as SwapListProps;
   const itemScenes = p.scenes.filter((s) => s.key.startsWith("item"));
@@ -438,6 +469,7 @@ export const PriceThen: React.FC<PriceThenProps> = (p) => {
         const i = itemScenes.indexOf(sc);
         return (
           <Sequence key={sc.key} from={sc.start} durationInFrames={sc.dur} name={sc.key}>
+            <CutZoom on={!!p.dynamicCuts && sc.key !== "hook"}>
             {sc.key === "hook" ? (
               <Hook p={p} />
             ) : sc.key === "total" ? (
@@ -459,9 +491,15 @@ export const PriceThen: React.FC<PriceThenProps> = (p) => {
             ) : (
               <ItemScene p={p} it={p.items[i]} n={i + 1} dur={sc.dur} />
             )}
+            </CutZoom>
           </Sequence>
         );
       })}
+      {p.scenes.filter((sc) => sc.punch).map((sc) => (
+        <Sequence key={`punch-${sc.key}`} from={sc.start} durationInFrames={PUNCH_LEN + 1} name={`punch-${sc.key}`}>
+          <PunchWord text={sc.punch!} color={sc.punchColor} />
+        </Sequence>
+      ))}
       <Captions p={sp} />
       {p.bitMode === "body" ? <BitCorner p={sp} /> : <BitTalker p={sp} />}
       <div style={{ position: "absolute", bottom: 40, width: "100%", textAlign: "center", fontSize: 30, color: "rgba(255,255,255,0.55)", fontWeight: 700 }}>
