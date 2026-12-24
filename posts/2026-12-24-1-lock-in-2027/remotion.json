@@ -1,0 +1,125 @@
+{
+ "id": "2026-12-24-1-lock-in-2027",
+ "composition": "PriceThen",
+ "music_seed": 71,
+ "title": "Lock in 2027: 5 money rules with real numbers",
+ "hookTag": "$10/day → $52k",
+ "pill": "LOCK IN 2027",
+ "bitCorners": [
+  "bl",
+  "br"
+ ],
+ "estilo": "2d",
+ "dynamicCuts": true,
+ "yearThen": 2027,
+ "yearNow": 2037,
+ "items": [],
+ "cpi": {
+  "amount": 1,
+  "factor": 1,
+  "avgRate": 0.0
+ },
+ "source": "Own math: $304/mo for 10 years, example rates",
+ "slideBits": [
+  "festejar",
+  "grafico_subir",
+  "explicar",
+  "contar_um",
+  "polegar_cima"
+ ],
+ "bars": [
+  {
+   "title": "$10 a day, every day",
+   "sub": "Where it is 10 years later",
+   "fmt": "usd0",
+   "rows": [
+    {
+     "label": "Kept in a drawer",
+     "value": 36500,
+     "color": "#f59e0b"
+    },
+    {
+     "label": "High-yield savings (4%)",
+     "value": 44800,
+     "color": "#facc15",
+     "note": "Rates change"
+    },
+    {
+     "label": "Index fund (7% avg)",
+     "value": 52600,
+     "color": "#22c55e"
+    }
+   ],
+   "badge": "+$16k vs the drawer"
+  }
+ ],
+ "tipsList": [
+  {
+   "title": "Lock in rules 1–3",
+   "items": [
+    {
+     "head": "Pay yourself first",
+     "sub": "Auto-move 10% to savings on payday"
+    },
+    {
+     "head": "Build a $1,000 cushion",
+     "sub": "Then grow it to 3–6 months of costs"
+    },
+    {
+     "head": "Kill cards above 20% APR",
+     "sub": "Paying them off is a guaranteed 20% return"
+    }
+   ]
+  },
+  {
+   "title": "Lock in rules 4–5",
+   "items": [
+    {
+     "head": "Take the full 401(k) match",
+     "sub": "A 50–100% match is free money"
+    },
+    {
+     "head": "The 48-hour rule",
+     "sub": "Anything over $100 waits 2 days in the cart"
+    }
+   ]
+  }
+ ],
+ "outroBig": "Discipline compounds.",
+ "outroSmall": "Example math. Education, not advice.",
+ "scenes": [
+  {
+   "key": "hook",
+   "say": "Everyone says they're locking in for twenty twenty seven. Here's what locking in looks like for your money. Five rules, with real numbers.",
+   "expr": "festejar",
+   "punch": "LOCK IN"
+  },
+  {
+   "key": "bars1",
+   "say": "Start small. Ten dollars a day is about three hundred dollars a month. In a drawer, after ten years, that's thirty six thousand five hundred. In high yield savings at four percent, about forty four thousand. In an index fund at a seven percent average, about fifty two thousand. Same habit, sixteen thousand more.",
+   "expr": "ideia",
+   "gesto": "grafico_subir",
+   "punch": "$10/DAY",
+   "punchColor": "#22c55e"
+  },
+  {
+   "key": "tips",
+   "say": "Rule one, pay yourself first. Move ten percent to savings automatically on payday. Rule two, build a one thousand dollar cushion, then grow it to three to six months of costs. Rule three, kill any card above twenty percent interest. Paying it off is a guaranteed twenty percent return.",
+   "expr": "ideia",
+   "gesto": "contar_um"
+  },
+  {
+   "key": "tips2",
+   "say": "Rule four, if your job offers a 401k match, take all of it. That's free money. Rule five, anything over a hundred dollars waits forty eight hours in the cart. And a bonus, ten minutes every Sunday to check your money.",
+   "expr": "a_pensar",
+   "gesto": "explicar"
+  },
+  {
+   "key": "outro",
+   "say": "Motivation fades. Discipline compounds. This is example math, education, not advice. Screenshot the five rules, and comment locked if you're in.",
+   "expr": "riso",
+   "pause": 0.8
+  }
+ ],
+ "swipe": "Swipe for the 5 rules →"
+}
