@@ -1160,6 +1160,10 @@
     {
       "data": "2026-12-23",
       "nota": "21:41: token presente (sandbox ov2f), Telegram OK, sem mensagens novas do David. IG: 0 comentários nos últimos 8 posts. Nada por publicar hoje; nenhuma mensagem enviada. Próximo: 24/12 09:41 Top 5; 16:41 reel 2026-12-22-2 (IG+FB) + carrossel 2026-12-20-2 (IG). Metricool 18/20 → não usado."
+    },
+    {
+      "data": "2026-12-24",
+      "nota": "09:41: token recriado no workbench (sandbox 7vhb; faltava nos 2 caminhos), Telegram OK, sem mensagens novas do David. Métricas IG lidas (primeiros 100k 3D 377/332; carrosséis 0 alcance nos últimos 5 → prioridade a reels). Pesquisa feita (ScrapeCreators TikTok, 5 pesquisas) e Top 5 enviado (msg 160), recomendados 1 (💰 códigos Costco) e 2 (Saver's Match 2027). Melhoria: 1–3 feitas, 4 precisa do PC, 5 (DM automático) sem comentários para testar → saltada hoje. Hoje 16:41: reel 2026-12-22-2 (IG+FB) + carrossel 2026-12-20-2 (IG). Metricool 18/20 → não usado."
     }
   ],
   "melhorias": [
@@ -1546,7 +1550,7 @@
     }
   ],
   "desempenho": {
-    "atualizado": "2026-12-23",
+    "atualizado": "2026-12-24",
     "instagram": [
       {
         "link": "https://www.instagram.com/reel/DhN7ycoNJTn/",
@@ -1651,7 +1655,8 @@
     "decisao_2026-12-20": "2D continua à frente: checklist 2D 23 views/22 alcance em 17h vs mapa IA 3D 13/12 e swaps 3D 15/13; IA local 2D (108) segue o melhor → próximos reels em 2D e formato pago→grátis com IA. Carrosséis rendem quase nada (1–7 views) → prioridade a reels. Top 5 recomenda 5 (💰/🤖 swaps de IA) e 1 (📈 primeiros 100k).",
     "decisao_2026-12-21": "2D vs 3D ainda sem conclusão: mapa IA 3D subiu para 33 views/32 alcance e checklist 2D para 29/28 (parecidos); a vantagem do 2D vinha só do reel IA local (108/102), que pode ser do tema. Swaps IA 2D 16/15 em 12h, Alex vs Sam 2D 17/17 em 17h. Carrosséis quase a zero (0-7 views) → reels primeiro. Equilíbrio: 7 dias com 3 reels 🤖 e só 1 💰 e 1 🧠 → recomendados 1 (💰 desafio de poupança) e 4 (🧠 rendimento por idade).",
     "decisao_2026-12-22": "Reel 'primeiros 100k' (📈, 3D, PriceThen barras) chegou a 326 views/287 alcance em 17h — 3x o melhor anterior → mais barras/comparações de números e 3D nos ganchos de investir. Carrosséis continuam 0–7 → reels primeiro. 🤖 acima do alvo (4/10 em 7 dias) → recomendados 4 (🧠/📈 $1.000 de 5 maneiras) e 1 (💰 calendário de compras).",
-    "decisao_2026-12-23": "Primeiros 100k (3D, barras PriceThen) sobe para 372/330, o melhor de longe; 52 semanas (2D) 45 em 17h. Carrosséis IG com 0 alcance nos 4 últimos → manter carrosséis só como complemento (já agendados), sem criar mais por defeito. Mais 3D com número chocante no gancho; hoje puxar 🤖 (sem reel desde 20/12) e 🧠 (o mais viral)."
+    "decisao_2026-12-23": "Primeiros 100k (3D, barras PriceThen) sobe para 372/330, o melhor de longe; 52 semanas (2D) 45 em 17h. Carrosséis IG com 0 alcance nos 4 últimos → manter carrosséis só como complemento (já agendados), sem criar mais por defeito. Mais 3D com número chocante no gancho; hoje puxar 🤖 (sem reel desde 20/12) e 🧠 (o mais viral).",
+    "decisao_2026-12-24": "IG: reel 3D 'primeiros 100k' continua o melhor (377/332); '$1.000 5 maneiras' 3D 32/26 em 17 h com 1 guardado; carrosséis 0 alcance nos últimos 5 → carrosséis no IG não estão a ser distribuídos; manter reels como formato principal e carrossel só como complemento. 💰 poupar abaixo do alvo → recomendado Costco (💰) + Saver's Match (notícia)."
   },
   "top5": [
     {
@@ -1958,13 +1963,68 @@
       "formato_original": "vídeo longo motivacional",
       "porque": "vais desperdiçar 2027 (motivação ano novo)",
       "como_melhorar": "2027 em números: $5/dia = $1.825, 3 hábitos com contador"
+    },
+    {
+      "n": 1,
+      "pilar": "💰 poupar",
+      "link": "https://www.tiktok.com/@businesswithnoah/video/7721014536270073101",
+      "conta": "@businesswithnoah",
+      "numeros": "511k views, 72k gostos, 9,4k partilhas, 23k guardados (63 s)",
+      "formato_original": "vídeo falado com lista",
+      "porque": "códigos secretos dos preços da Costco",
+      "como_melhorar": "códigos verificados em cartões estilo etiqueta, Bit 3D com lupa",
+      "data": "2026-12-24"
+    },
+    {
+      "n": 2,
+      "pilar": "📈 investir/🧠 notícia",
+      "link": "https://www.tiktok.com/@brokesystem_/video/7721389883427851543",
+      "conta": "@brokesystem_",
+      "numeros": "145k views, 7,6k gostos, 3,1k partilhas, 5,2k guardados (62 s)",
+      "formato_original": "texto no ecrã + voz",
+      "porque": "Saver's Match: até $1.000/ano do governo a partir de 1/1/2027",
+      "como_melhorar": "regras verificadas (SECURE 2.0), contador $2.000 → +$1.000 e juros compostos",
+      "data": "2026-12-24"
+    },
+    {
+      "n": 3,
+      "pilar": "🤖 IA",
+      "link": "https://www.tiktok.com/@promptifexappofficial/video/7722158815059250446",
+      "conta": "@promptifexappofficial",
+      "numeros": "121k views, 5,5k gostos, 1,0k partilhas, 6,0k guardados (54 s)",
+      "formato_original": "gravação de ecrã",
+      "porque": "PDFs inteiros gastam o limite do Claude",
+      "como_melhorar": "5 truques para o plano grátis do ChatGPT/Claude durar mais, gravação real de ecrã",
+      "data": "2026-12-24"
+    },
+    {
+      "n": 4,
+      "pilar": "🧠 mentalidade",
+      "link": "https://www.tiktok.com/@samfreeflow/video/7720383426041318686",
+      "conta": "@samfreeflow",
+      "numeros": "397k views, 65k gostos, 2,8k partilhas, 21k guardados (205 s)",
+      "formato_original": "vídeo motivacional",
+      "porque": "metas 2027 / lock in",
+      "como_melhorar": "lock-in de dinheiro 2027: 5 regras com números, checklist",
+      "data": "2026-12-24"
+    },
+    {
+      "n": 5,
+      "pilar": "📈 investir",
+      "link": "https://www.tiktok.com/@zachtalksalot/video/7721555743303896350",
+      "conta": "@zachtalksalot",
+      "numeros": "46k views, 3,7k gostos, 1,3k guardados (58 s)",
+      "formato_original": "vídeo falado",
+      "porque": "23 anos, $80k: mapa para reformar milionário",
+      "como_melhorar": "barras com cálculo honesto e custo de começar 10 anos depois",
+      "data": "2026-12-24"
     }
   ],
   "top5_enviado": {
-    "data": "2026-12-23",
+    "data": "2026-12-24",
     "recomendados": [
-      2,
-      1
+      1,
+      2
     ],
     "prazo": "12:41"
   },
