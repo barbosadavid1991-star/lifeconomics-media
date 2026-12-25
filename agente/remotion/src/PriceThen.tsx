@@ -313,7 +313,7 @@ const BarsScene: React.FC<{ p: PriceThenProps; b: BarsBlock; dur: number }> = ({
     <AbsoluteFill>
       <div style={{ position: "absolute", top: 190, left: 70, right: 70, textAlign: "center", color: "white", fontSize: 66, fontWeight: 900, lineHeight: 1.1 }}>{b.title}</div>
       {b.sub && <div style={{ position: "absolute", top: 380, left: 70, right: 70, textAlign: "center", color: "#cbd5e1", fontSize: 38, fontWeight: 700 }}>{b.sub}</div>}
-      <div style={{ position: "absolute", top: 480, left: 70, right: 70, display: "flex", flexDirection: "column", gap: 40 }}>
+      <div style={{ position: "absolute", top: b.rows.length > 3 ? 440 : 480, left: 70, right: 70, display: "flex", flexDirection: "column", gap: b.rows.length > 3 ? 22 : 40 }}>
         {b.rows.map((r, i) => {
           const t = interpolate(frame, [12 + i * 22, 40 + i * 22], [0, 1], { ...clamp, easing: ease });
           return (
@@ -322,7 +322,7 @@ const BarsScene: React.FC<{ p: PriceThenProps; b: BarsBlock; dur: number }> = ({
                 <span>{r.label}</span>
                 <span style={{ color: r.color ?? YELLOW, fontWeight: 900, fontSize: 50 }}>{b.fmt === "pct" ? `${(r.value * t).toFixed(2)}%` : b.fmt === "yrs" ? `${(r.value * t).toFixed(1)} yrs` : b.fmt === "usd0" ? money(r.value * t) : usd(r.value * t)}{b.suffix ?? ""}</span>
               </div>
-              <div style={{ height: 64, background: "rgba(255,255,255,0.1)", borderRadius: 20 }}>
+              <div style={{ height: b.rows.length > 3 ? 48 : 64, background: "rgba(255,255,255,0.1)", borderRadius: 20 }}>
                 <div style={{ width: `${(r.value / max) * 100 * t}%`, height: "100%", background: r.color ?? YELLOW, borderRadius: 20 }} />
               </div>
               {r.note && <div style={{ color: "#94a3b8", fontSize: 28, fontWeight: 700, marginTop: 8 }}>{r.note}</div>}
@@ -374,7 +374,7 @@ const TipsScene: React.FC<{ p: PriceThenProps; dur: number; tips?: PriceThenProp
           const active = frame >= i * step && frame < (i + 1) * step;
           return (
             <div key={i} style={{ display: "flex", gap: 26, alignItems: "center", background: "rgba(15,23,42,0.9)", border: `3px solid ${active ? YELLOW : "rgba(255,255,255,0.15)"}`, borderRadius: 34, padding: "26px 30px", opacity: t, translate: `${(1 - t) * 120}px 0px` }}>
-              <div style={{ width: 90, height: 90, borderRadius: 45, background: YELLOW, color: NAVY, fontSize: 56, fontWeight: 900, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>{off + i + 1}</div>
+              <div style={{ width: 90, height: 90, borderRadius: 45, background: YELLOW, color: NAVY, fontSize: 56, fontWeight: 900, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>{(tips as any).icon ?? off + i + 1}</div>
               <div style={{ flex: 1 }}>
                 <div style={{ color: "white", fontSize: 44, fontWeight: 900, lineHeight: 1.1 }}>{it.head}</div>
                 <div style={{ color: "#cbd5e1", fontSize: 30, fontWeight: 700, marginTop: 6 }}>{it.sub}</div>

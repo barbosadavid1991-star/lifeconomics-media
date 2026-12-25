@@ -1,0 +1,136 @@
+{
+ "id": "2026-12-25-1-free-ai-jobs",
+ "composition": "PriceThen",
+ "music_seed": 77,
+ "title": "4 jobs you still pay people for that free AI already does",
+ "hookTag": "$419 → $0",
+ "pill": "STOP PAYING FOR THIS",
+ "bitCorners": [
+  "br",
+  "bl"
+ ],
+ "estilo": "3d",
+ "dynamicCuts": true,
+ "yearThen": 2026,
+ "yearNow": 2027,
+ "items": [],
+ "cpi": {
+  "amount": 1,
+  "factor": 1,
+  "avgRate": 0.0
+ },
+ "source": "Prices: Forbes, Rev, Terratra (2026)",
+ "slideBits": [
+  "choque",
+  "saco_dinheiro",
+  "portatil",
+  "lupa",
+  "polegar_cima"
+ ],
+ "bars": [
+  {
+   "title": "What a pro charges",
+   "sub": "Free AI version: $0",
+   "fmt": "usd0",
+   "rows": [
+    {
+     "label": "Resume rewrite",
+     "value": 150,
+     "color": "#ef4444"
+    },
+    {
+     "label": "Translate 1,000 words",
+     "value": 130,
+     "color": "#f59e0b"
+    },
+    {
+     "label": "Transcribe 1 hour",
+     "value": 119,
+     "color": "#facc15"
+    },
+    {
+     "label": "Caption a 10-min video",
+     "value": 20,
+     "color": "#22c55e"
+    }
+   ],
+   "badge": "$419 → $0"
+  }
+ ],
+ "tipsList": [
+  {
+   "title": "The free swaps",
+   "items": [
+    {
+     "head": "Resume → ChatGPT, Claude or Gemini",
+     "sub": "Paste the job ad + your CV. Free tiers"
+    },
+    {
+     "head": "Translation → DeepL or Google Translate",
+     "sub": "Free for everyday text"
+    },
+    {
+     "head": "Transcripts → Otter free or Whisper",
+     "sub": "300 free min a month, or Whisper on your PC"
+    },
+    {
+     "head": "Captions → YouTube Studio auto-captions",
+     "sub": "Free when you upload"
+    }
+   ]
+  },
+  {
+   "title": "The honest limits",
+   "items": [
+    {
+     "head": "AI makes things up",
+     "sub": "Check every line of your resume"
+    },
+    {
+     "head": "Official papers need a human",
+     "sub": "Certified translation: ~$20–$40 a page"
+    },
+    {
+     "head": "Names and numbers slip",
+     "sub": "Read transcripts and captions before you post"
+    }
+   ],
+   "icon": "!",
+   "restart": true
+  }
+ ],
+ "outroBig": "Pay for judgment, not typing.",
+ "outroSmall": "Prices vary. Free plans have limits.",
+ "scenes": [
+  {
+   "key": "hook",
+   "say": "You are still paying people four hundred dollars for jobs that free AI already does. Here are four, with the real prices, and the honest limits.",
+   "pose3d": "surpreso",
+   "punch": "$419"
+  },
+  {
+   "key": "bars1",
+   "say": "A professional resume rewrite starts around a hundred and fifty dollars, and top services charge up to six hundred. Translating a thousand words, about a hundred and thirty. A human transcript of one hour of audio, a hundred and nineteen. And captions for a ten minute video, about twenty. The free AI version of all four costs zero.",
+   "pose3d": "grafico_subir",
+   "punch": "$0",
+   "punchColor": "#22c55e"
+  },
+  {
+   "key": "tips",
+   "say": "Here are the swaps. Resume, paste the job ad and your CV into the free tier of ChatGPT, Claude or Gemini. Translation, DeepL or Google Translate. Transcripts, Otter gives you three hundred free minutes a month, or run Whisper on your own computer. Captions, YouTube Studio makes them free when you upload.",
+   "pose3d": "telemovel"
+  },
+  {
+   "key": "tips2",
+   "say": "Now the honest part. AI makes things up, so check every line of your resume. Official papers like a birth certificate still need a certified human translator, around twenty to forty dollars a page. And names and numbers slip, so read your transcripts and captions before you post.",
+   "pose3d": "explicar"
+  },
+  {
+   "key": "outro",
+   "say": "Pay people for judgment, not for typing. Save this for the next time someone quotes you a price, and send it to a friend who is still paying.",
+   "pose3d": "polegar_cima",
+   "pause": 0.8
+  }
+ ],
+ "swipe": "Swipe for the free swaps →"
+}

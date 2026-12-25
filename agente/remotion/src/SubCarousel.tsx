@@ -105,7 +105,7 @@ export const SubCarousel: React.FC<SubProps> = (props) => {
           ))}
         </div>
         {b.badge && (
-          <div style={{ position: "absolute", top: 880, left: 70, background: YELLOW, color: NAVY, fontSize: 54, fontWeight: 900, padding: "14px 34px", borderRadius: 26, rotate: "-3deg" }}>{b.badge}</div>
+          <div style={{ position: "absolute", top: Math.max(880, 390 + b.rows.length * 146 + 20), left: 70, background: YELLOW, color: NAVY, fontSize: 54, fontWeight: 900, padding: "14px 34px", borderRadius: 26, rotate: "-3deg" }}>{b.badge}</div>
         )}
         <Bit name={bit(num - 1, p.slide === 1 ? "desconfiado" : "facepalm")} h={300} />
       </Frame>
@@ -114,14 +114,14 @@ export const SubCarousel: React.FC<SubProps> = (props) => {
   const tk = p.slide - bars.length - 1;
   if (tk >= 0 && tk < tl.length) {
     const tp = tl[tk];
-    const off = tl.slice(0, tk).reduce((a, x) => a + x.items.length, 0);
+    const off = (tp as any).restart ? 0 : tl.slice(0, tk).reduce((a, x) => a + x.items.length, 0);
     return (
       <Frame n={num} of={of} src={p.source}>
         <div style={{ position: "absolute", top: 100, left: 70, right: 70, fontSize: 70, fontWeight: 900, color: YELLOW }}>{tp.title}</div>
         <div style={{ position: "absolute", top: 230, left: 60, right: 60, display: "flex", flexDirection: "column", gap: 24 }}>
           {tp.items.map((t, i) => (
             <div key={i} style={{ display: "flex", gap: 22, alignItems: "center", background: "rgba(15,23,42,0.9)", borderRadius: 30, padding: "22px 26px" }}>
-              <div style={{ width: 76, height: 76, borderRadius: 38, background: YELLOW, color: NAVY, fontSize: 46, fontWeight: 900, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>{off + i + 1}</div>
+              <div style={{ width: 76, height: 76, borderRadius: 38, background: YELLOW, color: NAVY, fontSize: 46, fontWeight: 900, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>{(tp as any).icon ?? off + i + 1}</div>
               <div style={{ flex: 1 }}>
                 <div style={{ color: "white", fontSize: 38, fontWeight: 900, lineHeight: 1.1 }}>{t.head}</div>
                 <div style={{ color: "#cbd5e1", fontSize: 27, fontWeight: 700, marginTop: 4 }}>{t.sub}</div>
