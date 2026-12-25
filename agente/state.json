@@ -300,7 +300,7 @@
    "titulo": "$20 a week = $1,040 by next Christmas",
    "pilar": "poupar",
    "inspiracao": "tiktok money_mindset_you 7719892085553466645 (531,6k views)",
-   "estado": "publicada: IG reel + FB reel (22/12 16:44); carrossel 25/12",
+   "estado": "publicada: IG reel + FB reel (22/12 16:44); IG carrossel (25/12 16:46)",
    "aprovada_por": "David no Telegram 21/12 10:55: «Opção 1»",
    "formatos": [
     "reel",
@@ -379,7 +379,7 @@
    "titulo": "1 free ChatGPT prompt that plans your debt payoff",
    "pilar": "ia",
    "inspiracao": "tiktok @reds_lashess 7721510756847553823 (40,8k views)",
-   "estado": "criada 23/12; reel sai 25/12 16:41 (IG+FB), carrossel 28/12",
+   "estado": "publicada: IG reel + FB reel (25/12 16:44); carrossel 28/12",
    "aprovada_por": "recomendada; sem resposta do David à escolha até 12:41 (Top 5 msg 139); autorização permanente do David (18/12); David escolheu «Quero o 2» (13:07) = Top 5 nº 2 = esta",
    "formatos": [
     "reel",
@@ -885,6 +885,30 @@
    "id": "17972584422219556",
    "link": "https://www.instagram.com/p/DhVqU1WhyUV/",
    "quando": "2026-12-24T16:45"
+  },
+  {
+   "proposta": "2026-12-23-1",
+   "rede": "instagram reel",
+   "via": "composio",
+   "id": "18429174847159274",
+   "link": "https://www.instagram.com/reel/DhYO7FFhQfr/",
+   "quando": "2026-12-25T16:44"
+  },
+  {
+   "proposta": "2026-12-23-1",
+   "rede": "facebook reel (página Lifeconomics)",
+   "via": "composio",
+   "id": "4857496184528417",
+   "link": "https://www.facebook.com/reel/4857496184528417/",
+   "quando": "2026-12-25T16:45"
+  },
+  {
+   "proposta": "2026-12-21-1",
+   "rede": "instagram carrossel",
+   "via": "composio",
+   "id": "18102520076124866",
+   "link": "https://www.instagram.com/p/DhYPFc9h8e8/",
+   "quando": "2026-12-25T16:46"
   }
  ],
  "metricool_mes": {
@@ -1263,6 +1287,10 @@
   {
    "data": "2026-12-25",
    "nota": "12:41: token presente (sandbox agyy), Telegram OK. David escolheu «2» (10:00) = Top 5 nº 2 (🤖 IA). Criado 2026-12-25-1 (3D, 81,8 s, barras 4 trabalhos $419 → $0 + trocas grátis + limites honestos; carrossel 5). Corrigido: 4.ª barra tapada pelo selo/legendas (barras compactas quando >3 linhas; SubCarousel selo abaixo das barras) e limites com «!» em vez de numeração 5–7. Pré-visualizações enviadas (vídeo, carrossel, texto X; msgs 178–179, com correção do título do reel de hoje). Calendário: hoje 16:41 reel 2026-12-23-1 + carrossel 2026-12-21-1; 26/12 reel 2026-12-23-2; 27/12 reel 2026-12-24-1; 28/12 reel 2026-12-25-1; carrossel 31/12. Metricool 18/20 → não usado."
+  },
+  {
+   "data": "2026-12-25",
+   "nota": "16:41: token presente (sandbox agyy), Telegram OK, sem mensagens novas do David. Publicados reel 2026-12-23-1 (ChatGPT plano de dívidas, 2D; IG DhYO7FFhQfr + FB 4857496184528417) e carrossel 2026-12-21-1 ($20/semana = $1.040; IG DhYPFc9h8e8). Aviso enviado (msg 180). Próximo: 26/12 16:41 reel 2026-12-23-2 (IG+FB) + carrossel 2026-12-22-1 (IG). Metricool 18/20 → não usado."
   }
  ],
  "melhorias": [
@@ -1490,7 +1518,8 @@
   },
   {
    "tarefa": "publicar carrossel 2026-12-21-1 no IG (slide_1..6.jpg)",
-   "quando": "2026-12-25 16:41"
+   "quando": "2026-12-25 16:41",
+   "feito": "2026-12-25 16:46"
   },
   {
    "tarefa": "publicar reel 2026-12-22-1 (IG+FB)",
@@ -1506,7 +1535,8 @@
   },
   {
    "tarefa": "publicar reel 2026-12-23-1 (IG+FB)",
-   "quando": "2026-12-25 16:41"
+   "quando": "2026-12-25 16:41",
+   "feito": "2026-12-25 16:46"
   },
   {
    "tarefa": "publicar reel 2026-12-23-2 (IG+FB)",
@@ -1681,6 +1711,18 @@
    "pilar": "investir",
    "formato": "carrossel",
    "proposta": "2026-12-20-2"
+  },
+  {
+   "data": "2026-12-25",
+   "pilar": "ia",
+   "formato": "reel",
+   "proposta": "2026-12-23-1"
+  },
+  {
+   "data": "2026-12-25",
+   "pilar": "poupar",
+   "formato": "carrossel",
+   "proposta": "2026-12-21-1"
   }
  ],
  "desempenho": {
