@@ -324,7 +324,7 @@
    "titulo": "$1,000, 5 ways, 10 years later",
    "pilar": "mentalidade/investir",
    "inspiracao": "tiktok @steven 7721684787919850774 (1,95M views)",
-   "estado": "reel publicado 23/12 16:46 (IG DhTFc2tsaGN + FB 1652570036550849); carrossel 26/12",
+   "estado": "reel publicado 23/12 16:46 (IG DhTFc2tsaGN + FB 1652570036550849); carrossel publicado 26/12 16:45 (IG DhazwJghASj)",
    "aprovada_por": "recomendada; sem resposta do David até 12:41 (Top 5 msg 120); autorização permanente do David (18/12)",
    "formatos": [
     "reel",
@@ -404,7 +404,7 @@
    "titulo": "You won $1 million. Here's what you actually keep.",
    "pilar": "mentalidade",
    "inspiracao": "tiktok @lawyerforworkers 7711497257857666318 (2,53M views)",
-   "estado": "criada 23/12; reel sai 26/12 16:41 (IG+FB), carrossel 29/12",
+   "estado": "reel publicado 26/12 16:44 (IG DhazuuRBE6p + FB 1631946738968576); carrossel 29/12",
    "aprovada_por": "recomendada; sem resposta do David à escolha até 12:41 (Top 5 msg 139); autorização permanente do David (18/12)",
    "formatos": [
     "reel",
@@ -963,6 +963,30 @@
    "id": "18102520076124866",
    "link": "https://www.instagram.com/p/DhYPFc9h8e8/",
    "quando": "2026-12-25T16:46"
+  },
+  {
+   "proposta": "2026-12-23-2",
+   "rede": "instagram reel",
+   "via": "composio",
+   "id": "18114160592270081",
+   "link": "https://www.instagram.com/reel/DhazuuRBE6p/",
+   "quando": "2026-12-26T16:44"
+  },
+  {
+   "proposta": "2026-12-23-2",
+   "rede": "facebook reel (página Lifeconomics)",
+   "via": "composio",
+   "id": "1631946738968576",
+   "link": "https://www.facebook.com/reel/1631946738968576/",
+   "quando": "2026-12-26T16:45"
+  },
+  {
+   "proposta": "2026-12-22-1",
+   "rede": "instagram carrossel",
+   "via": "composio",
+   "id": "18101531897679821",
+   "link": "https://www.instagram.com/p/DhazwJghASj/",
+   "quando": "2026-12-26T16:45"
   }
  ],
  "metricool_mes": {
@@ -1357,6 +1381,10 @@
   {
    "data": "2026-12-26",
    "nota": "12:41: token presente (sandbox cb9z), Telegram OK, sem resposta do David → criados os 2 recomendados: 2026-12-26-1 (💰 fundo de emergência $1.000, 2D, 73 s; Fed SHED 37% não cobrem $400; cartão 22% $1.115/$1.350) e 2026-12-26-2 (📈 $10k ouro vs S&P 500 vs dinheiro 20 anos, 3D, 70 s; ouro $632→$3.637, S&P $72,9k, ouro -34% do máx. 52 sem.). Carrosséis 5 slides cada. Pré-visualizações enviadas (msgs 182–194). Nota: no reel 1 o selo «+$350» tapa um pouco a nota «34 months to clear» (legível). Reel 1 reencodado para <10 MB depois do envio. Calendário: hoje 16:41 reel 2026-12-23-2 (IG+FB) + carrossel 2026-12-22-1 (IG); reels 29/12 e 30/12; carrosséis 01/01 e 02/01. Metricool 18/20 → não usado."
+  },
+  {
+   "data": "2026-12-26",
+   "nota": "16:41: token presente (sandbox cb9z), Telegram OK, sem mensagens novas do David. Publicados reel 2026-12-23-2 ($1M ganho, 3D; IG DhazuuRBE6p + FB 1631946738968576) e carrossel 2026-12-22-1 ($1.000 5 maneiras; IG DhazwJghASj). Aviso + texto X enviados (msg 195). Próximo: 27/12 16:41 reel 2026-12-24-1 (IG+FB) + carrossel 2026-12-22-2 (IG). Metricool 18/20 → não usado."
   }
  ],
  "melhorias": [
@@ -1609,7 +1637,8 @@
   },
   {
    "tarefa": "publicar carrossel 2026-12-22-1 no IG (slide_1..5.jpg)",
-   "quando": "2026-12-26 16:41"
+   "quando": "2026-12-26 16:41",
+   "feito": "2026-12-26 16:45"
   },
   {
    "tarefa": "publicar carrossel 2026-12-22-2 no IG (slide_1..4.jpg)",
@@ -1622,7 +1651,8 @@
   },
   {
    "tarefa": "publicar reel 2026-12-23-2 (IG+FB)",
-   "quando": "2026-12-26 16:41"
+   "quando": "2026-12-26 16:41",
+   "feito": "2026-12-26 16:45"
   },
   {
    "tarefa": "publicar carrossel 2026-12-23-1 no IG (slide_1..5.jpg)",
@@ -1821,6 +1851,18 @@
    "pilar": "poupar",
    "formato": "carrossel",
    "proposta": "2026-12-21-1"
+  },
+  {
+   "data": "2026-12-26",
+   "pilar": "mentalidade",
+   "formato": "reel",
+   "proposta": "2026-12-23-2"
+  },
+  {
+   "data": "2026-12-26",
+   "pilar": "mentalidade/investir",
+   "formato": "carrossel",
+   "proposta": "2026-12-22-1"
   }
  ],
  "desempenho": {
