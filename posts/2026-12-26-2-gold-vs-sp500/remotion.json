@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-26-2-gold-vs-sp500",
+ "composition": "PriceThen",
+ "music_seed": 97,
+ "title": "$10,000 in gold vs the S&P 500 vs cash, 20 years later",
+ "hookTag": "$10k → $72.9k",
+ "pill": "20 YEARS LATER",
+ "bitCorners": [
+  "br",
+  "bl"
+ ],
+ "estilo": "3d",
+ "dynamicCuts": true,
+ "yearThen": 2006,
+ "yearNow": 2026,
+ "items": [],
+ "cpi": {
+  "amount": 1,
+  "factor": 1,
+  "avgRate": 0.0
+ },
+ "source": "Gold spot · S&P 500 total return (clark.com) · BLS CPI",
+ "slideBits": [
+  "surpreso",
+  "grafico_subir",
+  "a_pensar",
+  "explicar",
+  "polegar_cima"
+ ],
+ "bars": [
+  {
+   "title": "$10,000 at the end of 2006",
+   "sub": "What it's worth today",
+   "fmt": "usd0",
+   "rows": [
+    {
+     "label": "Cash in a drawer",
+     "value": 10000,
+     "color": "#94a3b8",
+     "note": "Buys only ~$6,000 of today's stuff"
+    },
+    {
+     "label": "Gold",
+     "value": 57500,
+     "color": "#facc15",
+     "note": "$632 → $3,637 an ounce"
+    },
+    {
+     "label": "S&P 500 (dividends reinvested)",
+     "value": 72900,
+     "color": "#22c55e"
+    }
+   ],
+   "badge": "Stocks won. Gold was close."
+  },
+  {
+   "title": "Gold, price per ounce",
+   "sub": "The part nobody posts",
+   "fmt": "usd0",
+   "rows": [
+    {
+     "label": "End of 2006",
+     "value": 632,
+     "color": "#a3a3a3"
+    },
+    {
+     "label": "52-week high",
+     "value": 5518,
+     "color": "#facc15"
+    },
+    {
+     "label": "Now (24 Dec 2026)",
+     "value": 3637,
+     "color": "#ef4444",
+     "note": "34% below the peak"
+    }
+   ],
+   "badge": "-34% from the high"
+  }
+ ],
+ "tips": {
+  "title": "Before you pick one",
+  "items": [
+   {
+    "head": "Gold pays you nothing",
+    "sub": "No dividends, no interest. Only the price"
+   },
+   {
+    "head": "Stocks crash too",
+    "sub": "The S&P 500 fell 37% in 2008"
+   },
+   {
+    "head": "Time beats timing",
+    "sub": "Both needed 10+ years to look this good"
+   }
+  ]
+ },
+ "outroBig": "Same $10,000.",
+ "outroSmall": "Past returns don't promise future ones. Education, not advice.",
+ "scenes": [
+  {
+   "key": "hook",
+   "say": "Ten thousand dollars, twenty years ago. In cash, in gold, or in the S and P five hundred. One of them is worth over seventy two thousand today.",
+   "pose3d": "surpreso",
+   "punch": "$10K"
+  },
+  {
+   "key": "bars1",
+   "say": "Cash in a drawer is still ten thousand, but after inflation it buys about six thousand dollars of today's stuff. Gold went from six hundred thirty two dollars an ounce to about thirty six hundred, so roughly fifty seven thousand five hundred. And the S and P five hundred, with dividends reinvested, about seventy two thousand nine hundred.",
+   "pose3d": "grafico_subir",
+   "punch": "$72.9K",
+   "punchColor": "#22c55e"
+  },
+  {
+   "key": "bars2",
+   "say": "But here's the part nobody posts. In the last twelve months, gold hit about fifty five hundred an ounce. Today it's around thirty six hundred. That's thirty four percent below the high.",
+   "pose3d": "facepalm",
+   "punch": "-34%",
+   "punchColor": "#ef4444"
+  },
+  {
+   "key": "tips",
+   "say": "So before you pick one: gold pays you nothing, no dividends, no interest. Stocks crash too, the S and P fell thirty seven percent in two thousand eight. And both needed more than ten years to look this good.",
+   "pose3d": "explicar"
+  },
+  {
+   "key": "outro",
+   "say": "Same ten thousand dollars. Past returns don't promise future ones. This is education, not advice. Gold or stocks? Comment below.",
+   "pose3d": "polegar_cima",
+   "pause": 0.8
+  }
+ ],
+ "swipe": "Swipe: the full 20-year math →"
+}
