@@ -320,7 +320,7 @@ const BarsScene: React.FC<{ p: PriceThenProps; b: BarsBlock; dur: number }> = ({
             <div key={i} style={{ opacity: Math.min(1, t * 2) }}>
               <div style={{ display: "flex", justifyContent: "space-between", color: "white", fontSize: 40, fontWeight: 800, marginBottom: 10 }}>
                 <span>{r.label}</span>
-                <span style={{ color: r.color ?? YELLOW, fontWeight: 900, fontSize: 50 }}>{b.fmt === "pct" ? `${(r.value * t).toFixed(2)}%` : b.fmt === "yrs" ? `${(r.value * t).toFixed(1)} yrs` : b.fmt === "usd0" ? money(r.value * t) : usd(r.value * t)}{b.suffix ?? ""}</span>
+                <span style={{ color: r.color ?? YELLOW, fontWeight: 900, fontSize: 50 }}>{b.fmt === "pct" ? `${(r.value * t).toFixed(Number.isInteger(r.value) ? 0 : 2)}%` : b.fmt === "yrs" ? `${(r.value * t).toFixed(1)} yrs` : b.fmt === "usd0" ? money(r.value * t) : usd(r.value * t)}{b.suffix ?? ""}</span>
               </div>
               <div style={{ height: b.rows.length > 3 ? 48 : 64, background: "rgba(255,255,255,0.1)", borderRadius: 20 }}>
                 <div style={{ width: `${(r.value / max) * 100 * t}%`, height: "100%", background: r.color ?? YELLOW, borderRadius: 20 }} />

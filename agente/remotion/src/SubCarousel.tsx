@@ -96,7 +96,7 @@ export const SubCarousel: React.FC<SubProps> = (props) => {
             <div key={i}>
               <div style={{ display: "flex", justifyContent: "space-between", color: "white", fontSize: 38, fontWeight: 800, marginBottom: 8 }}>
                 <span>{r.label}</span>
-                <span style={{ color: r.color ?? YELLOW, fontWeight: 900, fontSize: 46 }}>{b.fmt === "pct" ? `${r.value.toFixed(2)}%` : b.fmt === "yrs" ? `${r.value.toFixed(1)} yrs` : b.fmt === "usd0" ? money(r.value) : usd(r.value)}{b.suffix ?? ""}</span>
+                <span style={{ color: r.color ?? YELLOW, fontWeight: 900, fontSize: 46 }}>{b.fmt === "pct" ? `${r.value.toFixed(Number.isInteger(r.value) ? 0 : 2)}%` : b.fmt === "yrs" ? `${r.value.toFixed(1)} yrs` : b.fmt === "usd0" ? money(r.value) : usd(r.value)}{b.suffix ?? ""}</span>
               </div>
               <div style={{ height: 52, background: "rgba(255,255,255,0.1)", borderRadius: 18 }}>
                 <div style={{ width: `${(r.value / max) * 100}%`, height: "100%", background: r.color ?? YELLOW, borderRadius: 18 }} />

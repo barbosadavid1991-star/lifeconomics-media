@@ -1,0 +1,51 @@
+{
+ "id": "2026-12-27-1-ai-money-checks",
+ "composition": "PriceThen",
+ "music_seed": 71,
+ "title": "AI got money questions wrong 57% of the time. 3 checks first.",
+ "hookTag": "57% WRONG",
+ "pill": "17 AI MODELS TESTED",
+ "bitCorners": ["bl", "br"],
+ "estilo": "3d",
+ "dynamicCuts": true,
+ "yearThen": 2026,
+ "yearNow": 2027,
+ "items": [],
+ "cpi": {"amount": 1, "factor": 1, "avgRate": 0.0},
+ "source": "Saturn study, Dec 2026 (via FT, The Times, InvestmentNews)",
+ "slideBits": ["surpreso", "a_pensar", "facepalm", "explicar", "telemovel", "polegar_cima"],
+ "screens": [{"file": "posts/2026-12-27-1-ai-money-checks/ecra.mp4", "title": "Redo the math (free)", "label": "REAL SCREEN"}],
+ "bars": [
+  {"title": "AI answers to money questions", "sub": "Share that were wrong or incomplete", "fmt": "pct",
+   "rows": [
+    {"label": "Easy questions (no math)", "value": 46, "color": "#facc15"},
+    {"label": "All questions (average)", "value": 57, "color": "#f97316"},
+    {"label": "Hard ones (tax rules + exact numbers)", "value": 88, "color": "#ef4444", "note": "Only 12% right"}
+   ],
+   "badge": "57% wrong"},
+  {"title": "$10,000 at 7% for 30 years", "sub": "The classic math slip to watch for", "fmt": "usd0",
+   "rows": [
+    {"label": "Simple-interest mistake", "value": 31000, "color": "#ef4444"},
+    {"label": "Correct (compound interest)", "value": 76123, "color": "#22c55e", "note": "10,000 × 1.07^30"}
+   ],
+   "badge": "$45,000 gap"}
+ ],
+ "tipsList": [
+  {"title": "3 checks before you act", "items": [
+   {"head": "Redo the math yourself", "sub": "Paste the numbers into a free calculator"},
+   {"head": "Ask for the source and the year", "sub": "Tax rules and limits change every year"},
+   {"head": "Confirm on the official site", "sub": "IRS.gov, your bank, your plan. Not the chatbot"}
+  ]}
+ ],
+ "outroBig": "Use AI to ask. Not to decide.",
+ "outroSmall": "Never paste account numbers into a chatbot. Education, not advice.",
+ "scenes": [
+  {"key": "hook", "say": "Researchers asked seventeen AI chatbots real money questions. Fifty seven percent of the answers were wrong or incomplete.", "pose3d": "surpreso", "punch": "57%", "punchColor": "#ef4444"},
+  {"key": "bars1", "say": "Even on easy questions with no math, almost half were wrong. On hard ones, with tax rules and exact numbers, eighty eight percent. Some answers even made up rules that don't exist.", "pose3d": "facepalm", "punch": "88%", "punchColor": "#ef4444"},
+  {"key": "bars2", "say": "Here's the classic slip. Ten thousand dollars at seven percent for thirty years. Simple interest says thirty one thousand. Compound interest says about seventy six thousand. That's a forty five thousand dollar gap.", "pose3d": "grafico_subir", "punch": "$45K", "punchColor": "#22c55e"},
+  {"key": "tips", "say": "So three checks before you act. One, redo the math yourself. Two, ask for the source and the year, because tax rules and limits change every year. Three, confirm it on the official site, not in the chatbot.", "pose3d": "explicar"},
+  {"key": "screen1", "say": "A free compound interest calculator takes thirty seconds. Put in the same numbers and compare.", "pose3d": "telemovel"},
+  {"key": "outro", "say": "Use AI to ask questions, not to make the decision. And never paste account numbers into a chatbot. Save this for later.", "pose3d": "polegar_cima", "pause": 0.8}
+ ],
+ "swipe": "Swipe: the 3 checks →"
+}
