@@ -1,7 +1,7 @@
 {
   "telegram": {
     "chat_id": 1588121253,
-    "last_update_id": 104064385
+    "last_update_id": 104064386
   },
   "pausa": false,
   "propostas": [
@@ -1451,6 +1451,10 @@
     {
       "data": "2026-12-27",
       "nota": "16:41: token presente (sandbox 9ccv), Telegram OK. Nova msg do David «Siga» (13:18, depois das pré-visualizações de 2026-12-27-1) = segue. Publicados reel 2026-12-24-1 (Lock in 2027, 2D; IG DhdYhnehHyH + FB 1699624695195753) e carrossel 2026-12-22-2 (best month to buy; IG DhdYqSlB_a8). Aviso + texto X enviados (msg 206). Próximo: 28/12 16:41 reel 2026-12-25-1 (IG+FB) + carrossel 2026-12-23-1 (IG). Metricool 18/20 → não usado."
+    },
+    {
+      "data": "2026-12-27",
+      "nota": "21:41: token presente (sandbox 9ccv), Telegram OK. Nova msg do David «Siga» (16:50, depois do aviso de publicação) = confirmação, nada a mudar. Nada por publicar (reel 2026-12-24-1 e carrossel 2026-12-22-2 já saíram às 16:41); nenhuma mensagem enviada. Próximo: 28/12 09:41 Top 5; 16:41 reel 2026-12-25-1 (IG+FB) + carrossel 2026-12-23-1 (IG). Metricool 18/20 → não usado."
     }
   ],
   "melhorias": [
