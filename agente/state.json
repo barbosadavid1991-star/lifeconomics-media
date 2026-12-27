@@ -1389,6 +1389,10 @@
     {
       "data": "2026-12-26",
       "nota": "21:41: token presente (sandbox cb9z), Telegram OK, sem mensagens novas do David. Nada por publicar hoje (reel 2026-12-23-2 e carrossel 2026-12-22-1 já saíram às 16:41); nenhuma mensagem enviada. Próximo: 27/12 09:41 Top 5; 16:41 reel 2026-12-24-1 (IG+FB) + carrossel 2026-12-22-2 (IG). Metricool 18/20 → não usado."
+    },
+    {
+      "data": "2026-12-27",
+      "nota": "09:41: token recriado no workbench (sandbox yp9d; faltava nos 2 caminhos), Telegram OK, sem mensagens novas do David. Métricas IG lidas (primeiros $100k 377/332 segue o melhor; $1M ganho 3D 10/7 em 17h; carrosséis 0–1 em 8 seguidos). Pesquisa (ScrapeCreators TikTok, 5 pesquisas) e Top 5 enviado (msg 196), recomendados 1 (💰 no-spend January) e 3 (📈 divisão do salário $4.000 em barras 3D). Melhoria: 1–3 feitas, 4 precisa do PC, 5 sem comentários para testar → saltada. Hoje 16:41: reel 2026-12-24-1 (IG+FB) + carrossel 2026-12-22-2 (IG). Metricool 18/20 → não usado."
     }
   ],
   "melhorias": [
@@ -1870,7 +1874,7 @@
     }
   ],
   "desempenho": {
-    "atualizado": "2026-12-25",
+    "atualizado": "2026-12-27",
     "instagram": [
       {
         "link": "https://www.instagram.com/reel/DhN7ycoNJTn/",
@@ -1978,7 +1982,8 @@
     "decisao_2026-12-23": "Primeiros 100k (3D, barras PriceThen) sobe para 372/330, o melhor de longe; 52 semanas (2D) 45 em 17h. Carrosséis IG com 0 alcance nos 4 últimos → manter carrosséis só como complemento (já agendados), sem criar mais por defeito. Mais 3D com número chocante no gancho; hoje puxar 🤖 (sem reel desde 20/12) e 🧠 (o mais viral).",
     "decisao_2026-12-24": "IG: reel 3D 'primeiros 100k' continua o melhor (377/332); '$1.000 5 maneiras' 3D 32/26 em 17 h com 1 guardado; carrosséis 0 alcance nos últimos 5 → carrosséis no IG não estão a ser distribuídos; manter reels como formato principal e carrossel só como complemento. 💰 poupar abaixo do alvo → recomendado Costco (💰) + Saver's Match (notícia).",
     "decisao_2026-12-25": "IG: $1.000 5 maneiras 3D subiu para 41/36 (1 guardado); melhor mês para comprar 2D 19/13 em 17h; carrosséis continuam a 0 → prioridade a reels. Top 5 puxa formato «manda à tua pessoa» (partilhas) e IA (o mais viral da semana); recomendados 1 (💰) e 2 (🤖).",
-    "decisao_2026-12-26": "IG: primeiros $100k (3D, barras) segue o melhor (377/332); Alex vs Sam 57, 52 semanas 52, $1.000 5 maneiras 3D 41 (1 guardado), ChatGPT dívidas 2D só 11 em 17h; carrosséis 0 alcance em 7 seguidos → reels primeiro, carrosséis só complemento. Próximos reels feitos são 🧠🧠🤖 → recomendados 3 (💰 fundo de emergência) e 4 (📈 ouro vs S&P 500 em barras 3D, o nosso melhor formato)."
+    "decisao_2026-12-26": "IG: primeiros $100k (3D, barras) segue o melhor (377/332); Alex vs Sam 57, 52 semanas 52, $1.000 5 maneiras 3D 41 (1 guardado), ChatGPT dívidas 2D só 11 em 17h; carrosséis 0 alcance em 7 seguidos → reels primeiro, carrosséis só complemento. Próximos reels feitos são 🧠🧠🤖 → recomendados 3 (💰 fundo de emergência) e 4 (📈 ouro vs S&P 500 em barras 3D, o nosso melhor formato).",
+    "decisao_2026-12-27": "IG: primeiros $100k (3D, barras) continua o melhor (377/332); reels recentes fracos ($1M ganho 3D 10/7 em 17h, ChatGPT dívidas 11); carrosséis 0–1 em 8 seguidos → reels primeiro, carrosséis só complemento. Fila de reels até 30/12 cobre os 4 pilares → recomendados 1 (💰 no-spend January, a tempo de janeiro) e 3 (📈 divisão do salário em barras 3D, o nosso melhor formato)."
   },
   "top5": [
     {
@@ -2450,13 +2455,68 @@
       "porque": "hábitos poupados que deixaram de valer a pena",
       "como_melhorar": "5 hábitos poupados que custam mais do que poupam, com contas",
       "data": "2026-12-26"
+    },
+    {
+      "data": "2026-12-27",
+      "n": 1,
+      "pilar": "💰 poupar",
+      "link": "https://www.tiktok.com/@carrr_uhhh/video/7723627308942200077",
+      "conta": "@carrr_uhhh",
+      "numeros": "102k views, 14,2k gostos, 3,9k partilhas (104 s)",
+      "formato_original": "falar para a câmara",
+      "porque": "no spend month em janeiro (tendência)",
+      "como_melhorar": "No-spend January com contas reais por categoria"
+    },
+    {
+      "data": "2026-12-27",
+      "n": 2,
+      "pilar": "🤖 IA",
+      "link": "https://www.tiktok.com/@cenotshi/video/7723086457358929185",
+      "conta": "@cenotshi",
+      "numeros": "515k views, 46,8k gostos, 5,3k partilhas, 5,1k guardados (40 s)",
+      "formato_original": "vídeo curto choque",
+      "porque": "nunca confies no ChatGPT com dinheiro",
+      "como_melhorar": "3 verificações antes de seguir conselho de dinheiro da IA"
+    },
+    {
+      "data": "2026-12-27",
+      "n": 3,
+      "pilar": "📈 investir",
+      "link": "https://www.tiktok.com/@gray.area.finance/video/7723532596185009441",
+      "conta": "@gray.area.finance",
+      "numeros": "162k views, 4,7k gostos, 5,5k guardados (41 s)",
+      "formato_original": "texto + divisão",
+      "porque": "como dividir o salário em 2027",
+      "como_melhorar": "barras 3D: $4.000/mês 50/30/20 vs pay yourself first, 10 anos"
+    },
+    {
+      "data": "2026-12-27",
+      "n": 4,
+      "pilar": "🧠 mentalidade",
+      "link": "https://www.tiktok.com/@daveramsey/video/7722585993794030861",
+      "conta": "@daveramsey",
+      "numeros": "183k views, 7,5k gostos, 2,5k partilhas, 2k guardados (69 s)",
+      "formato_original": "falar para a câmara",
+      "porque": "rever os extratos de 2026 antes de 2027",
+      "como_melhorar": "revisão de 2026 em 15 min: 5 perguntas + modelo"
+    },
+    {
+      "data": "2026-12-27",
+      "n": 5,
+      "pilar": "💰 poupar",
+      "link": "https://www.tiktok.com/@strawberrymoonhomestead/video/7723574207996513542",
+      "conta": "@strawberrymoonhomestead",
+      "numeros": "170k views, 4,8k gostos, 3,4k guardados (12 s)",
+      "formato_original": "lista curta",
+      "porque": "sinking funds a começar em janeiro",
+      "como_melhorar": "6 sinking funds com valor mensal calculado"
     }
   ],
   "top5_enviado": {
-    "data": "2026-12-26",
+    "data": "2026-12-27",
     "recomendados": [
-      3,
-      4
+      1,
+      3
     ],
     "prazo": "12:41"
   },
