@@ -1,0 +1,126 @@
+{
+ "id": "2026-12-28-1-freedom-4-steps",
+ "composition": "PriceThen",
+ "music_seed": 91,
+ "title": "Financial freedom in 4 steps (with the real numbers)",
+ "hookTag": "Your number = 25x",
+ "pill": "FINANCIAL FREEDOM",
+ "bitCorners": [
+  "br",
+  "bl"
+ ],
+ "estilo": "2d",
+ "dynamicCuts": true,
+ "yearThen": 2027,
+ "yearNow": 2028,
+ "items": [],
+ "cpi": {
+  "amount": 1,
+  "factor": 1,
+  "avgRate": 0.0
+ },
+ "source": "Fidelity Viewpoints (15% savings goal) · 4% rule = 25x yearly spending · own math",
+ "slideBits": [
+  "choque",
+  "contar_um",
+  "contar_dois",
+  "grafico_subir",
+  "polegar_cima"
+ ],
+ "bars": [
+  {
+   "title": "Your freedom number",
+   "sub": "25x what you spend in a year",
+   "fmt": "usd0",
+   "rows": [
+    {
+     "label": "You spend $30,000 a year",
+     "value": 750000,
+     "color": "#22c55e",
+     "note": "4% = $30,000/yr"
+    },
+    {
+     "label": "You spend $40,000 a year",
+     "value": 1000000,
+     "color": "#f59e0b",
+     "note": "4% = $40,000/yr"
+    },
+    {
+     "label": "You spend $60,000 a year",
+     "value": 1500000,
+     "color": "#ef4444",
+     "note": "4% = $60,000/yr"
+    }
+   ],
+   "badge": "Spend less = free sooner"
+  }
+ ],
+ "tipsList": [
+  {
+   "title": "Steps 1 and 2",
+   "items": [
+    {
+     "head": "Cash cushion first",
+     "sub": "$1,000, then 3–6 months of costs"
+    },
+    {
+     "head": "Kill debt above ~8%",
+     "sub": "A 22% card beats any market return. Highest rate first"
+    }
+   ]
+  },
+  {
+   "title": "Steps 3 and 4",
+   "items": [
+    {
+     "head": "Invest 15% of income",
+     "sub": "Fidelity's guideline, employer match included"
+    },
+    {
+     "head": "Grow it to 25x your spending",
+     "sub": "Cut $500/month of costs = $150,000 less to reach"
+    }
+   ]
+  }
+ ],
+ "outroBig": "4 steps. 1 number.",
+ "outroSmall": "25x your yearly spending. Education, not advice.",
+ "scenes": [
+  {
+   "key": "hook",
+   "say": "Financial freedom has a number, and it's not a million for everyone. It's twenty five times what you spend in a year. Here are the four steps to get there, with the real math.",
+   "expr": "choque",
+   "punch": "25x",
+   "punchColor": "#22c55e"
+  },
+  {
+   "key": "bars1",
+   "say": "If you spend thirty thousand dollars a year, your number is seven hundred and fifty thousand. Spend forty thousand, it's one million. Spend sixty thousand, one and a half million. Why twenty five times? Because taking out about four percent a year is the classic rule for money that lasts.",
+   "expr": "a_pensar",
+   "gesto": "grafico_subir",
+   "punch": "4%",
+   "punchColor": "#f59e0b"
+  },
+  {
+   "key": "tips",
+   "say": "Step one: a cash cushion. One thousand dollars first, then three to six months of costs. Step two: kill any debt above about eight percent. A credit card at twenty two percent beats any return the market can give you. Pay the highest rate first.",
+   "expr": "ideia",
+   "gesto": "contar_um"
+  },
+  {
+   "key": "tips2",
+   "say": "Step three: invest fifteen percent of your income. That's Fidelity's guideline, and your employer match counts. Step four: keep going until you hit twenty five times your spending. And here's the cheat code: cut five hundred dollars a month of costs, and your number drops by one hundred and fifty thousand.",
+   "expr": "desconfiado",
+   "gesto": "contar_dois",
+   "punch": "-$150k",
+   "punchColor": "#22c55e"
+  },
+  {
+   "key": "outro",
+   "say": "Four steps, one number. This is education, not advice. Save this, and send it to the friend who keeps saying one day.",
+   "expr": "riso",
+   "pause": 0.8
+  }
+ ],
+ "swipe": "Swipe: the 4 steps →"
+}
