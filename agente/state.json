@@ -404,7 +404,7 @@
    "titulo": "You won $1 million. Here's what you actually keep.",
    "pilar": "mentalidade",
    "inspiracao": "tiktok @lawyerforworkers 7711497257857666318 (2,53M views)",
-   "estado": "reel publicado 26/12 16:44 (IG DhazuuRBE6p + FB 1631946738968576); carrossel 29/12",
+   "estado": "reel publicado 26/12 16:44 (IG DhazuuRBE6p + FB 1631946738968576); carrossel publicado 29/12 16:45 (IG DhiiY9hBzd9)",
    "aprovada_por": "recomendada; sem resposta do David à escolha até 12:41 (Top 5 msg 139); autorização permanente do David (18/12)",
    "formatos": [
     "reel",
@@ -491,7 +491,7 @@
    "titulo": "Your first $1,000 emergency fund in 2027",
    "pilar": "poupar",
    "inspiracao": "tiktok @tessaxlarson 7722916436414336287 (149k views)",
-   "estado": "criada 26/12 13:00; reel 29/12 16:41 (IG+FB), carrossel 01/01",
+   "estado": "reel publicado 29/12 16:44 (IG DhiiKNehlRh + FB 2084773362239371); carrossel 01/01",
    "estilo": "2d",
    "duracao_s": 73.1,
    "fontes": [
@@ -1136,6 +1136,30 @@
    "id": "18469150627130092",
    "link": "https://www.instagram.com/p/Dhf9h3mBgqa/",
    "quando": "2026-12-28T16:45"
+  },
+  {
+   "proposta": "2026-12-26-1",
+   "rede": "instagram reel",
+   "via": "composio",
+   "id": "18131711336293497",
+   "link": "https://www.instagram.com/reel/DhiiKNehlRh/",
+   "quando": "2026-12-29T16:44"
+  },
+  {
+   "proposta": "2026-12-26-1",
+   "rede": "facebook reel (página Lifeconomics)",
+   "via": "composio",
+   "id": "2084773362239371",
+   "link": "https://www.facebook.com/reel/2084773362239371/",
+   "quando": "2026-12-29T16:45"
+  },
+  {
+   "proposta": "2026-12-23-2",
+   "rede": "instagram carrossel",
+   "via": "composio",
+   "id": "18187569577473014",
+   "link": "https://www.instagram.com/p/DhiiY9hBzd9/",
+   "quando": "2026-12-29T16:45"
   }
  ],
  "metricool_mes": {
@@ -1578,6 +1602,10 @@
   {
    "data": "2026-12-29",
    "nota": "12:41: token presente (sandbox e8mk), Telegram OK, sem resposta do David → feitos os 2 recomendados. 2026-12-29-1 (💰 Save $10,000 together in 2027, 3D, 78,6 s, 8,5 MB: tracker 52 semanas $192/sem, $96 cada ≈ $14/dia, solo $10k/$5k/$2,5k, dicas; carrossel 6) e 2026-12-29-2 (📈 $1M aos 65 a 7%: $381/$820/$1.920/$5.778 por mês aos 25/35/45/55, dinheiro posto $183k→$693k, 6%/8% e inflação; 2D, 79,7 s, 9,9 MB; carrossel 5). Corrigido 'roughly doubles' → 'at least doubles' (55 é 3x) e outro '$10,000.52 weeks' → '$10k in 52 weeks'; etiqueta do tracker agora '$X a week'. Pré-visualizações + texto X enviados (até msg 225). Calendário: reel 29-1 a 31/12 (reel 27-1 passou para 02/01), reel 29-2 03/01, carrosséis 05/01 e 06/01. Hoje 16:41: reel 2026-12-26-1 (IG+FB) + carrossel 2026-12-23-2 (IG). Metricool 18/20 → não usado."
+  },
+  {
+   "data": "2026-12-29",
+   "nota": "16:41: token presente (sandbox e8mk), Telegram OK, sem mensagens novas do David. Publicados reel 2026-12-26-1 (emergency fund, 2D; IG DhiiKNehlRh + FB 2084773362239371) e carrossel 2026-12-23-2 (won $1M; IG DhiiY9hBzd9 — is_ai_generated só no contentor-pai, nos filhos dá erro 400; o publish devolveu 'Application request limit reached' mas saiu, verificado sem duplicado). Aviso + texto X enviados (msg 226). Próximo: 30/12 09:41 Top 5; 16:41 reel 2026-12-26-2 (IG+FB) + carrossel 2026-12-24-1 (IG). Metricool 18/20 → não usado."
   }
  ],
  "melhorias": [
@@ -1862,7 +1890,8 @@
   },
   {
    "tarefa": "publicar reel 2026-12-22-1 (IG+FB)",
-   "quando": "2026-12-23 16:41"
+   "quando": "2026-12-23 16:41",
+   "feito": "2026-12-23 16:46 (confirmado em publicacoes a 29/12)"
   },
   {
    "tarefa": "publicar carrossel 2026-12-22-1 no IG (slide_1..5.jpg)",
@@ -1891,7 +1920,8 @@
   },
   {
    "tarefa": "publicar carrossel 2026-12-23-2 no IG (slide_1..5.jpg)",
-   "quando": "2026-12-29 16:41"
+   "quando": "2026-12-29 16:41",
+   "feito": "2026-12-29 16:45"
   },
   {
    "tarefa": "publicar reel 2026-12-24-1 (IG+FB)",
@@ -1913,7 +1943,8 @@
   },
   {
    "tarefa": "publicar reel 2026-12-26-1 (IG+FB)",
-   "quando": "2026-12-29 16:41"
+   "quando": "2026-12-29 16:41",
+   "feito": "2026-12-29 16:45"
   },
   {
    "tarefa": "publicar reel 2026-12-26-2 (IG+FB)",
@@ -2152,6 +2183,18 @@
    "pilar": "ia",
    "formato": "carrossel",
    "proposta": "2026-12-23-1"
+  },
+  {
+   "data": "2026-12-29",
+   "pilar": "poupar",
+   "formato": "reel",
+   "proposta": "2026-12-26-1"
+  },
+  {
+   "data": "2026-12-29",
+   "pilar": "mentalidade",
+   "formato": "carrossel",
+   "proposta": "2026-12-23-2"
   }
  ],
  "desempenho": {
