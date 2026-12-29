@@ -1520,6 +1520,10 @@
   {
    "data": "2026-12-28",
    "nota": "21:41: token presente (sandbox 8j1q), Telegram OK, sem mensagens novas do David. Nada por publicar hoje (reel 2026-12-25-1 e carrossel 2026-12-23-1 já saíram às 16:41); nenhuma mensagem enviada. Próximo: 29/12 09:41 Top 5; 16:41 reel 2026-12-26-1 (IG+FB) + carrossel 2026-12-23-2 (IG). Metricool 18/20 → não usado."
+  },
+  {
+   "data": "2026-12-29",
+   "nota": "09:41: token recriado no workbench (sandbox e8mk; faltava nos 2 caminhos), Telegram OK, sem mensagens novas do David. Métricas IG lidas (4 jobs free AI 3D 0 views em 17h; carrosséis 0–1, 10 seguidos; primeiros $100k 377/332 segue o melhor). Pesquisa (ScrapeCreators TikTok, 5 pesquisas) e Top 5 enviado (msg 219), recomendados 1 (💰 desafio a dois $10k, @moneywithbrendan 1,94M) e 4 (📈 $1M aos 65 por idade, barras 3D). Melhoria: 1–3 feitas, 4 precisa do PC, 5 sem comentários → saltada. Hoje 16:41: reel 2026-12-26-1 (IG+FB) + carrossel 2026-12-23-2 (IG). Metricool 18/20 → não usado."
   }
  ],
  "melhorias": [
@@ -2175,7 +2179,8 @@
   "decisao_2026-12-25": "IG: $1.000 5 maneiras 3D subiu para 41/36 (1 guardado); melhor mês para comprar 2D 19/13 em 17h; carrosséis continuam a 0 → prioridade a reels. Top 5 puxa formato «manda à tua pessoa» (partilhas) e IA (o mais viral da semana); recomendados 1 (💰) e 2 (🤖).",
   "decisao_2026-12-26": "IG: primeiros $100k (3D, barras) segue o melhor (377/332); Alex vs Sam 57, 52 semanas 52, $1.000 5 maneiras 3D 41 (1 guardado), ChatGPT dívidas 2D só 11 em 17h; carrosséis 0 alcance em 7 seguidos → reels primeiro, carrosséis só complemento. Próximos reels feitos são 🧠🧠🤖 → recomendados 3 (💰 fundo de emergência) e 4 (📈 ouro vs S&P 500 em barras 3D, o nosso melhor formato).",
   "decisao_2026-12-27": "IG: primeiros $100k (3D, barras) continua o melhor (377/332); reels recentes fracos ($1M ganho 3D 10/7 em 17h, ChatGPT dívidas 11); carrosséis 0–1 em 8 seguidos → reels primeiro, carrosséis só complemento. Fila de reels até 30/12 cobre os 4 pilares → recomendados 1 (💰 no-spend January, a tempo de janeiro) e 3 (📈 divisão do salário em barras 3D, o nosso melhor formato).",
-  "decisao_2026-12-28": "IG: Lock in 2027 (2D, lista de regras) 1 view em 17h, o pior; $1M ganho 3D 12/10; primeiros $100k (barras 3D) 377/332 segue o melhor; carrosséis 0–1 (9 seguidos). Ajuste: recomendar só formatos de barras com números (💰 desafio do cêntimo, 📈 começar aos 22 vs 32 vs 42); listas de regras sem números ficam de lado."
+  "decisao_2026-12-28": "IG: Lock in 2027 (2D, lista de regras) 1 view em 17h, o pior; $1M ganho 3D 12/10; primeiros $100k (barras 3D) 377/332 segue o melhor; carrosséis 0–1 (9 seguidos). Ajuste: recomendar só formatos de barras com números (💰 desafio do cêntimo, 📈 começar aos 22 vs 32 vs 42); listas de regras sem números ficam de lado.",
+  "decisao_2026-12-29": "IG: 4 jobs free AI (3D) 0 views em 17h; alcance dos reels recentes a cair (0–12); primeiros $100k (barras 3D) 377/332 segue o melhor; carrosséis 0–1 (10 seguidos). Ajuste: puxar o gancho de partilha «manda à tua pessoa» (o mais viral da semana: 44k partilhas) + barras com números; recomendados 1 (💰 desafio a dois $10k) e 4 (📈 $1M aos 65 por idade, barras 3D)."
  },
  "top5": [
   {
@@ -2757,12 +2762,67 @@
    "formato_original": "lista curta",
    "porque": "liberdade financeira em 4 passos",
    "como_melhorar": "4 passos com números (fundo, dívida >8%, 15%, 25x gastos)"
+  },
+  {
+   "data": "2026-12-29",
+   "n": 1,
+   "pilar": "💰 poupar",
+   "link": "https://www.tiktok.com/@moneywithbrendan/video/7722941323694673166",
+   "conta": "@moneywithbrendan",
+   "numeros": "1,94M views, 89k gostos, 44k partilhas, 36k guardados (8 s)",
+   "formato_original": "desafio a dois",
+   "porque": "«manda à tua pessoa»: $10.000 a dois até dezembro",
+   "como_melhorar": "barras mês a mês a dois + versão a solo + onde guardar"
+  },
+  {
+   "data": "2026-12-29",
+   "n": 2,
+   "pilar": "💰 poupar",
+   "link": "https://www.tiktok.com/@eyebvee/video/7724217917427993886",
+   "conta": "@eyebvee",
+   "numeros": "210k views, 37,7k gostos, 9,3k partilhas, 15,9k guardados (86 s)",
+   "formato_original": "desafio diário",
+   "porque": "desafio de 90 dias a partir de 1 de janeiro",
+   "como_melhorar": "30 dias com $ poupado por dia e contador total"
+  },
+  {
+   "data": "2026-12-29",
+   "n": 3,
+   "pilar": "🤖 IA",
+   "link": "https://www.tiktok.com/@daveramsey/video/7722585993794030861",
+   "conta": "@daveramsey",
+   "numeros": "353k views, 18k gostos, 6,6k partilhas, 5k guardados (69 s)",
+   "formato_original": "falar para a câmara",
+   "porque": "rever os extratos de 2026 antes de 2027",
+   "como_melhorar": "IA grátis agrupa o CSV do banco e encontra subscrições esquecidas (sem n.º de conta)"
+  },
+  {
+   "data": "2026-12-29",
+   "n": 4,
+   "pilar": "📈 investir",
+   "link": "https://www.tiktok.com/@moneycoachdave/video/7724086645431061774",
+   "conta": "@moneycoachdave",
+   "numeros": "19,7k views (69 s)",
+   "formato_original": "contas no ecrã",
+   "porque": "quanto investir por mês para $1M aos 65",
+   "como_melhorar": "barras 3D: $/mês a partir dos 25/35/45/55 (7%)"
+  },
+  {
+   "data": "2026-12-29",
+   "n": 5,
+   "pilar": "🧠 mentalidade",
+   "link": "https://www.tiktok.com/@yanimcuenca/video/7723981554468261138",
+   "conta": "@yanimcuenca",
+   "numeros": "80k views, 16k gostos, 2k partilhas, 3,9k guardados (137 s)",
+   "formato_original": "plano falado",
+   "porque": "«se começasse 2027 com zero poupanças»",
+   "como_melhorar": "5 passos com números e prazos"
   }
  ],
  "top5_enviado": {
-  "data": "2026-12-28",
+  "data": "2026-12-29",
   "recomendados": [
-   3,
+   1,
    4
   ],
   "prazo": "12:41"
