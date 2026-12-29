@@ -539,7 +539,7 @@
    "titulo": "AI got money questions wrong 57% of the time. 3 checks first.",
    "pilar": "ia",
    "inspiracao": "tiktok @cenotshi 7723086457358929185 (515k views)",
-   "estado": "criada 27/12 13:05; reel 31/12 16:41 (IG+FB), carrossel 03/01",
+   "estado": "criada 27/12 13:05; reel 02/01 16:41 (IG+FB), carrossel 03/01 (reel adiado para 02/01 a 29/12 para o desafio 2027 sair a 31/12)",
    "aprovada_por": "David no Telegram 27/12 12:36: «Opção 2»",
    "formatos": [
     "reel",
@@ -602,7 +602,8 @@
     "cálculo próprio: $10.000/52 = $192,31/semana"
    ],
    "caption": "Send this to your person 💑 $10,000 saved together by Dec 31, 2027.\n\nThe math (52 weeks, Jan 1 → Dec 31):\n• Together: $192/week = $833/month\n• Each of you (50/50): $417/month = $96/week ≈ $14/day\n• Checkpoints: $2,500 (March) → $5,000 (June) → $7,500 (Sept) → $10,000\n\nGoing solo?\n• $10,000 = $192/week\n• $5,000 = $96/week\n• $2,500 = $48/week (start here, level up in July)\n\nMake it actually happen:\n1. Automate it on payday\n2. Keep it in a separate high-yield savings account, FDIC/NCUA insured\n3. One rule: no withdrawals except real emergencies\n\nExample math. Education, not financial advice.\n\nSave this 📌 and tag who you're doing it with 👇\n\n#savingschallenge #moneygoals #couplesfinance #personalfinance #2027goals #savingmoney",
-   "texto_x": "$10,000 together in 2027 = $192/week as a couple.\nThat's $96/week each, about $14/day.\nCheckpoints: $2.5k March, $5k June, $7.5k Sept, $10k Dec 31.\nAutomate it on payday. Separate insured savings account."
+   "texto_x": "$10,000 together in 2027 = $192/week as a couple.\nThat's $96/week each, about $14/day.\nCheckpoints: $2.5k March, $5k June, $7.5k Sept, $10k Dec 31.\nAutomate it on payday. Separate insured savings account.",
+   "duracao_s": 78.6
   },
   {
    "data": "2026-12-29",
@@ -626,7 +627,8 @@
     "cálculo próprio: anuidade 7%/12, 25/35/45/55→65; 6% e 8% para sensibilidade"
    ],
    "caption": "$1,000,000 at 65: how much you'd invest per month, by the age you start 📈\n\nAt 7% a year (compounded monthly):\n• Start at 25 → $381/month (you put in ~$183k, 82% is growth)\n• Start at 35 → $820/month (~$295k in)\n• Start at 45 → $1,920/month (~$461k in)\n• Start at 55 → $5,778/month (~$693k in)\n\nEvery 10 years you wait, the monthly bill at least doubles.\n\nFine print:\n• 7% is an assumption. At 6% the 25-year-old needs ~$502; at 8%, ~$286\n• Not adjusted for inflation: $1M in 2067 buys less than today\n• Markets go down too. An employer match counts toward the number\n\nExample math. Education, not financial advice.\n\nWhat age did you start? Comment below 👇\n\n#investing #compoundinterest #retirement #personalfinance #financialliteracy #millionaire",
-   "texto_x": "$1M at 65, investing at 7%/yr:\nStart 25 → $381/mo\nStart 35 → $820/mo\nStart 45 → $1,920/mo\nStart 55 → $5,778/mo\nWait 10 years and the bill at least doubles. (Example math, not advice.)"
+   "texto_x": "$1M at 65, investing at 7%/yr:\nStart 25 → $381/mo\nStart 35 → $820/mo\nStart 45 → $1,920/mo\nStart 55 → $5,778/mo\nWait 10 years and the bill at least doubles. (Example math, not advice.)",
+   "duracao_s": 79.7
   }
  ],
  "publicacoes": [
@@ -1572,6 +1574,10 @@
   {
    "data": "2026-12-29",
    "nota": "09:41: token recriado no workbench (sandbox e8mk; faltava nos 2 caminhos), Telegram OK, sem mensagens novas do David. Métricas IG lidas (4 jobs free AI 3D 0 views em 17h; carrosséis 0–1, 10 seguidos; primeiros $100k 377/332 segue o melhor). Pesquisa (ScrapeCreators TikTok, 5 pesquisas) e Top 5 enviado (msg 219), recomendados 1 (💰 desafio a dois $10k, @moneywithbrendan 1,94M) e 4 (📈 $1M aos 65 por idade, barras 3D). Melhoria: 1–3 feitas, 4 precisa do PC, 5 sem comentários → saltada. Hoje 16:41: reel 2026-12-26-1 (IG+FB) + carrossel 2026-12-23-2 (IG). Metricool 18/20 → não usado."
+  },
+  {
+   "data": "2026-12-29",
+   "nota": "12:41: token presente (sandbox e8mk), Telegram OK, sem resposta do David → feitos os 2 recomendados. 2026-12-29-1 (💰 Save $10,000 together in 2027, 3D, 78,6 s, 8,5 MB: tracker 52 semanas $192/sem, $96 cada ≈ $14/dia, solo $10k/$5k/$2,5k, dicas; carrossel 6) e 2026-12-29-2 (📈 $1M aos 65 a 7%: $381/$820/$1.920/$5.778 por mês aos 25/35/45/55, dinheiro posto $183k→$693k, 6%/8% e inflação; 2D, 79,7 s, 9,9 MB; carrossel 5). Corrigido 'roughly doubles' → 'at least doubles' (55 é 3x) e outro '$10,000.52 weeks' → '$10k in 52 weeks'; etiqueta do tracker agora '$X a week'. Pré-visualizações + texto X enviados (até msg 225). Calendário: reel 29-1 a 31/12 (reel 27-1 passou para 02/01), reel 29-2 03/01, carrosséis 05/01 e 06/01. Hoje 16:41: reel 2026-12-26-1 (IG+FB) + carrossel 2026-12-23-2 (IG). Metricool 18/20 → não usado."
   }
  ],
  "melhorias": [
