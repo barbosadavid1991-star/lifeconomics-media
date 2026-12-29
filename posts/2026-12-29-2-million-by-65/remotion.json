@@ -1,0 +1,147 @@
+{
+ "id": "2026-12-29-2-million-by-65",
+ "composition": "PriceThen",
+ "music_seed": 107,
+ "title": "How much to invest a month for $1 million at 65",
+ "hookTag": "$381/mo vs $5,778/mo",
+ "pill": "$1M AT 65",
+ "bitCorners": [
+  "br",
+  "bl"
+ ],
+ "estilo": "2d",
+ "dynamicCuts": true,
+ "yearThen": 2027,
+ "yearNow": 2028,
+ "items": [],
+ "cpi": {
+  "amount": 1,
+  "factor": 1,
+  "avgRate": 0.0
+ },
+ "source": "Own math · 7% a year, compounded monthly · not adjusted for inflation",
+ "slideBits": [
+  "choque",
+  "grafico_subir",
+  "desconfiado",
+  "ideia",
+  "polegar_cima"
+ ],
+ "bars": [
+  {
+   "title": "$1,000,000 at 65",
+   "sub": "Monthly investment needed, at 7% a year",
+   "fmt": "usd0",
+   "rows": [
+    {
+     "label": "Start at 25",
+     "value": 381,
+     "color": "#22c55e"
+    },
+    {
+     "label": "Start at 35",
+     "value": 820,
+     "color": "#facc15"
+    },
+    {
+     "label": "Start at 45",
+     "value": 1920,
+     "color": "#f97316"
+    },
+    {
+     "label": "Start at 55",
+     "value": 5778,
+     "color": "#ef4444"
+    }
+   ],
+   "badge": "Wait 10 years = 2x to 3x more"
+  },
+  {
+   "title": "How much of the $1M is YOUR money",
+   "sub": "Total you put in. The rest is growth",
+   "fmt": "usd0",
+   "rows": [
+    {
+     "label": "Start at 25",
+     "value": 182870,
+     "color": "#22c55e",
+     "note": "82% is growth"
+    },
+    {
+     "label": "Start at 35",
+     "value": 295089,
+     "color": "#facc15"
+    },
+    {
+     "label": "Start at 45",
+     "value": 460717,
+     "color": "#f97316"
+    },
+    {
+     "label": "Start at 55",
+     "value": 693302,
+     "color": "#ef4444",
+     "note": "Only 31% is growth"
+    }
+   ],
+   "badge": "Time does the heavy lifting"
+  }
+ ],
+ "tips": {
+  "title": "Read the fine print",
+  "items": [
+   {
+    "head": "7% is an assumption",
+    "sub": "At 6% the 25-year-old needs $502. At 8%, $286"
+   },
+   {
+    "head": "$1M in 2067 buys less",
+    "sub": "These numbers ignore inflation"
+   },
+   {
+    "head": "The employer match counts",
+    "sub": "Free money toward the monthly number"
+   }
+  ]
+ },
+ "outroBig": "Start date > amount.",
+ "outroSmall": "Example math. Markets go down too. Education, not advice.",
+ "scenes": [
+  {
+   "key": "hook",
+   "say": "One million dollars at sixty five. Start at twenty five, and it's three hundred eighty one dollars a month. Start at fifty five, and it's almost fifty eight hundred. Here's the full math.",
+   "expr": "choque",
+   "punch": "$1M",
+   "punchColor": "#22c55e"
+  },
+  {
+   "key": "bars1",
+   "say": "At seven percent a year: start at twenty five, three hundred eighty one a month. Start at thirty five, eight hundred twenty. At forty five, nineteen hundred twenty. And at fifty five, five thousand seven hundred seventy eight dollars a month. Every ten years you wait, the bill at least doubles.",
+   "expr": "a_pensar",
+   "gesto": "grafico_subir",
+   "punch": "2-3x",
+   "punchColor": "#ef4444"
+  },
+  {
+   "key": "bars2",
+   "say": "Now look at how much of that million is actually your money. Start at twenty five, you only put in about one hundred eighty three thousand. Eighty two percent is growth. Start at fifty five, you put in about six hundred ninety three thousand. Time does the heavy lifting.",
+   "expr": "desconfiado",
+   "gesto": "saco_dinheiro",
+   "punch": "82%",
+   "punchColor": "#22c55e"
+  },
+  {
+   "key": "tips",
+   "say": "Read the fine print. Seven percent is an assumption: at six percent, the twenty five year old needs five hundred two a month, at eight percent, two hundred eighty six. A million in twenty sixty seven buys less than today, because this ignores inflation. And if your employer matches, that match counts toward the number.",
+   "expr": "ideia",
+   "gesto": "explicar"
+  },
+  {
+   "key": "outro",
+   "say": "Your start date matters more than the amount. This is example math, markets go down too, and it's education, not advice. What age did you start? Comment below.",
+   "expr": "riso",
+   "pause": 0.8
+  }
+ ],
+ "swipe": "Swipe: the math by age →"
+}

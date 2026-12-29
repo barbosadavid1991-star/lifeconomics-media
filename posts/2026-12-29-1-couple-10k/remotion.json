@@ -1,0 +1,156 @@
+{
+ "id": "2026-12-29-1-couple-10k",
+ "composition": "PriceThen",
+ "music_seed": 103,
+ "title": "Save $10,000 together in 2027",
+ "hookTag": "$10k as a couple",
+ "pill": "2027 CHALLENGE",
+ "bitCorners": [
+  "bl",
+  "br"
+ ],
+ "estilo": "3d",
+ "dynamicCuts": true,
+ "yearThen": 2027,
+ "yearNow": 2028,
+ "items": [],
+ "cpi": {
+  "amount": 1,
+  "factor": 1,
+  "avgRate": 0.0
+ },
+ "source": "Own math · 52 weeks, Jan 1 → Dec 31, 2027",
+ "slideBits": [
+  "choque",
+  "calendario",
+  "grafico_subir",
+  "a_pensar",
+  "explicar",
+  "polegar_cima"
+ ],
+ "tracker": {
+  "weekly": 192.31,
+  "keys": [
+   0.3,
+   0.55,
+   0.75,
+   0.92
+  ],
+  "title": "1 box = 1 week = $192 together",
+  "sub": "Jan 1 → Dec 31, 2027 · 52 weeks · $10,000",
+  "rows": [
+   "Jan – Mar",
+   "Apr – Jun",
+   "Jul – Sep",
+   "Oct – Dec"
+  ]
+ },
+ "bars": [
+  {
+   "title": "$10,000 by December, as a couple",
+   "sub": "What it costs each of you",
+   "fmt": "usd0",
+   "rows": [
+    {
+     "label": "Together, per month",
+     "value": 833,
+     "color": "#22c55e"
+    },
+    {
+     "label": "Each of you, per month",
+     "value": 417,
+     "color": "#facc15",
+     "note": "Split 50/50"
+    },
+    {
+     "label": "Each of you, per week",
+     "value": 96,
+     "color": "#38bdf8",
+     "note": "About $14 a day"
+    }
+   ],
+   "badge": "Same $10k, half the pain"
+  },
+  {
+   "title": "Going solo? Pick your goal",
+   "sub": "What it costs per week for 52 weeks",
+   "fmt": "usd0",
+   "rows": [
+    {
+     "label": "$10,000 goal",
+     "value": 192,
+     "color": "#ef4444"
+    },
+    {
+     "label": "$5,000 goal",
+     "value": 96,
+     "color": "#facc15"
+    },
+    {
+     "label": "$2,500 goal",
+     "value": 48,
+     "color": "#22c55e",
+     "note": "Start here, level up in July"
+    }
+   ],
+   "badge": "Any goal beats no goal"
+  }
+ ],
+ "tips": {
+  "title": "Make it actually happen",
+  "items": [
+   {
+    "head": "Automate it on payday",
+    "sub": "Money moves before either of you sees it"
+   },
+   {
+    "head": "Use a separate savings account",
+    "sub": "High-yield, FDIC or NCUA insured. Not your checking"
+   },
+   {
+    "head": "One rule: no withdrawals",
+    "sub": "Real emergencies only. Agree on it now"
+   }
+  ]
+ },
+ "outroBig": "$10k in 52 weeks.",
+ "outroSmall": "Example math. Education, not financial advice.",
+ "scenes": [
+  {
+   "key": "hook",
+   "say": "Send this to your person. Ten thousand dollars saved together by December twenty twenty seven. Here's exactly how much it costs each of you.",
+   "pose3d": "surpreso",
+   "punch": "$10K",
+   "punchColor": "#22c55e"
+  },
+  {
+   "key": "tracker",
+   "say": "Fifty two weeks. One box per week. Put one hundred ninety two dollars in together every week, and by the end of March you're at twenty five hundred. End of June, five thousand. End of September, seventy five hundred. And on December thirty first, ten thousand.",
+   "pose3d": "telemovel"
+  },
+  {
+   "key": "bars1",
+   "say": "Split it fifty fifty. Together it's eight hundred thirty three dollars a month. For each of you, that's four hundred seventeen a month, or ninety six dollars a week. About fourteen dollars a day each.",
+   "pose3d": "grafico_subir",
+   "punch": "$14/day",
+   "punchColor": "#facc15"
+  },
+  {
+   "key": "bars2",
+   "say": "Doing it solo? Ten thousand alone is one hundred ninety two a week. Too much? Five thousand is ninety six a week, and twenty five hundred is just forty eight. Start small and level up in July.",
+   "pose3d": "a_pensar"
+  },
+  {
+   "key": "tips",
+   "say": "To make it actually happen: automate it on payday, so the money moves before you see it. Keep it in a separate high yield savings account, insured, not your checking. And agree on one rule now: no withdrawals, except real emergencies.",
+   "pose3d": "explicar"
+  },
+  {
+   "key": "outro",
+   "say": "Ten thousand dollars, fifty two weeks. This is example math, not financial advice. Save this, and tag the person you're doing it with.",
+   "pose3d": "polegar_cima",
+   "pause": 0.8
+  }
+ ],
+ "swipe": "Swipe: the 52-week tracker →"
+}

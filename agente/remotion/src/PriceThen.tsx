@@ -350,7 +350,7 @@ const TrackerScene: React.FC<{ p: PriceThenProps; dur: number }> = ({ p, dur }) 
     <AbsoluteFill>
       <div style={{ position: "absolute", top: 185, left: 60, right: 60, textAlign: "center", color: "white", fontSize: 60, fontWeight: 900, wordSpacing: 8, lineHeight: 1.1 }}>{t.title}</div>
       <div style={{ position: "absolute", top: 265, width: "100%", textAlign: "center", color: YELLOW, fontSize: 150, fontWeight: 900, fontVariantNumeric: "tabular-nums" }}>{money(whole * t.weekly)}</div>
-      <div style={{ position: "absolute", top: 450, width: "100%", textAlign: "center", color: "#cbd5e1", fontSize: 38, fontWeight: 800 }}>week {whole} of 52 · {money(t.weekly)} each</div>
+      <div style={{ position: "absolute", top: 450, width: "100%", textAlign: "center", color: "#cbd5e1", fontSize: 38, fontWeight: 800 }}>week {whole} of 52 · {money(t.weekly)} a week</div>
       <div style={{ position: "absolute", top: 540, left: 70 }}>
         <TrackerGrid t={t} filled={filled} width={940} box={64} />
       </div>

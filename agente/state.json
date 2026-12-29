@@ -579,6 +579,54 @@
     "Fidelity regra 4% https://www.fidelity.com/viewpoints/retirement/how-long-will-savings-last",
     "500*12*25 = 150.000 (calculado)"
    ]
+  },
+  {
+   "data": "2026-12-29",
+   "aprovada_por": "sem resposta até 12:41 → 2 recomendados (autorização do David 18/12)",
+   "formatos": [
+    "reel",
+    "carrossel"
+   ],
+   "composicao": "PriceThen (barras + dicas + punch + dynamicCuts) + SubCarousel",
+   "id": "2026-12-29-1",
+   "n": 1,
+   "top5_n": 1,
+   "pasta": "posts/2026-12-29-1-couple-10k",
+   "tipo": "video+carrossel",
+   "titulo": "Save $10,000 together in 2027",
+   "pilar": "poupar",
+   "inspiracao": "tiktok @moneywithbrendan 7722941323694673166 (1,94M views)",
+   "estado": "criada 29/12 13:30; reel 31/12 16:41 (IG+FB), carrossel 05/01",
+   "estilo": "3d",
+   "fontes": [
+    "cálculo próprio: $10.000/52 = $192,31/semana"
+   ],
+   "caption": "Send this to your person 💑 $10,000 saved together by Dec 31, 2027.\n\nThe math (52 weeks, Jan 1 → Dec 31):\n• Together: $192/week = $833/month\n• Each of you (50/50): $417/month = $96/week ≈ $14/day\n• Checkpoints: $2,500 (March) → $5,000 (June) → $7,500 (Sept) → $10,000\n\nGoing solo?\n• $10,000 = $192/week\n• $5,000 = $96/week\n• $2,500 = $48/week (start here, level up in July)\n\nMake it actually happen:\n1. Automate it on payday\n2. Keep it in a separate high-yield savings account, FDIC/NCUA insured\n3. One rule: no withdrawals except real emergencies\n\nExample math. Education, not financial advice.\n\nSave this 📌 and tag who you're doing it with 👇\n\n#savingschallenge #moneygoals #couplesfinance #personalfinance #2027goals #savingmoney",
+   "texto_x": "$10,000 together in 2027 = $192/week as a couple.\nThat's $96/week each, about $14/day.\nCheckpoints: $2.5k March, $5k June, $7.5k Sept, $10k Dec 31.\nAutomate it on payday. Separate insured savings account."
+  },
+  {
+   "data": "2026-12-29",
+   "aprovada_por": "sem resposta até 12:41 → 2 recomendados (autorização do David 18/12)",
+   "formatos": [
+    "reel",
+    "carrossel"
+   ],
+   "composicao": "PriceThen (barras + dicas + punch + dynamicCuts) + SubCarousel",
+   "id": "2026-12-29-2",
+   "n": 2,
+   "top5_n": 4,
+   "pasta": "posts/2026-12-29-2-million-by-65",
+   "tipo": "video+carrossel",
+   "titulo": "How much to invest a month for $1 million at 65",
+   "pilar": "investir",
+   "inspiracao": "tiktok @moneycoachdave 7724086645431061774 (19,7k views)",
+   "estado": "criada 29/12 13:30; reel 03/01 16:41 (IG+FB), carrossel 06/01",
+   "estilo": "2d",
+   "fontes": [
+    "cálculo próprio: anuidade 7%/12, 25/35/45/55→65; 6% e 8% para sensibilidade"
+   ],
+   "caption": "$1,000,000 at 65: how much you'd invest per month, by the age you start 📈\n\nAt 7% a year (compounded monthly):\n• Start at 25 → $381/month (you put in ~$183k, 82% is growth)\n• Start at 35 → $820/month (~$295k in)\n• Start at 45 → $1,920/month (~$461k in)\n• Start at 55 → $5,778/month (~$693k in)\n\nEvery 10 years you wait, the monthly bill at least doubles.\n\nFine print:\n• 7% is an assumption. At 6% the 25-year-old needs ~$502; at 8%, ~$286\n• Not adjusted for inflation: $1M in 2067 buys less than today\n• Markets go down too. An employer match counts toward the number\n\nExample math. Education, not financial advice.\n\nWhat age did you start? Comment below 👇\n\n#investing #compoundinterest #retirement #personalfinance #financialliteracy #millionaire",
+   "texto_x": "$1M at 65, investing at 7%/yr:\nStart 25 → $381/mo\nStart 35 → $820/mo\nStart 45 → $1,920/mo\nStart 55 → $5,778/mo\nWait 10 years and the bill at least doubles. (Example math, not advice.)"
   }
  ],
  "publicacoes": [
@@ -1778,6 +1826,22 @@
     "bl"
    ],
    "nota": "PriceThen barras 25x + 4 passos, Bit 2D com gestos"
+  },
+  {
+   "post": "2026-12-29-1",
+   "cantos": [
+    "bl",
+    "br"
+   ],
+   "nota": "PriceThen tracker 52 semanas + 2 barras + dicas, Bit 3D"
+  },
+  {
+   "post": "2026-12-29-2",
+   "cantos": [
+    "br",
+    "bl"
+   ],
+   "nota": "PriceThen 2 blocos de barras por idade + dicas, Bit 2D com gestos"
   }
  ],
  "pendente": [
@@ -1859,7 +1923,7 @@
   },
   {
    "tarefa": "publicar reel 2026-12-27-1 (IG+FB)",
-   "quando": "2026-12-31 16:41"
+   "quando": "2027-01-02 16:41"
   },
   {
    "tarefa": "publicar carrossel 2026-12-27-1 no IG (slide_1..5.jpg)",
@@ -1872,6 +1936,22 @@
   {
    "tarefa": "publicar carrossel 2026-12-28-1 no IG (slide_1..5.jpg)",
    "quando": "2027-01-04 16:41"
+  },
+  {
+   "tarefa": "publicar reel 2026-12-29-1 (IG+FB)",
+   "quando": "2026-12-31 16:41"
+  },
+  {
+   "tarefa": "publicar reel 2026-12-29-2 (IG+FB)",
+   "quando": "2027-01-03 16:41"
+  },
+  {
+   "tarefa": "publicar carrossel 2026-12-29-1 no IG (slide_1..6.jpg)",
+   "quando": "2027-01-05 16:41"
+  },
+  {
+   "tarefa": "publicar carrossel 2026-12-29-2 no IG (slide_1..5.jpg)",
+   "quando": "2027-01-06 16:41"
   }
  ],
  "temas_publicados": [
@@ -2899,6 +2979,14 @@
   },
   {
    "post": "2026-12-28-1",
+   "estilo": "2d"
+  },
+  {
+   "post": "2026-12-29-1",
+   "estilo": "3d"
+  },
+  {
+   "post": "2026-12-29-2",
    "estilo": "2d"
   }
  ]
