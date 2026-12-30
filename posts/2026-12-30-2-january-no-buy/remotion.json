@@ -1,0 +1,41 @@
+{
+ "id": "2026-12-30-2-january-no-buy", "composition": "PriceThen", "music_seed": 117,
+ "title": "The January no-buy that actually works",
+ "hookTag": "$570 in 31 days", "pill": "NO-BUY JANUARY",
+ "bitCorners": ["bl", "br"], "estilo": "3d", "dynamicCuts": true,
+ "yearThen": 2027, "yearNow": 2028, "items": [],
+ "cpi": {"amount": 1, "factor": 1, "avgRate": 0.0},
+ "source": "Example budget · swap in your own numbers",
+ "slideBits": ["choque", "lupa", "grafico_subir", "explicar", "polegar_cima"],
+ "bars": [
+  {"title": "What a 31-day no-buy can free up", "sub": "Example: only the problem categories", "fmt": "usd0",
+   "rows": [
+    {"label": "Takeout & delivery", "value": 220, "color": "#ef4444"},
+    {"label": "Online shopping", "value": 180, "color": "#f97316"},
+    {"label": "Impulse 'treats'", "value": 95, "color": "#facc15"},
+    {"label": "Coffee & snacks", "value": 75, "color": "#38bdf8"}
+   ], "badge": "$570 back in January"},
+  {"title": "Why it matters after January", "sub": "Same example, moved to savings", "fmt": "usd0",
+   "rows": [
+    {"label": "January only", "value": 570, "color": "#38bdf8"},
+    {"label": "Jan – Mar", "value": 1710, "color": "#facc15"},
+    {"label": "Keep half the cut all year", "value": 3705, "color": "#22c55e", "note": "$570 + 11 × $285"}
+   ], "badge": "One month resets the habit"}
+ ],
+ "tips": {"title": "The rules that make it stick",
+  "items": [
+   {"head": "Ban only your problem categories", "sub": "Not everything. That's why most no-buys fail"},
+   {"head": "Write your allowed list", "sub": "Groceries, bills, gas, meds, planned gifts"},
+   {"head": "30-day wishlist rule", "sub": "Write it down. Still want it in February? Then decide"}
+  ]},
+ "outroBig": "Spend less on purpose.",
+ "outroSmall": "Example numbers. Use your own bank statement.",
+ "scenes": [
+  {"key": "hook", "say": "Most January no-buys fail by week two, because people ban everything. Here's the version that actually works, and how much it can free up in thirty one days.", "pose3d": "surpreso", "punch": "$570", "punchColor": "#22c55e"},
+  {"key": "bars1", "say": "Open last month's bank statement and find your problem categories. In this example: takeout and delivery, two hundred twenty dollars. Online shopping, one hundred eighty. Impulse treats, ninety five. Coffee and snacks, seventy five. Cut only those, and that's five hundred seventy dollars back in January.", "pose3d": "telemovel", "punch": "4 only", "punchColor": "#f97316"},
+  {"key": "bars2", "say": "Move it straight to savings. January alone, five hundred seventy. Keep it going through March, seventeen hundred ten. And if you keep just half the cut for the rest of the year, that's about thirty seven hundred dollars by December.", "pose3d": "grafico_subir", "punch": "$3,705", "punchColor": "#22c55e"},
+  {"key": "tips", "say": "The rules that make it stick. One: ban only your problem categories, not everything. Two: write your allowed list, groceries, bills, gas, medicine, and gifts you already planned. Three: the thirty day wishlist. Write it down, and if you still want it in February, then decide. Bonus: delete the shopping apps and unsubscribe from sale emails on day one.", "pose3d": "explicar"},
+  {"key": "outro", "say": "Spend less on purpose, not on everything. These are example numbers, so use your own statement. Which category are you banning? Comment it, and save this for January first.", "pose3d": "polegar_cima", "pause": 0.8}
+ ],
+ "swipe": "Swipe: the rules →"
+}

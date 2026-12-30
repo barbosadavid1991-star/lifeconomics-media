@@ -1,0 +1,23 @@
+{"id": "2026-12-30-1-brokerage-check", "composition": "Checklist", "music_seed": 113,
+ "title": "Check these 5 things in your brokerage account before 2027",
+ "pill": "BROKERAGE CHECK", "estilo": "2d", "bitCorners": ["br"],
+ "hookBig": "Your money might not be invested.", "hookSmall": "Check these 5 things before 2027.",
+ "passMark": 5,
+ "items": [
+  {"head": "Is your cash actually invested?", "sub": "Depositing is not investing", "why": "Money you transfer sits as cash until you buy something."},
+  {"head": "What does your idle cash earn?", "sub": "Look up your sweep / cash rate", "why": "Some cash sweeps pay far less than a money market fund."},
+  {"head": "What are you paying in fees?", "sub": "Check each fund's expense ratio", "why": "$10,000 at 1% = $100 a year. At 0.03% = $3."},
+  {"head": "Are dividends reinvested?", "sub": "Turn on dividend reinvestment", "why": "Paid-out dividends just pile up as cash."},
+  {"head": "Is a beneficiary named?", "sub": "Takes 2 minutes in settings", "why": "Without one, your family may face a longer process."}
+ ],
+ "outroBig": "How many did you pass?",
+ "outroSmall": "Education, not financial advice. Example math.",
+ "scenes": [
+  {"key": "hook", "say": "Open your brokerage app right now. A lot of people think their money is invested, and it's just sitting there as cash. Check these five things before twenty twenty seven.", "expr": "choque"},
+  {"key": "item1", "say": "One. Is your cash actually invested? Depositing is not investing. When you transfer money in, it sits as cash until you buy something. Five thousand dollars left in cash for ten years stays around five thousand. Invested at a seven percent average, that example becomes about nine thousand eight hundred. Not a promise, just the math.", "gesto": "contar_um"},
+  {"key": "item2", "say": "Two. What does your idle cash earn? Look up your sweep rate. Some brokers pay very little on cash, far less than a money market fund. If you're holding cash on purpose, make it earn something.", "gesto": "lupa"},
+  {"key": "item3", "say": "Three. What are you paying in fees? Check the expense ratio of every fund. Ten thousand dollars at one percent costs one hundred dollars a year. At zero point zero three percent, it's three dollars.", "gesto": "saco_dinheiro"},
+  {"key": "item4", "say": "Four. Are your dividends reinvested? If not, they get paid out and pile up as cash. Turn on dividend reinvestment if you want them to keep compounding.", "gesto": "grafico_subir"},
+  {"key": "item5", "say": "Five. Is a beneficiary named on the account? It takes two minutes in settings, and without one your family may face a much longer process.", "gesto": "explicar"},
+  {"key": "outro", "say": "So, how many did you pass? Comment your score. This is education, not financial advice. Save this, and check your account today.", "expr": "festejar", "pause": 0.8}
+ ]}
