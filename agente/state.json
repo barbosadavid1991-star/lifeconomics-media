@@ -1696,6 +1696,10 @@
     {
       "data": "2026-12-30",
       "nota": "16:41: token presente (sandbox oexg), Telegram OK, sem mensagens novas do David. Publicados reel 2026-12-26-2 (ouro vs S&P 500, 3D; IG DhlG8fbJpeN + FB 1357915819789822) e carrossel 2026-12-24-1 (lock in 2027; IG DhlHF1_Bvm0 — o publish voltou a dar 'Application request limit reached' mas saiu, verificado sem duplicado). Aviso + texto X enviados (msg 235). Próximo: 31/12 09:41 Top 5; 16:41 reel 2026-12-29-1 (IG+FB) + carrossel 2026-12-25-1 (IG); 21:41 reel 2026-12-30-2. Metricool 18/20 → não usado."
+    },
+    {
+      "data": "2026-12-30",
+      "nota": "21:41: token presente (sandbox oexg), Telegram OK, sem mensagens novas do David. Nada por publicar agora (reel 2026-12-26-2 e carrossel 2026-12-24-1 já saíram às 16:41); nenhuma mensagem enviada. Próximo: 31/12 09:41 Top 5; 16:41 reel 2026-12-29-1 (IG+FB) + carrossel 2026-12-25-1 (IG); 21:41 reel 2026-12-30-2 (IG+FB). Metricool 18/20 → não usado."
     }
   ],
   "melhorias": [
