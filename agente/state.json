@@ -1610,6 +1610,10 @@
     {
       "data": "2026-12-29",
       "nota": "21:41: token presente (sandbox e8mk), Telegram OK, sem mensagens novas do David. Nada por publicar hoje (reel 2026-12-26-1 e carrossel 2026-12-23-2 já saíram às 16:41); nenhuma mensagem enviada. Próximo: 30/12 09:41 Top 5; 16:41 reel 2026-12-26-2 (IG+FB) + carrossel 2026-12-24-1 (IG). Metricool 18/20 → não usado."
+    },
+    {
+      "data": "2026-12-30",
+      "nota": "09:41: token recriado no workbench (sandbox oexg; faltava nos 2 caminhos), Telegram OK, sem mensagens novas do David. Métricas IG lidas (reels 29/12 2, 28/12 0, 27/12 1, 26/12 10, 25/12 12, 24/12 17; carrosséis 0–1). Pesquisa (ScrapeCreators TikTok, 5 pesquisas) e Top 5 enviado (msg 227) com aviso da queda de alcance; recomendados 4 (📈 conta da corretora, @netmanetwork) e 1 (💰 January no buy, @breakyourbudget). Melhoria: 1–3 feitas, 4 precisa do PC, 5 sem comentários → saltada. Hoje 16:41: reel 2026-12-26-2 (IG+FB) + carrossel 2026-12-24-1 (IG). Metricool 18/20 → não usado."
     }
   ],
   "melhorias": [
@@ -2202,7 +2206,7 @@
     }
   ],
   "desempenho": {
-    "atualizado": "2026-12-28",
+    "atualizado": "2026-12-30",
     "instagram": [
       {
         "link": "https://www.instagram.com/reel/DhN7ycoNJTn/",
@@ -2313,7 +2317,8 @@
     "decisao_2026-12-26": "IG: primeiros $100k (3D, barras) segue o melhor (377/332); Alex vs Sam 57, 52 semanas 52, $1.000 5 maneiras 3D 41 (1 guardado), ChatGPT dívidas 2D só 11 em 17h; carrosséis 0 alcance em 7 seguidos → reels primeiro, carrosséis só complemento. Próximos reels feitos são 🧠🧠🤖 → recomendados 3 (💰 fundo de emergência) e 4 (📈 ouro vs S&P 500 em barras 3D, o nosso melhor formato).",
     "decisao_2026-12-27": "IG: primeiros $100k (3D, barras) continua o melhor (377/332); reels recentes fracos ($1M ganho 3D 10/7 em 17h, ChatGPT dívidas 11); carrosséis 0–1 em 8 seguidos → reels primeiro, carrosséis só complemento. Fila de reels até 30/12 cobre os 4 pilares → recomendados 1 (💰 no-spend January, a tempo de janeiro) e 3 (📈 divisão do salário em barras 3D, o nosso melhor formato).",
     "decisao_2026-12-28": "IG: Lock in 2027 (2D, lista de regras) 1 view em 17h, o pior; $1M ganho 3D 12/10; primeiros $100k (barras 3D) 377/332 segue o melhor; carrosséis 0–1 (9 seguidos). Ajuste: recomendar só formatos de barras com números (💰 desafio do cêntimo, 📈 começar aos 22 vs 32 vs 42); listas de regras sem números ficam de lado.",
-    "decisao_2026-12-29": "IG: 4 jobs free AI (3D) 0 views em 17h; alcance dos reels recentes a cair (0–12); primeiros $100k (barras 3D) 377/332 segue o melhor; carrosséis 0–1 (10 seguidos). Ajuste: puxar o gancho de partilha «manda à tua pessoa» (o mais viral da semana: 44k partilhas) + barras com números; recomendados 1 (💰 desafio a dois $10k) e 4 (📈 $1M aos 65 por idade, barras 3D)."
+    "decisao_2026-12-29": "IG: 4 jobs free AI (3D) 0 views em 17h; alcance dos reels recentes a cair (0–12); primeiros $100k (barras 3D) 377/332 segue o melhor; carrosséis 0–1 (10 seguidos). Ajuste: puxar o gancho de partilha «manda à tua pessoa» (o mais viral da semana: 44k partilhas) + barras com números; recomendados 1 (💰 desafio a dois $10k) e 4 (📈 $1M aos 65 por idade, barras 3D).",
+    "decisao_2026-12-30": "IG: alcance dos reels caiu para 0–2 nos últimos 3 dias (antes 10–23); carrosséis 0–1. Sem prova de causa; manter 1 reel/dia, ganchos com número no 1.º frame, e dar prioridade a 📈 investir (pilar menos publicado esta semana) e tendências de janeiro (no-buy)."
   },
   "top5": [
     {
@@ -2950,13 +2955,68 @@
       "formato_original": "plano falado",
       "porque": "«se começasse 2027 com zero poupanças»",
       "como_melhorar": "5 passos com números e prazos"
+    },
+    {
+      "data": "2026-12-30",
+      "n": 1,
+      "pilar": "💰 poupar",
+      "link": "https://www.tiktok.com/@breakyourbudget/video/7724430847499128078",
+      "conta": "@breakyourbudget",
+      "numeros": "382k views, 44,7k gostos, 5,3k partilhas, 9,5k guardados (81 s)",
+      "formato_original": "regras faladas",
+      "porque": "January no buy com regras só nas categorias problemáticas",
+      "como_melhorar": "regras em cartões + contador do que se poupa em 31 dias"
+    },
+    {
+      "data": "2026-12-30",
+      "n": 2,
+      "pilar": "🧠 mentalidade",
+      "link": "https://www.tiktok.com/@josefromzero/video/7724556665172790541",
+      "conta": "@josefromzero",
+      "numeros": "70k views, 13,2k gostos, 1,5k partilhas, 7,4k guardados (64 s)",
+      "formato_original": "lista rápida",
+      "porque": "27 dicas para 2027 em <1 min",
+      "como_melhorar": "cartões rápidos com contador 1/27"
+    },
+    {
+      "data": "2026-12-30",
+      "n": 3,
+      "pilar": "🤖 IA",
+      "link": "https://www.tiktok.com/@emandalio/video/7723762926246546701",
+      "conta": "@emandalio",
+      "numeros": "96k views, 10,4k gostos, 393 partilhas, 4,8k guardados (79 s)",
+      "formato_original": "lista de apps",
+      "porque": "apps de dinheiro para começar bem",
+      "como_melhorar": "só apps grátis confirmadas + IA grátis para orçamento"
+    },
+    {
+      "data": "2026-12-30",
+      "n": 4,
+      "pilar": "📈 investir",
+      "link": "https://www.tiktok.com/@netmanetwork/video/7723837976358210830",
+      "conta": "@netmanetwork",
+      "numeros": "144k views, 5,4k gostos, 2k partilhas, 4k guardados (78 s)",
+      "formato_original": "explicação",
+      "porque": "atenção ao saldo da conta da corretora",
+      "como_melhorar": "o que verificar (dinheiro parado, comissões, diversificação) com números"
+    },
+    {
+      "data": "2026-12-30",
+      "n": 5,
+      "pilar": "💰 poupar",
+      "link": "https://www.tiktok.com/@money.habits2/video/7724081247542103327",
+      "conta": "@money.habits2",
+      "numeros": "130k views, 7,7k gostos, 762 partilhas, 2,6k guardados (30 s)",
+      "formato_original": "divisão do salário",
+      "porque": "renda mensal vs salário semanal",
+      "como_melhorar": "calendário animado de 4 salários"
     }
   ],
   "top5_enviado": {
-    "data": "2026-12-29",
+    "data": "2026-12-30",
     "recomendados": [
-      1,
-      4
+      4,
+      1
     ],
     "prazo": "12:41"
   },
