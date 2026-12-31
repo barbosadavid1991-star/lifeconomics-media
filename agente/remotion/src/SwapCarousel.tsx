@@ -7,7 +7,7 @@ loadFont({ family: "Inter", url: staticFile("fonts/Inter.ttf"), weight: "100 900
 
 /* Versão em imagem (carrossel 1080x1350) da mesma mensagem do vídeo SwapList.
    props: { title, highlight, swaps, slide: 0..N, pose? }  slide 0 = capa, 1..k = 3 trocas por slide, último = total */
-export type SwapCarouselProps = { title: string; highlight?: string; swaps: Swap[]; slide: number };
+export type SwapCarouselProps = { title: string; highlight?: string; swaps: Swap[]; slide: number; footnote?: string };
 const NAVY = "#0b1b4d", GREEN = "#22c55e", RED = "#ef4444", YELLOW = "#facc15";
 const money = (v: number) => `$${v.toFixed(2)}`;
 export const slidesCount = (n: number) => 2 + Math.ceil(n / 3);
@@ -34,7 +34,7 @@ const Frame: React.FC<{ children: React.ReactNode; page: string; pose: string; c
   </AbsoluteFill>
 );
 
-export const SwapCarousel: React.FC<SwapCarouselProps> = ({ title, highlight, swaps, slide }) => {
+export const SwapCarousel: React.FC<SwapCarouselProps> = ({ title, highlight, swaps, slide, footnote }) => {
   const total = swaps.reduce((a, s) => a + s.price, 0);
   const n = slidesCount(swaps.length);
   const page = `${slide + 1}/${n}${slide === 0 ? "  swipe →" : ""}`;
@@ -75,7 +75,7 @@ export const SwapCarousel: React.FC<SwapCarouselProps> = ({ title, highlight, sw
               <div key={t} style={{ fontSize: 38, fontWeight: 800, color: NAVY, background: YELLOW, padding: "16px 28px", borderRadius: 20 }}>{t}</div>
             ))}
           </div>
-          <div style={{ marginTop: 34, fontSize: 26, color: "#94a3b8" }}>Official US prices, billed annually where shown · Not financial advice · Not sponsored</div>
+          <div style={{ marginTop: 34, fontSize: 26, color: "#94a3b8" }}>{footnote ?? "Official US prices, billed annually where shown · Not financial advice · Not sponsored"}</div>
         </div>
       </Frame>
     );

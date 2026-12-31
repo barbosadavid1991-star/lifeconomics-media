@@ -1,0 +1,141 @@
+{
+ "id": "2026-12-31-1-buy-vs-rent",
+ "composition": "PriceThen",
+ "music_seed": 131,
+ "title": "Buy a house or rent and invest? 20 years later",
+ "hookTag": "$570k vs $561k",
+ "pill": "BUY VS RENT",
+ "bitCorners": [
+  "bl",
+  "br"
+ ],
+ "estilo": "2d",
+ "dynamicCuts": true,
+ "yearThen": 2027,
+ "yearNow": 2047,
+ "items": [],
+ "cpi": {
+  "amount": 1,
+  "factor": 1,
+  "avgRate": 0.0
+ },
+ "source": "Own math · $400k home · 6.5% mortgage · home +3.5%/yr · stocks +7%/yr",
+ "slideBits": [
+  "desconfiado",
+  "explicar",
+  "choque",
+  "ideia",
+  "polegar_cima"
+ ],
+ "bars": [
+  {
+   "title": "Month 1: what each one pays",
+   "sub": "Renter also invests the $92k down payment",
+   "fmt": "usd0",
+   "rows": [
+    {
+     "label": "Buyer: mortgage",
+     "value": 2023,
+     "color": "#ef4444"
+    },
+    {
+     "label": "Buyer: tax, insurance, upkeep",
+     "value": 850,
+     "color": "#f97316"
+    },
+    {
+     "label": "Buyer: total",
+     "value": 2873,
+     "color": "#facc15"
+    },
+    {
+     "label": "Renter: rent",
+     "value": 2200,
+     "color": "#38bdf8"
+    }
+   ],
+   "badge": "Renter invests the $673 gap"
+  },
+  {
+   "title": "Net worth from housing, 20 years later",
+   "sub": "Same example, after 6% selling costs",
+   "fmt": "usd0",
+   "rows": [
+    {
+     "label": "Buyer: home equity",
+     "value": 570000,
+     "color": "#facc15"
+    },
+    {
+     "label": "Renter who invests the gap",
+     "value": 561000,
+     "color": "#22c55e"
+    },
+    {
+     "label": "Renter who spends the gap",
+     "value": 372000,
+     "color": "#ef4444",
+     "note": "only the $92k invested"
+    }
+   ],
+   "badge": "Almost a tie"
+  }
+ ],
+ "tips": {
+  "title": "What decides it for YOU",
+  "items": [
+   {
+    "head": "How long you'll stay",
+    "sub": "Under ~5 years, buying fees usually eat the gains"
+   },
+   {
+    "head": "Price-to-rent in your city",
+    "sub": "Home price ÷ a year of rent. Above ~20 leans rent"
+   },
+   {
+    "head": "Will you really invest the gap?",
+    "sub": "If not, a mortgage is forced savings"
+   }
+  ]
+ },
+ "outroBig": "Rent isn't throwing money away.",
+ "outroSmall": "Example math. Your city, rate and habits change it. Education, not advice.",
+ "scenes": [
+  {
+   "key": "hook",
+   "say": "Two people, same four hundred thousand dollar house. One buys it, the other rents it and invests the difference. Twenty years later, the gap is only nine thousand dollars. Here's the full math.",
+   "expr": "choque",
+   "punch": "$9k",
+   "punchColor": "#facc15"
+  },
+  {
+   "key": "bars1",
+   "say": "Month one. The buyer puts twenty percent down and pays two thousand twenty three for the mortgage, plus about eight hundred fifty in tax, insurance and upkeep. Two thousand eight hundred seventy three total. The renter pays twenty two hundred, and invests the six hundred seventy three dollar gap, plus the ninety two thousand the buyer spent on the down payment and closing costs.",
+   "expr": "a_pensar",
+   "gesto": "explicar",
+   "punch": "$673",
+   "punchColor": "#38bdf8"
+  },
+  {
+   "key": "bars2",
+   "say": "Twenty years later, with the home growing three and a half percent a year and stocks seven. The buyer has about five hundred seventy thousand in equity, after selling costs. The renter who invested, five hundred sixty one thousand. Almost a tie. But the renter who spent the gap? Only three hundred seventy two thousand.",
+   "expr": "desconfiado",
+   "gesto": "grafico_subir",
+   "punch": "TIE",
+   "punchColor": "#22c55e"
+  },
+  {
+   "key": "tips",
+   "say": "So what decides it for you? One: how long you'll stay. Under about five years, buying and selling fees usually eat the gains. Two: price to rent. Divide the home price by a year of rent. Above about twenty, renting tends to win. Three: be honest. Will you really invest the gap? If not, a mortgage is forced savings.",
+   "expr": "ideia",
+   "gesto": "contar_um"
+  },
+  {
+   "key": "outro",
+   "say": "Renting isn't throwing money away, as long as you invest. This is example math, your city and rate change it, and it's education, not advice. Are you team buy or team rent? Comment below.",
+   "expr": "riso",
+   "pause": 0.8
+  }
+ ],
+ "swipe": "Swipe: the full math →"
+}

@@ -1,0 +1,18 @@
+{"id": "2026-12-31-2-free-tools-swaps", "composition": "SwapList", "music_seed": 137,
+ "title": "Stop paying $66/mo for these 4 tools",
+ "highlight": "free", "outroLine": "a year, with free tools that do the same job.",
+ "bitCorners": ["br", "bl"], "estilo": "3d",
+ "swaps": [
+  {"paid": "Typeform Basic", "price": 39, "category": "Forms & surveys", "free": "Tally", "note": "Free plan: unlimited forms and responses. Some branding and pro features are paid.", "color": "#0f766e"},
+  {"paid": "Calendly Standard", "price": 12, "category": "Booking links", "free": "Cal.com", "note": "Free for one person: unlimited event types and calendars. Teams pay.", "color": "#1d4ed8"},
+  {"paid": "Miro Starter", "price": 10, "category": "Whiteboard", "free": "Excalidraw", "note": "Free, open source, live collaboration in the browser. Fewer templates.", "color": "#7c3aed"},
+  {"paid": "1Password", "price": 4.99, "category": "Passwords", "free": "Bitwarden", "note": "Free plan: unlimited passwords on unlimited devices. Open source.", "color": "#ea580c"}
+ ],
+ "scenes": [
+  {"key": "hook", "say": "Sixty six dollars a month. That's what these four tools cost, paid monthly. Each one has a free version that does the same job. Number one surprised me.", "pose3d": "surpreso"},
+  {"key": "swap1", "say": "Typeform Basic, thirty nine dollars a month, and only a hundred responses. Tally's free plan gives you unlimited forms and unlimited responses. You pay only for extras like removing their branding.", "pose3d": "apresentar"},
+  {"key": "swap2", "say": "Calendly Standard, twelve dollars a month. Cal dot com is free for one person, with unlimited meeting types and calendars. Teams are the ones who pay.", "pose3d": "telemovel"},
+  {"key": "swap3", "say": "Miro Starter, ten dollars a month. Excalidraw is a free, open source whiteboard. Share a link and draw together live. Fewer templates, same job.", "pose3d": "explicar"},
+  {"key": "swap4", "say": "One Password, about five dollars a month. Bitwarden's free plan stores unlimited passwords on all your devices, and it's open source.", "pose3d": "polegar_cima"},
+  {"key": "outro", "say": "That's sixty six dollars a month, almost eight hundred a year. Prices are monthly billing, checked this month. Save this, and follow for more free swaps.", "pose3d": "celebrar", "pause": 0.8}
+ ]}
