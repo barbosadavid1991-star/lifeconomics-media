@@ -1,0 +1,41 @@
+{
+ "id": "2027-01-01-2-90-day-challenge", "composition": "PriceThen", "music_seed": 139,
+ "title": "The 90-day money challenge: Jan 1 to Mar 31",
+ "hookTag": "$865 by March 31", "pill": "90-DAY CHALLENGE",
+ "bitCorners": ["br", "bl"], "estilo": "3d", "dynamicCuts": true,
+ "yearThen": 2027, "yearNow": 2028, "items": [],
+ "cpi": {"amount": 1, "factor": 1, "avgRate": 0.0},
+ "source": "Example math · swap in your own numbers",
+ "slideBits": ["choque", "lupa", "grafico_subir", "explicar", "polegar_cima"],
+ "bars": [
+  {"title": "What 3 small habits add up to", "sub": "Jan 1 – Mar 31 · 90 days", "fmt": "usd0",
+   "rows": [
+    {"label": "Skip one $5 buy a day", "value": 450, "color": "#ef4444", "note": "90 × $5"},
+    {"label": "Cancel 2 unused $15 subs", "value": 90, "color": "#f97316", "note": "3 months × $30"},
+    {"label": "Auto-save $25 every Friday", "value": 325, "color": "#38bdf8", "note": "13 Fridays"},
+    {"label": "Total in 90 days", "value": 865, "color": "#22c55e"}
+   ], "badge": "$865 by March 31"},
+  {"title": "If the habits stick all year", "sub": "Same 3 habits, 12 months", "fmt": "usd0",
+   "rows": [
+    {"label": "90 days", "value": 865, "color": "#38bdf8"},
+    {"label": "Just the $25 Fridays, 1 year", "value": 1300, "color": "#facc15", "note": "52 × $25"},
+    {"label": "All 3 habits, 1 year", "value": 3485, "color": "#22c55e", "note": "$1,825 + $360 + $1,300"}
+   ], "badge": "90 days builds the habit"}
+ ],
+ "tips": {"title": "The 3 phases",
+  "items": [
+   {"head": "Days 1–30: track every dollar", "sub": "Write down every purchase. No judging yet"},
+   {"head": "Days 31–60: cut and cancel", "sub": "Kill the subs and the one daily buy you don't miss"},
+   {"head": "Days 61–90: automate it", "sub": "Move the money on payday, before you see it"}
+  ]},
+ "outroBig": "Start today. Check back March 31.",
+ "outroSmall": "Example numbers. Use your own bank statement.",
+ "scenes": [
+  {"key": "hook", "say": "Today is January first, the perfect day to start a ninety day money challenge. Three small habits, and by March thirty first this example saves eight hundred sixty five dollars. Here's the plan.", "pose3d": "surpreso", "punch": "$865", "punchColor": "#22c55e"},
+  {"key": "bars1", "say": "Habit one. Skip one five dollar buy a day. Coffee, snack, delivery fee. Over ninety days, that's four hundred fifty dollars. Habit two. Cancel two subscriptions you don't use, fifteen dollars each. That's ninety. Habit three. Auto save twenty five dollars every Friday. There are thirteen Fridays until March thirty first, so three hundred twenty five. Total, eight hundred sixty five.", "pose3d": "telemovel", "punch": "3 habits", "punchColor": "#f97316"},
+  {"key": "bars2", "say": "And if the habits stick? Just the twenty five dollar Fridays make thirteen hundred in a year. All three habits together, about thirty four hundred eighty five dollars. Ninety days is how long it takes to make it automatic.", "pose3d": "grafico_subir", "punch": "$3,485", "punchColor": "#22c55e"},
+  {"key": "tips", "say": "Do it in three phases. Days one to thirty: track every dollar you spend, no judging yet. Days thirty one to sixty: cut and cancel. The subscriptions, and the one daily buy you don't miss. Days sixty one to ninety: automate it. Move the money on payday, before you see it.", "pose3d": "explicar"},
+  {"key": "outro", "say": "Start today, and check your number on March thirty first. These are example numbers, so use your own. Comment ninety if you're in, and save this to track it.", "pose3d": "polegar_cima", "pause": 0.8}
+ ],
+ "swipe": "Swipe: the 3 phases →"
+}

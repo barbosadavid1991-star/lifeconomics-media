@@ -1,0 +1,23 @@
+{"id": "2027-01-01-1-pto-stacking", "composition": "Checklist", "music_seed": 137,
+ "title": "16 vacation days, 37 days off: the 2027 PTO stacking plan",
+ "pill": "PTO STACKING 2027", "estilo": "2d", "bitCorners": ["bl"],
+ "hookBig": "16 vacation days = 37 days off in 2027.", "hookSmall": "Book these 4 stacks this week.",
+ "passMark": 5,
+ "items": [
+  {"head": "Memorial Day: May 29 – Jun 6", "sub": "Take Jun 1–4 off · 4 days → 9 off", "why": "Monday May 31 is the holiday. Add Tue to Fri and both weekends."},
+  {"head": "July 4th: Jul 3 – Jul 11", "sub": "Take Jul 6–9 off · 4 days → 9 off", "why": "July 4 is a Sunday, so it's observed Monday July 5."},
+  {"head": "Thanksgiving: Nov 20 – Nov 28", "sub": "Take Nov 22–24 + 26 · 4 days → 9 off", "why": "Thursday Nov 25 is the holiday. Many jobs also give Friday."},
+  {"head": "Christmas + New Year: Dec 24 – Jan 2", "sub": "Take Dec 27–30 off · 4 days → 10 off", "why": "Christmas and New Year's Day fall on Saturdays, so Fri Dec 24 and Fri Dec 31 are observed."},
+  {"head": "Request them in January", "sub": "Popular weeks go first", "why": "Check your company's holiday calendar. Not every job gives every federal holiday."}
+ ],
+ "outroBig": "Which stack are you booking?",
+ "outroSmall": "US federal holiday dates. Check your own company calendar.",
+ "scenes": [
+  {"key": "hook", "say": "Use sixteen vacation days, and get thirty seven days off in twenty twenty seven. It's called PTO stacking, and the best weeks get taken in January. Here are the four stacks.", "expr": "choque"},
+  {"key": "item1", "say": "One. Memorial Day. The holiday is Monday, May thirty first. Take June first to fourth off. Four vacation days, and you're off nine days straight, from Saturday May twenty ninth to Sunday June sixth.", "gesto": "calendario"},
+  {"key": "item2", "say": "Two. The Fourth of July. It falls on a Sunday, so the day off is Monday, July fifth. Take July sixth to ninth. Four days of PTO, nine days off, July third to July eleventh.", "gesto": "contar_um"},
+  {"key": "item3", "say": "Three. Thanksgiving is Thursday, November twenty fifth. Take Monday to Wednesday, plus Friday. Four days, nine days off. And if your job already gives you the Friday, it's only three.", "gesto": "explicar"},
+  {"key": "item4", "say": "Four. The best one. Christmas and New Year's Day both fall on a Saturday, so Friday December twenty fourth and Friday December thirty first are the days off. Take the four days between them, and you're off ten days, December twenty fourth to January second.", "gesto": "celebrar"},
+  {"key": "item5", "say": "Five. Request them this month, before your coworkers do. And check your company's holiday calendar, because not every job gives every federal holiday.", "gesto": "ver_relogio"},
+  {"key": "outro", "say": "Sixteen days of PTO, thirty seven days off. Which stack are you booking first? Comment it, and save this so you don't forget.", "expr": "festejar", "pause": 0.8}
+ ]}

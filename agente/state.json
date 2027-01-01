@@ -733,6 +733,54 @@
    "caption": "Stop paying $66 a month for these 4 tools 💸 Each one has a free version that does the same job.\n\n1. Typeform Basic ($39/mo) → Tally: free plan, unlimited forms & responses\n2. Calendly Standard ($12/mo) → Cal.com: free for one person, unlimited event types\n3. Miro Starter ($10/mo) → Excalidraw: free, open-source whiteboard, live collab\n4. 1Password ($4.99/mo) → Bitwarden: free plan, unlimited passwords, all devices\n\n= $65.99/month, ~$792/year back in your pocket.\n\nUS list prices, monthly billing, checked Dec 2026. Free plans have limits (branding, team features). Not sponsored.\n\nSave this 📌 and send it to someone still paying 👇\n\n#freetools #productivity #savemoney #aitools #techtips #subscriptions",
    "texto_x": "4 paid tools → free ones that do the same job:\nTypeform $39 → Tally\nCalendly $12 → Cal.com\nMiro $10 → Excalidraw\n1Password $4.99 → Bitwarden\n$66/mo ≈ $792/yr saved.",
    "duracao_s": 66.1
+  },
+  {
+   "data": "2027-01-01",
+   "aprovada_por": "sem resposta até 12:41 → 2 recomendados (autorização do David 18/12)",
+   "formatos": [
+    "reel",
+    "carrossel"
+   ],
+   "tipo": "video+carrossel",
+   "id": "2027-01-01-1",
+   "n": 1,
+   "top5_n": 1,
+   "pasta": "posts/2027-01-01-1-pto-stacking",
+   "composicao": "Checklist + ChecklistCarousel",
+   "titulo": "16 vacation days, 37 days off: the 2027 PTO stacking plan",
+   "pilar": "mentalidade",
+   "inspiracao": "tiktok @lynda.leads 7724825406397893919 (916k views)",
+   "estado": "criada 01/01; reel 02/01 21:41 (IG+FB), carrossel 11/01",
+   "estilo": "2d",
+   "fontes": [
+    "feriados federais EUA 2027 calculados (Memorial 31/5, 4 jul observado 5/7, Thanksgiving 25/11, Natal observado 24/12, Ano Novo 2028 observado 31/12); contagem de dias verificada em Python"
+   ],
+   "caption": "Use 16 vacation days, get 37 days off in 2027 🗓️ It's called PTO stacking.\n\n1. Memorial Day: take Jun 1–4 → off May 29 – Jun 6 (9 days)\n2. July 4th (observed Mon Jul 5): take Jul 6–9 → off Jul 3 – Jul 11 (9 days)\n3. Thanksgiving: take Nov 22–24 + 26 → off Nov 20 – Nov 28 (9 days)\n4. Christmas + New Year (observed Fri Dec 24 & Fri Dec 31): take Dec 27–30 → off Dec 24 – Jan 2 (10 days)\n5. Request them in January, before the best weeks are gone.\n\nUS federal holiday dates. Not every job gives every holiday, so check your company calendar.\n\nWhich stack are you booking first? 👇 Save this.\n\n#pto #vacation #worklifebalance #2027 #personalfinance #moneytips",
+   "texto_x": "16 PTO days → 37 days off in 2027 (US holidays):\nMemorial Day: Jun 1–4 → 9 off\nJuly 4th: Jul 6–9 → 9 off\nThanksgiving: Nov 22–24+26 → 9 off\nXmas/NY: Dec 27–30 → 10 off\nBook them in January."
+  },
+  {
+   "data": "2027-01-01",
+   "aprovada_por": "sem resposta até 12:41 → 2 recomendados (autorização do David 18/12)",
+   "formatos": [
+    "reel",
+    "carrossel"
+   ],
+   "tipo": "video+carrossel",
+   "id": "2027-01-01-2",
+   "n": 2,
+   "top5_n": 2,
+   "pasta": "posts/2027-01-01-2-90-day-challenge",
+   "composicao": "PriceThen + SubCarousel",
+   "titulo": "The 90-day money challenge: Jan 1 to Mar 31",
+   "pilar": "poupar",
+   "inspiracao": "tiktok @eyebvee 7724217917427993886 (244k views)",
+   "estado": "criada 01/01; reel 01/01 21:41 (IG+FB), carrossel 12/01",
+   "estilo": "3d",
+   "fontes": [
+    "exemplo: 90×5=450; 3×30=90; 13×25=325; total 865; ano: 1825+360+1300=3485"
+   ],
+   "caption": "The 90-day money challenge starts today 💪 Jan 1 → Mar 31.\n\n3 small habits (example):\n• Skip one $5 buy a day → $450\n• Cancel 2 unused $15 subs → $90\n• Auto-save $25 every Friday (13 Fridays) → $325\n= $865 by March 31\n\nKeep them all year ≈ $3,485.\n\nThe 3 phases:\nDays 1–30: track every dollar\nDays 31–60: cut and cancel\nDays 61–90: automate it (move money on payday)\n\nExample numbers, use your own. Education, not financial advice.\n\nComment \"90\" if you're in 👇\n\n#moneychallenge #savingmoney #newyear #budgeting #personalfinance #moneytips",
+   "texto_x": "90-day money challenge, Jan 1 → Mar 31:\n$5/day skipped = $450\n2 unused $15 subs cut = $90\n$25 every Friday = $325\nTotal: $865. Keep it all year ≈ $3,485.\nTrack → cut → automate."
   }
  ],
  "publicacoes": [
@@ -2120,6 +2168,21 @@
     "bl"
    ],
    "nota": "SwapList 4 trocas, Bit 3D"
+  },
+  {
+   "post": "2027-01-01-1",
+   "cantos": [
+    "bl"
+   ],
+   "nota": "Checklist 5 itens (pontes de férias), Bit 2D com gestos"
+  },
+  {
+   "post": "2027-01-01-2",
+   "cantos": [
+    "br",
+    "bl"
+   ],
+   "nota": "PriceThen 2 blocos de barras + 3 fases, Bit 3D"
   }
  ],
  "pendente": [
@@ -2270,6 +2333,22 @@
   {
    "tarefa": "publicar carrossel 2026-12-31-2 no IG (slide_1..4.jpg)",
    "quando": "2027-01-10 16:41"
+  },
+  {
+   "tarefa": "publicar reel 2027-01-01-2 (IG+FB)",
+   "quando": "2027-01-01 21:41"
+  },
+  {
+   "tarefa": "publicar reel 2027-01-01-1 (IG+FB)",
+   "quando": "2027-01-02 21:41"
+  },
+  {
+   "tarefa": "publicar carrossel 2027-01-01-1 no IG (slide_1..7.jpg)",
+   "quando": "2027-01-11 16:41"
+  },
+  {
+   "tarefa": "publicar carrossel 2027-01-01-2 no IG (slide_1..5.jpg)",
+   "quando": "2027-01-12 16:41"
   }
  ],
  "temas_publicados": [
@@ -3531,6 +3610,14 @@
   },
   {
    "post": "2026-12-31-2",
+   "estilo": "3d"
+  },
+  {
+   "post": "2027-01-01-1",
+   "estilo": "2d"
+  },
+  {
+   "post": "2027-01-01-2",
    "estilo": "3d"
   }
  ]
