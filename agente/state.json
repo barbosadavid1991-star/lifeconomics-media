@@ -1400,11 +1400,18 @@
    "id": "18659172415063207",
    "link": "https://www.instagram.com/p/DhqQjw8BweQ/",
    "quando": "2027-01-01T16:44"
+  },
+  {
+   "proposta": "2027-01-01-1",
+   "rede": "tiktok+youtube_short",
+   "via": "metricool",
+   "id": 498312339,
+   "quando": "2027-01-01T20:45 (agendado)"
   }
  ],
  "metricool_mes": {
   "2026-12": 18,
-  "2027-01": 0
+  "2027-01": 2
  },
  "ultimo_link_instagram": "2026-12-02",
  "log": [
@@ -1895,6 +1902,10 @@
   {
    "data": "2027-01-01",
    "nota": "16:41: token presente nos 2 caminhos (sandbox 9p4u), Telegram OK. David respondeu «1) siga» → reel 2027-01-01-1 (pontes de férias, 2D) publicado já no lugar do 2026-12-28-1 (adiado para 02/01 21:41): IG DhqQieSzZb4 + FB 3525124324352479. Carrossel 2026-12-26-1 IG DhqQjw8BweQ (publish deu erro de limite da API mas saiu à 1.ª; confirmado em /me/media, sem duplicar). Aviso + texto X enviados (msg 251). Hoje 21:41: reel 2027-01-01-2 (IG+FB). Metricool 2027-01 0/20, não usado."
+  },
+  {
+   "data": "2027-01-01",
+   "nota": "20:27 (conversa com o David): ele lembrou que TikTok e YouTube estão ligados (Metricool) e não tínhamos publicado lá desde 03/12. Agendado reel 2027-01-01-1 em TikTok+YouTube Short para 20:45 (Metricool 498312339). Regra nova no AGENT.md: cada reel vai no mesmo dia para TikTok+YouTube pelo Metricool (conta 2). Metricool 2027-01: 2/20."
   }
  ],
  "melhorias": [
@@ -2384,6 +2395,14 @@
   {
    "tarefa": "publicar carrossel 2027-01-01-2 no IG (slide_1..5.jpg)",
    "quando": "2027-01-12 16:41"
+  },
+  {
+   "tarefa": "publicar reel 2027-01-01-2 no TikTok+YouTube (Metricool)",
+   "quando": "2027-01-02 16:41"
+  },
+  {
+   "tarefa": "publicar reel 2026-12-28-1 no TikTok+YouTube (Metricool), mesmo dia do IG",
+   "quando": "2027-01-02 21:41"
   }
  ],
  "temas_publicados": [
