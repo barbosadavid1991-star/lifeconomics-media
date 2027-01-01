@@ -1,7 +1,7 @@
 {
  "telegram": {
   "chat_id": 1588121253,
-  "last_update_id": 104064388
+  "last_update_id": 104064389
  },
  "pausa": false,
  "propostas": [
@@ -491,7 +491,7 @@
    "titulo": "Your first $1,000 emergency fund in 2027",
    "pilar": "poupar",
    "inspiracao": "tiktok @tessaxlarson 7722916436414336287 (149k views)",
-   "estado": "reel publicado 29/12 16:44 (IG DhiiKNehlRh + FB 2084773362239371); carrossel 01/01",
+   "estado": "reel publicado 29/12 16:44 (IG DhiiKNehlRh + FB 2084773362239371); carrossel publicado 01/01 16:44 (IG DhqQjw8BweQ)",
    "estilo": "2d",
    "duracao_s": 73.1,
    "fontes": [
@@ -565,7 +565,7 @@
    "titulo": "Financial freedom in 4 steps (your number = 25x)",
    "pilar": "mentalidade",
    "inspiracao": "tiktok @tipsywealth 7724087869857484052 (40k views)",
-   "estado": "criada 28/12 13:30; reel 01/01 16:41 (IG+FB), carrossel 04/01",
+   "estado": "criada 28/12 13:30; reel adiado para 02/01 21:41 (IG+FB), carrossel 04/01",
    "aprovada_por": "David no Telegram 28/12 09:58: «5»",
    "formatos": [
     "reel",
@@ -736,7 +736,7 @@
   },
   {
    "data": "2027-01-01",
-   "aprovada_por": "sem resposta até 12:41 → 2 recomendados (autorização do David 18/12)",
+   "aprovada_por": "sem resposta até 12:41 → 2 recomendados (autorização do David 18/12) · David «1) siga» (Telegram, 01/01)",
    "formatos": [
     "reel",
     "carrossel"
@@ -750,7 +750,7 @@
    "titulo": "16 vacation days, 37 days off: the 2027 PTO stacking plan",
    "pilar": "mentalidade",
    "inspiracao": "tiktok @lynda.leads 7724825406397893919 (916k views)",
-   "estado": "criada 01/01; reel 02/01 21:41 (IG+FB), carrossel 11/01",
+   "estado": "criada 01/01; reel publicado 01/01 16:44 (IG DhqQieSzZb4 + FB 3525124324352479); carrossel 11/01",
    "estilo": "2d",
    "fontes": [
     "feriados federais EUA 2027 calculados (Memorial 31/5, 4 jul observado 5/7, Thanksgiving 25/11, Natal observado 24/12, Ano Novo 2028 observado 31/12); contagem de dias verificada em Python"
@@ -1376,6 +1376,30 @@
    "id": "1742085914200834",
    "link": "https://www.facebook.com/reel/1742085914200834/",
    "quando": "2026-12-31T21:46"
+  },
+  {
+   "proposta": "2027-01-01-1",
+   "rede": "instagram reel",
+   "via": "composio",
+   "id": "18187376803436941",
+   "link": "https://www.instagram.com/reel/DhqQieSzZb4/",
+   "quando": "2027-01-01T16:44"
+  },
+  {
+   "proposta": "2027-01-01-1",
+   "rede": "facebook reel (página Lifeconomics)",
+   "via": "composio",
+   "id": "3525124324352479",
+   "link": "https://www.facebook.com/reel/3525124324352479/",
+   "quando": "2027-01-01T16:44"
+  },
+  {
+   "proposta": "2026-12-26-1",
+   "rede": "instagram carrossel",
+   "via": "composio",
+   "id": "18659172415063207",
+   "link": "https://www.instagram.com/p/DhqQjw8BweQ/",
+   "quando": "2027-01-01T16:44"
   }
  ],
  "metricool_mes": {
@@ -1867,6 +1891,10 @@
   {
    "data": "2027-01-01",
    "nota": "12:41: token presente nos 2 caminhos (sandbox 9p4u), Telegram OK, sem resposta do David → feitos os 2 recomendados. 2027-01-01-1 (🧠 PTO stacking 2027: 16 dias → 37 livres, Checklist 5 itens, 2D canto bl, 87,3 s, 9,9 MB, carrossel 7; datas dos feriados federais verificadas em Python) e 2027-01-01-2 (💰 desafio 90 dias $865, PriceThen 2 blocos + 3 fases, 3D, 82,1 s, 9,2 MB, carrossel 5; fecho corrigido 'Check back March 31' com re-render só do outro). Pré-visualizações + texto X enviados (msgs 245–249). Calendário (temas sazonais, passaram à frente): reel 01-2 hoje 21:41, reel 01-1 02/01 21:41, carrosséis 11/01 e 12/01. Hoje 16:41: reel 2026-12-28-1 (IG+FB) + carrossel 2026-12-26-1 (IG). Metricool 2027-01 0/20, não usado."
+  },
+  {
+   "data": "2027-01-01",
+   "nota": "16:41: token presente nos 2 caminhos (sandbox 9p4u), Telegram OK. David respondeu «1) siga» → reel 2027-01-01-1 (pontes de férias, 2D) publicado já no lugar do 2026-12-28-1 (adiado para 02/01 21:41): IG DhqQieSzZb4 + FB 3525124324352479. Carrossel 2026-12-26-1 IG DhqQjw8BweQ (publish deu erro de limite da API mas saiu à 1.ª; confirmado em /me/media, sem duplicar). Aviso + texto X enviados (msg 251). Hoje 21:41: reel 2027-01-01-2 (IG+FB). Metricool 2027-01 0/20, não usado."
   }
  ],
  "melhorias": [
@@ -2266,7 +2294,8 @@
   },
   {
    "tarefa": "publicar carrossel 2026-12-26-1 no IG (slide_1..5.jpg)",
-   "quando": "2027-01-01 16:41"
+   "quando": "2027-01-01 16:41",
+   "feito": "2027-01-01 16:44"
   },
   {
    "tarefa": "publicar carrossel 2026-12-26-2 no IG (slide_1..5.jpg)",
@@ -2282,7 +2311,8 @@
   },
   {
    "tarefa": "publicar reel 2026-12-28-1 (IG+FB)",
-   "quando": "2027-01-01 16:41"
+   "quando": "2027-01-02 21:41",
+   "nota": "adiado: 2027-01-01-1 aprovado pelo David saiu no lugar"
   },
   {
    "tarefa": "publicar carrossel 2026-12-28-1 no IG (slide_1..5.jpg)",
@@ -2344,7 +2374,8 @@
   },
   {
    "tarefa": "publicar reel 2027-01-01-1 (IG+FB)",
-   "quando": "2027-01-02 21:41"
+   "quando": "2027-01-01 16:41",
+   "feito": "2027-01-01 16:44"
   },
   {
    "tarefa": "publicar carrossel 2027-01-01-1 no IG (slide_1..7.jpg)",
@@ -2589,6 +2620,18 @@
    "pilar": "poupar",
    "formato": "reel",
    "proposta": "2026-12-30-2"
+  },
+  {
+   "data": "2027-01-01",
+   "pilar": "mentalidade",
+   "formato": "reel",
+   "proposta": "2027-01-01-1"
+  },
+  {
+   "data": "2027-01-01",
+   "pilar": "poupar",
+   "formato": "carrossel",
+   "proposta": "2026-12-26-1"
   }
  ],
  "desempenho": {
