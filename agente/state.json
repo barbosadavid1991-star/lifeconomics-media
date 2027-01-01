@@ -1331,7 +1331,8 @@
   }
  ],
  "metricool_mes": {
-  "2026-12": 18
+  "2026-12": 18,
+  "2027-01": 0
  },
  "ultimo_link_instagram": "2026-12-02",
  "log": [
@@ -1810,6 +1811,10 @@
   {
    "data": "2026-12-31",
    "nota": "21:41: token presente nos 2 caminhos (sandbox tibq), Telegram OK, sem mensagens novas do David. Publicado reel 2026-12-30-2 (January no-buy, 3D; IG DhoOEvBgB5j + FB 1742085914200834; publish IG à 1.ª, 35 s de processamento). Aviso + texto X enviados (msg 243). Próximo: 01/01 09:41 Top 5; 16:41 reel 2026-12-28-1 (IG+FB) + carrossel 2026-12-26-1 (IG). Metricool 18/20 → não usado."
+  },
+  {
+   "data": "2027-01-01",
+   "nota": "09:41: token recriado no workbench (sandbox oakf; faltava nos 2 caminhos), Telegram OK, sem mensagens novas do David. Métricas IG lidas (reels 31/12 $10k a dois 9 alcance, no-buy 2, 30/12 6; carrosséis 0). Pesquisa (ScrapeCreators TikTok, 5 pesquisas) e Top 5 enviado (msg 244), recomendados 1 (🧠 pontes de férias 2027, @lynda.leads 52,6k guardados) e 2 (💰 desafio 90 dias, @eyebvee). Melhoria: 1–3 feitas, 4 precisa do PC, 5 sem comentários → saltada. Hoje 16:41: reel 2026-12-28-1 (IG+FB) + carrossel 2026-12-26-1 (IG). Metricool: mês novo 2027-01 = 0/20, não usado."
   }
  ],
  "melhorias": [
@@ -2617,7 +2622,8 @@
   "decisao_2026-12-28": "IG: Lock in 2027 (2D, lista de regras) 1 view em 17h, o pior; $1M ganho 3D 12/10; primeiros $100k (barras 3D) 377/332 segue o melhor; carrosséis 0–1 (9 seguidos). Ajuste: recomendar só formatos de barras com números (💰 desafio do cêntimo, 📈 começar aos 22 vs 32 vs 42); listas de regras sem números ficam de lado.",
   "decisao_2026-12-29": "IG: 4 jobs free AI (3D) 0 views em 17h; alcance dos reels recentes a cair (0–12); primeiros $100k (barras 3D) 377/332 segue o melhor; carrosséis 0–1 (10 seguidos). Ajuste: puxar o gancho de partilha «manda à tua pessoa» (o mais viral da semana: 44k partilhas) + barras com números; recomendados 1 (💰 desafio a dois $10k) e 4 (📈 $1M aos 65 por idade, barras 3D).",
   "decisao_2026-12-30": "IG: alcance dos reels caiu para 0–2 nos últimos 3 dias (antes 10–23); carrosséis 0–1. Sem prova de causa; manter 1 reel/dia, ganchos com número no 1.º frame, e dar prioridade a 📈 investir (pilar menos publicado esta semana) e tendências de janeiro (no-buy).",
-  "decisao_2026-12-31": "IG: alcance dos reels continua 0–5 (ouro vs S&P 4/5 views em 17h), carrosséis 0 (13 seguidos), 0 gostos/guardados/partilhas desde 24/12. Sem prova de causa; manter 1 reel/dia com número no 1.º frame e barras 3D; recomendados 1 (📈 comprar vs arrendar, barras) e 2 (🤖 IA, o pilar mais fraco na fila até 08/01)."
+  "decisao_2026-12-31": "IG: alcance dos reels continua 0–5 (ouro vs S&P 4/5 views em 17h), carrosséis 0 (13 seguidos), 0 gostos/guardados/partilhas desde 24/12. Sem prova de causa; manter 1 reel/dia com número no 1.º frame e barras 3D; recomendados 1 (📈 comprar vs arrendar, barras) e 2 (🤖 IA, o pilar mais fraco na fila até 08/01).",
+  "decisao_2027-01-01": "IG: reel $10k a dois (3D, 💰) teve 9 alcance, o melhor desde 26/12; restantes 0–6; carrosséis 0 (15 seguidos). Fila de reels até 06/01 sem 💰 e com 3 de 📈 → recomendados 1 (🧠 pontes de férias 2027, 52,6k guardados) e 2 (💰 desafio 90 dias). Manter número no 1.º frame e barras/contadores."
  },
  "top5": [
   {
@@ -3364,10 +3370,65 @@
    "formato_original": "clip de podcast",
    "porque": "$27,40/dia → $4,4M (fator latte)",
    "como_melhorar": "conta verificada com barras por taxa e prazo"
+  },
+  {
+   "data": "2027-01-01",
+   "n": 1,
+   "pilar": "🧠 hábitos",
+   "link": "https://www.tiktok.com/@lynda.leads/video/7724825406397893919",
+   "conta": "@lynda.leads",
+   "numeros": "916k views, 93,8k gostos, 20,4k partilhas, 52,6k guardados (119 s)",
+   "formato_original": "talking head + datas",
+   "porque": "PTO stacking 2027: 11 dias de férias → 27 livres",
+   "como_melhorar": "calendário animado com feriados EUA 2027 verificados"
+  },
+  {
+   "data": "2027-01-01",
+   "n": 2,
+   "pilar": "💰 poupar",
+   "link": "https://www.tiktok.com/@eyebvee/video/7724217917427993886",
+   "conta": "@eyebvee",
+   "numeros": "244k views, 42,3k gostos, 10,1k partilhas, 18k guardados (87 s)",
+   "formato_original": "talking head + desafio",
+   "porque": "desafio de 90 dias a partir de 1 de janeiro",
+   "como_melhorar": "contador do que se poupa + 12 desafios semanais em carrossel"
+  },
+  {
+   "data": "2027-01-01",
+   "n": 3,
+   "pilar": "🤖 IA/apps",
+   "link": "https://www.tiktok.com/@pro.glitch/video/7724779700517702925",
+   "conta": "@pro.glitch",
+   "numeros": "198k views, 19k gostos, 5,7k partilhas, 20,6k guardados (366 s)",
+   "formato_original": "lista longa",
+   "porque": "todas as formas de ganhar dinheiro com IA em 2027",
+   "como_melhorar": "5 usos de IA grátis honestos, com limitações"
+  },
+  {
+   "data": "2027-01-01",
+   "n": 4,
+   "pilar": "🧠 mentalidade",
+   "link": "https://www.tiktok.com/@moneysecrets_tv/video/7725184893700820246",
+   "conta": "@moneysecrets_tv",
+   "numeros": "321k views, 38,7k gostos, 15,3k partilhas, 7k guardados (129 s)",
+   "formato_original": "animação comparação",
+   "porque": "casal pobre vs rico, mesmos salários",
+   "como_melhorar": "barras lado a lado ao fim de 12 meses"
+  },
+  {
+   "data": "2027-01-01",
+   "n": 5,
+   "pilar": "📈 investir",
+   "link": "https://www.tiktok.com/@brittanyybowen/video/7724064397663931662",
+   "conta": "@brittanyybowen",
+   "numeros": "124k views, 31,1k gostos, 1,5k partilhas, 9k guardados (232 s)",
+   "formato_original": "lista talking head",
+   "porque": "dicas de investir/impostos/crédito para o ano novo",
+   "como_melhorar": "5 movimentos de janeiro com limites 2027 verificados"
   }
  ],
  "top5_enviado": {
-  "data": "2026-12-31",
+  "data": "2027-01-01",
   "recomendados": [
    1,
    2
