@@ -781,6 +781,61 @@
       ],
       "caption": "The 90-day money challenge starts today 💪 Jan 1 → Mar 31.\n\n3 small habits (example):\n• Skip one $5 buy a day → $450\n• Cancel 2 unused $15 subs → $90\n• Auto-save $25 every Friday (13 Fridays) → $325\n= $865 by March 31\n\nKeep them all year ≈ $3,485.\n\nThe 3 phases:\nDays 1–30: track every dollar\nDays 31–60: cut and cancel\nDays 61–90: automate it (move money on payday)\n\nExample numbers, use your own. Education, not financial advice.\n\nComment \"90\" if you're in 👇\n\n#moneychallenge #savingmoney #newyear #budgeting #personalfinance #moneytips",
       "texto_x": "90-day money challenge, Jan 1 → Mar 31:\n$5/day skipped = $450\n2 unused $15 subs cut = $90\n$25 every Friday = $325\nTotal: $865. Keep it all year ≈ $3,485.\nTrack → cut → automate."
+    },
+    {
+      "data": "2027-01-02",
+      "aprovada_por": "sem resposta até 12:41 → 2 recomendados (autorização do David 18/12)",
+      "formatos": [
+        "reel",
+        "carrossel"
+      ],
+      "tipo": "video+carrossel",
+      "id": "2027-01-02-1",
+      "n": 1,
+      "top5_n": 1,
+      "pasta": "posts/2027-01-02-1-53-fridays",
+      "composicao": "PriceThen + SubCarousel (5 slides)",
+      "titulo": "2027 has 53 Fridays. Here's what that's worth",
+      "pilar": "poupar",
+      "inspiracao": "tiktok @dailybuildco 7725154632195968287 (396k views)",
+      "estado": "criada 02/01 13:05; reel 02/01 21:41 (IG+FB+TikTok+YouTube); carrossel 13/01",
+      "estilo": "2d",
+      "fontes": [
+        "2027: 1/1 e 31/12 são sextas, 53 sextas (verificado em Python)",
+        "53×10/20/50 = 530/1060/2650; 1..53 = 1431; 1..52 = 1378"
+      ],
+      "caption": "2027 has 53 Fridays 📅 It starts on a Friday and ends on a Friday. Most years have 52.\n\nSave a set amount every Friday:\n• $10 → $530 by Dec 31\n• $20 → $1,060\n• $50 → $2,650\n\nOr the Friday ladder: $1 the first Friday, $2 the next… up to $53 on New Year's Eve = $1,431 (the classic 52-week challenge is $1,378).\n\nMake it stick: automate a Friday transfer, use a separate savings account, or go in reverse ($53 first).\n\nSimple math, no interest added. Pick amounts that fit your budget. Education, not financial advice.\n\nComment 53 if you're in and send this to your savings buddy 👇\n\n#savemoney #moneychallenge #52weekchallenge #personalfinance #budgeting #2027goals",
+      "texto_x": "2027 has 53 Fridays.\n$10 every Friday = $530\n$20 = $1,060\n$50 = $2,650\nOr $1, $2… $53 = $1,431 by Dec 31.\nOne extra Friday, one easy habit.",
+      "duracao_s": 86.4,
+      "yt_titulo": "2027 has 53 Fridays: save $1,431 with this #Shorts"
+    },
+    {
+      "data": "2027-01-02",
+      "aprovada_por": "sem resposta até 12:41 → 2 recomendados (autorização do David 18/12)",
+      "formatos": [
+        "reel",
+        "carrossel"
+      ],
+      "tipo": "video+carrossel",
+      "id": "2027-01-02-2",
+      "n": 2,
+      "top5_n": 2,
+      "pasta": "posts/2027-01-02-2-free-budget-apps",
+      "composicao": "SwapList + SwapCarousel (3 slides)",
+      "titulo": "Budget apps? 3 free swaps",
+      "pilar": "ia",
+      "inspiracao": "tiktok @emandalio 7723762926246546701 (113k views)",
+      "estado": "criada 02/01 13:13; reel 07/01 16:41 (IG+FB+TikTok+YouTube); carrossel 14/01",
+      "estilo": "3d",
+      "fontes": [
+        "YNAB $14.99/mês, Monarch Core $14.99/mês, Copilot $18/mês (trykelo.app 07/12/2026; subtrackers.org; themoneymanual.com 23/11/2026; aversusb.net dez 2026)",
+        "Rocket Money plano grátis liga contas e acompanha gastos/subscrições (money.com, themoneymanual.com)",
+        "total 47,98/mês → 575,76/ano"
+      ],
+      "caption": "Paying for a budgeting app? 3 free swaps 💸\n\n1. YNAB ($14.99/mo) → Actual Budget: free, open source, same give-every-dollar-a-job method. Bank sync takes extra setup.\n2. Monarch Money ($14.99/mo) → Rocket Money free plan: links your accounts, tracks spending and subscriptions. Premium extras cost more.\n3. Copilot Money ($18/mo) → free ChatGPT or Gemini: export your bank statement as CSV, remove account numbers, ask AI to sort it into categories.\n\n= $47.98/month, ~$576/year if you were paying for all three.\n\nUS monthly prices, checked Dec 2026. Free options have limits. Not sponsored.\n\nSave this 📌 Which app do you use? 👇\n\n#budgeting #budgetapp #aitools #savemoney #personalfinance #freetools",
+      "texto_x": "3 paid budgeting apps → free swaps:\nYNAB $14.99 → Actual Budget\nMonarch $14.99 → Rocket Money free\nCopilot $18 → free ChatGPT/Gemini + your bank CSV\n$48/mo ≈ $576/yr.",
+      "duracao_s": 76.8,
+      "yt_titulo": "3 free swaps for paid budgeting apps #Shorts"
     }
   ],
   "publicacoes": [
@@ -2254,6 +2309,21 @@
         "bl"
       ],
       "nota": "PriceThen 2 blocos de barras + 3 fases, Bit 3D"
+    },
+    {
+      "post": "2027-01-02-1",
+      "cantos": [
+        "br"
+      ],
+      "nota": "PriceThen 2 blocos de barras + 3 regras, Bit 2D com gestos"
+    },
+    {
+      "post": "2027-01-02-2",
+      "cantos": [
+        "bl",
+        "br"
+      ],
+      "nota": "SwapList 3 trocas, Bit 3D"
     }
   ],
   "pendente": [
@@ -2350,8 +2420,8 @@
     },
     {
       "tarefa": "publicar reel 2026-12-28-1 (IG+FB)",
-      "quando": "2027-01-02 21:41",
-      "nota": "adiado: 2027-01-01-1 aprovado pelo David saiu no lugar"
+      "quando": "2027-01-08 16:41",
+      "nota": "adiado a 02/01 12:41 para dar lugar ao sazonal 53 sextas"
     },
     {
       "tarefa": "publicar carrossel 2026-12-28-1 no IG (slide_1..5.jpg)",
@@ -2409,7 +2479,8 @@
     },
     {
       "tarefa": "publicar reel 2027-01-01-2 (IG+FB)",
-      "quando": "2027-01-01 21:41"
+      "quando": "2027-01-01 21:41",
+      "feito": "2027-01-01 21:4x (IG Dhqy1-1Pzf3 + FB 4720296354853042, ver log)"
     },
     {
       "tarefa": "publicar reel 2027-01-01-1 (IG+FB)",
@@ -2430,7 +2501,31 @@
     },
     {
       "tarefa": "publicar reel 2026-12-28-1 no TikTok+YouTube (Metricool), mesmo dia do IG",
+      "quando": "2027-01-08 16:41"
+    },
+    {
+      "tarefa": "publicar reel 2027-01-02-1 (IG+FB)",
       "quando": "2027-01-02 21:41"
+    },
+    {
+      "tarefa": "publicar reel 2027-01-02-1 no TikTok+YouTube (Metricool), mesmo dia do IG",
+      "quando": "2027-01-02 21:41"
+    },
+    {
+      "tarefa": "publicar reel 2027-01-02-2 (IG+FB)",
+      "quando": "2027-01-07 16:41"
+    },
+    {
+      "tarefa": "publicar reel 2027-01-02-2 no TikTok+YouTube (Metricool), mesmo dia do IG",
+      "quando": "2027-01-07 16:41"
+    },
+    {
+      "tarefa": "publicar carrossel 2027-01-02-1 no IG (slide_1..5.jpg)",
+      "quando": "2027-01-13 16:41"
+    },
+    {
+      "tarefa": "publicar carrossel 2027-01-02-2 no IG (slide_1..3.jpg)",
+      "quando": "2027-01-14 16:41"
     }
   ],
   "temas_publicados": [
@@ -3774,6 +3869,14 @@
     },
     {
       "post": "2027-01-01-2",
+      "estilo": "3d"
+    },
+    {
+      "post": "2027-01-02-1",
+      "estilo": "2d"
+    },
+    {
+      "post": "2027-01-02-2",
       "estilo": "3d"
     }
   ]

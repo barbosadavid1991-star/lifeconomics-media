@@ -1,0 +1,68 @@
+{
+ "id": "2027-01-02-2-free-budget-apps",
+ "composition": "SwapList",
+ "music_seed": 143,
+ "title": "Budget apps? 3 free swaps",
+ "highlight": "free",
+ "outroLine": "a year, if you were paying for all three.",
+ "bitCorners": [
+  "bl",
+  "br"
+ ],
+ "estilo": "3d",
+ "footnote": "US monthly prices, checked Dec 2026. Free options have limits. Not sponsored.",
+ "swaps": [
+  {
+   "paid": "YNAB",
+   "price": 14.99,
+   "category": "Envelope budgeting",
+   "free": "Actual Budget",
+   "note": "Free and open source. Same give-every-dollar-a-job method. Bank sync takes extra setup.",
+   "color": "#1d4ed8"
+  },
+  {
+   "paid": "Monarch Money",
+   "price": 14.99,
+   "category": "All accounts in one view",
+   "free": "Rocket Money free",
+   "note": "Free plan links your accounts and tracks spending and subscriptions. Premium features cost extra.",
+   "color": "#0f766e"
+  },
+  {
+   "paid": "Copilot Money",
+   "price": 18,
+   "category": "AI sorts your spending",
+   "free": "Free ChatGPT or Gemini",
+   "note": "Export your bank statement as CSV and ask AI to sort it. Remove account numbers first.",
+   "color": "#7c3aed"
+  }
+ ],
+ "scenes": [
+  {
+   "key": "hook",
+   "say": "Forty eight dollars a month. That's what these three budgeting apps cost together, paid monthly. Each one has a free option that does the core job. Number three uses AI.",
+   "pose3d": "surpreso"
+  },
+  {
+   "key": "swap1",
+   "say": "YNAB is fifteen dollars a month. Actual Budget is free and open source, and it uses the same method: give every dollar a job. The catch? Automatic bank sync takes some extra setup, or you add transactions by hand.",
+   "pose3d": "apresentar"
+  },
+  {
+   "key": "swap2",
+   "say": "Monarch Money is also fifteen dollars a month. If you mainly want all your accounts in one place, Rocket Money's free plan links them, and tracks your spending and subscriptions. The premium extras are what cost money.",
+   "pose3d": "telemovel"
+  },
+  {
+   "key": "swap3",
+   "say": "Copilot Money is eighteen dollars a month, and its big feature is AI that sorts your spending. You can do that for free. Download your bank statement as a CSV file, remove the account numbers, and ask free ChatGPT or Gemini to sort it into categories and find your three biggest leaks.",
+   "pose3d": "explicar"
+  },
+  {
+   "key": "outro",
+   "say": "That's forty eight dollars a month, about five hundred seventy five a year, if you were paying for all three. Prices are US monthly billing, checked in December. Not sponsored. Save this, and tell me in the comments which app you use.",
+   "pose3d": "celebrar",
+   "pause": 0.8
+  }
+ ]
+}

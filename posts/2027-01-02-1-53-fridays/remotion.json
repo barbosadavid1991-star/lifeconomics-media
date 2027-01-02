@@ -1,0 +1,40 @@
+{
+ "id": "2027-01-02-1-53-fridays", "composition": "PriceThen", "music_seed": 141,
+ "title": "2027 has 53 Fridays. Here's what that's worth",
+ "hookTag": "53 Fridays in 2027", "pill": "53 FRIDAYS",
+ "bitCorners": ["br"], "estilo": "2d", "dynamicCuts": true,
+ "yearThen": 2027, "yearNow": 2028, "items": [],
+ "cpi": {"amount": 1, "factor": 1, "avgRate": 0.0},
+ "source": "2027 starts and ends on a Friday · simple math, no interest",
+ "slideBits": ["choque", "calendario", "saco_dinheiro", "explicar", "polegar_cima"],
+ "bars": [
+  {"title": "Save a set amount every Friday", "sub": "Jan 1 – Dec 31, 2027 · 53 Fridays", "fmt": "usd0",
+   "rows": [
+    {"label": "$10 every Friday", "value": 530, "color": "#38bdf8", "note": "53 × $10"},
+    {"label": "$20 every Friday", "value": 1060, "color": "#facc15", "note": "53 × $20"},
+    {"label": "$50 every Friday", "value": 2650, "color": "#22c55e", "note": "53 × $50"}
+   ], "badge": "One extra payday-style Friday"},
+  {"title": "The Friday ladder", "sub": "Week 1 = $1, week 2 = $2 … week 53 = $53", "fmt": "usd0",
+   "rows": [
+    {"label": "Classic 52-week challenge", "value": 1378, "color": "#f97316", "note": "$1 to $52"},
+    {"label": "53-Friday ladder", "value": 1431, "color": "#22c55e", "note": "$1 to $53"},
+    {"label": "Bonus from Friday #53", "value": 53, "color": "#38bdf8", "note": "Dec 31"}
+   ], "badge": "$1,431 by New Year's Eve"}
+ ],
+ "tips": {"title": "Make it stick",
+  "items": [
+   {"head": "Automate a Friday transfer", "sub": "Set it once in your bank app. Don't rely on willpower"},
+   {"head": "Use a separate savings account", "sub": "Out of sight, out of your spending money"},
+   {"head": "Go in reverse if you want", "sub": "Start at $53 in January, when motivation is high"}
+  ]},
+ "outroBig": "Friday #1 was yesterday. Start now.",
+ "outroSmall": "Simple math, no interest added. Use amounts that fit your budget.",
+ "scenes": [
+  {"key": "hook", "say": "Twenty twenty seven has fifty three Fridays. It starts on a Friday and ends on a Friday. Most years only have fifty two. Here's how to turn that extra Friday into real money.", "expr": "choque", "gesto": "calendario", "punch": "53", "punchColor": "#facc15"},
+  {"key": "bars1", "say": "The simple version. Save the same amount every Friday. Ten dollars a Friday is five hundred thirty dollars by December thirty first. Twenty dollars is one thousand sixty. Fifty dollars a Friday is two thousand six hundred fifty dollars. No side hustle, just one transfer a week.", "expr": "a_pensar", "gesto": "saco_dinheiro", "punch": "$2,650", "punchColor": "#22c55e"},
+  {"key": "bars2", "say": "Or try the Friday ladder. Save one dollar on the first Friday, two on the second, and keep going until fifty three dollars on New Year's Eve. The classic fifty two week challenge gives you thirteen hundred seventy eight. This year you get one more Friday, so one thousand four hundred thirty one dollars.", "expr": "ideia", "gesto": "grafico_subir", "punch": "$1,431", "punchColor": "#22c55e"},
+  {"key": "tips", "say": "Three rules to make it stick. One: automate it. Set a recurring Friday transfer in your bank app, so you never have to remember. Two: send it to a separate savings account, so it's out of your spending money. Three: if December is tight for you, do the ladder in reverse. Fifty three dollars now, one dollar at Christmas.", "expr": "confiante_leve", "gesto": "contar_um"},
+  {"key": "outro", "say": "Friday number one was yesterday, so you're only one week in. This is simple math with no interest, so pick an amount that fits your budget. Comment fifty three if you're starting, and send this to a friend who should do it with you.", "expr": "riso", "gesto": "apontar_para_ti", "pause": 0.8}
+ ],
+ "swipe": "Swipe: the Friday ladder →"
+}
